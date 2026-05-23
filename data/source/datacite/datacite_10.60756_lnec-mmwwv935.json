@@ -1,0 +1,378 @@
+{
+  "id": "10.60756/lnec-mmwwv935",
+  "type": "dois",
+  "attributes": {
+    "doi": "10.60756/lnec-mmwwv935",
+    "identifiers": [],
+    "creators": [
+      {
+        "name": "Mazzotti, Claudio",
+        "nameType": "Personal",
+        "givenName": "Claudio",
+        "familyName": "Mazzotti",
+        "affiliation": [],
+        "nameIdentifiers": [
+          {
+            "schemeUri": "https://orcid.org",
+            "nameIdentifier": "https://orcid.org/0000-0002-5314-4687",
+            "nameIdentifierScheme": "ORCID"
+          }
+        ]
+      },
+      {
+        "name": "ALOISIO, ANGELO",
+        "nameType": "Personal",
+        "givenName": "ANGELO",
+        "familyName": "ALOISIO",
+        "affiliation": [],
+        "nameIdentifiers": [
+          {
+            "schemeUri": "https://orcid.org",
+            "nameIdentifier": "https://orcid.org/0000-0002-6190-0139",
+            "nameIdentifierScheme": "ORCID"
+          }
+        ]
+      },
+      {
+        "name": "Correia, António A.",
+        "nameType": "Personal",
+        "givenName": "António A.",
+        "familyName": "Correia",
+        "affiliation": [],
+        "nameIdentifiers": [
+          {
+            "schemeUri": "https://orcid.org",
+            "nameIdentifier": "https://orcid.org/0000-0001-7276-3531",
+            "nameIdentifierScheme": "ORCID"
+          }
+        ]
+      },
+      {
+        "name": "Romanazzi, Antonio",
+        "nameType": "Personal",
+        "givenName": "Antonio",
+        "familyName": "Romanazzi",
+        "affiliation": [],
+        "nameIdentifiers": [
+          {
+            "schemeUri": "https://orcid.org",
+            "nameIdentifier": "https://orcid.org/0000-0003-1684-8826",
+            "nameIdentifierScheme": "ORCID"
+          }
+        ]
+      },
+      {
+        "name": "Marino, Edoardo Michele",
+        "nameType": "Personal",
+        "givenName": "Edoardo Michele",
+        "familyName": "Marino",
+        "affiliation": [],
+        "nameIdentifiers": [
+          {
+            "schemeUri": "https://orcid.org",
+            "nameIdentifier": "https://orcid.org/0000-0001-6127-1507",
+            "nameIdentifierScheme": "ORCID"
+          }
+        ]
+      },
+      {
+        "name": "Smyrou, Eleni",
+        "nameType": "Personal",
+        "givenName": "Eleni",
+        "familyName": "Smyrou",
+        "affiliation": [],
+        "nameIdentifiers": [
+          {
+            "schemeUri": "https://orcid.org",
+            "nameIdentifier": "https://orcid.org/0000-0002-9200-1259",
+            "nameIdentifierScheme": "ORCID"
+          }
+        ]
+      },
+      {
+        "name": "Licciardello, Erika",
+        "nameType": "Personal",
+        "givenName": "Erika",
+        "familyName": "Licciardello",
+        "affiliation": [],
+        "nameIdentifiers": [
+          {
+            "schemeUri": "https://orcid.org",
+            "nameIdentifier": "https://orcid.org/0000-0002-4579-273X",
+            "nameIdentifierScheme": "ORCID"
+          }
+        ]
+      },
+      {
+        "name": "Oliveira, Fernando Virgílio Pires de",
+        "nameType": "Personal",
+        "givenName": "Fernando Virgílio Pires de",
+        "familyName": "Oliveira",
+        "affiliation": [],
+        "nameIdentifiers": [
+          {
+            "schemeUri": "https://orcid.org",
+            "nameIdentifier": "https://orcid.org/0000-0002-2903-1121",
+            "nameIdentifierScheme": "ORCID"
+          }
+        ]
+      },
+      {
+        "name": "Ribeiro, Filipe L. A.",
+        "nameType": "Personal",
+        "givenName": "Filipe L. A.",
+        "familyName": "Ribeiro",
+        "affiliation": [],
+        "nameIdentifiers": [
+          {
+            "schemeUri": "https://orcid.org",
+            "nameIdentifier": "https://orcid.org/0000-0002-5130-881X",
+            "nameIdentifierScheme": "ORCID"
+          }
+        ]
+      },
+      {
+        "name": "Barbagallo, Francesca",
+        "nameType": "Personal",
+        "givenName": "Francesca",
+        "familyName": "Barbagallo",
+        "affiliation": [],
+        "nameIdentifiers": [
+          {
+            "schemeUri": "https://orcid.org",
+            "nameIdentifier": "https://orcid.org/0000-0001-5760-1681",
+            "nameIdentifierScheme": "ORCID"
+          }
+        ]
+      },
+      {
+        "name": "Bal, Ihsan Engin",
+        "nameType": "Personal",
+        "givenName": "Ihsan Engin",
+        "familyName": "Bal",
+        "affiliation": [],
+        "nameIdentifiers": [
+          {
+            "schemeUri": "https://orcid.org",
+            "nameIdentifier": "https://orcid.org/0000-0003-0919-9573",
+            "nameIdentifierScheme": "ORCID"
+          }
+        ]
+      },
+      {
+        "name": "Pozza, Luca",
+        "nameType": "Personal",
+        "givenName": "Luca",
+        "familyName": "Pozza",
+        "affiliation": [],
+        "nameIdentifiers": [
+          {
+            "schemeUri": "https://orcid.org",
+            "nameIdentifier": "https://orcid.org/0000-0001-7087-8386",
+            "nameIdentifierScheme": "ORCID"
+          }
+        ]
+      },
+      {
+        "name": "Candeias, Paulo",
+        "nameType": "Personal",
+        "givenName": "Paulo",
+        "familyName": "Candeias",
+        "affiliation": [],
+        "nameIdentifiers": [
+          {
+            "schemeUri": "https://orcid.org",
+            "nameIdentifier": "https://orcid.org/0000-0003-4873-7979",
+            "nameIdentifierScheme": "ORCID"
+          }
+        ]
+      },
+      {
+        "name": "Tomasi, Roberto",
+        "nameType": "Personal",
+        "givenName": "Roberto",
+        "familyName": "Tomasi",
+        "affiliation": [],
+        "nameIdentifiers": [
+          {
+            "schemeUri": "https://orcid.org",
+            "nameIdentifier": "https://orcid.org/0000-0001-8002-8481",
+            "nameIdentifierScheme": "ORCID"
+          }
+        ]
+      }
+    ],
+    "titles": [
+      {
+        "lang": "en",
+        "title": "Shake Table Tests on RC Frames Retrofitted with External CLT Skin and Friction Dampers (ERIES RE-Safe)",
+        "titleType": null
+      }
+    ],
+    "publisher": "European Centre for Training and Research in Earthquake Engineering",
+    "container": {},
+    "publicationYear": 2026,
+    "subjects": [
+      {
+        "subject": "FOS: Civil engineering",
+        "schemeUri": "https://web-archive.oecd.org/2012-06-15/138575-38235147.pdf",
+        "subjectScheme": "Fields of Science and Technology (FOS)",
+        "classificationCode": "2.1"
+      }
+    ],
+    "contributors": [
+      {
+        "name": "National Laboratory for Civil Engineering",
+        "nameType": "Organizational",
+        "givenName": null,
+        "familyName": null,
+        "affiliation": [],
+        "contributorType": "DataCurator",
+        "nameIdentifiers": [
+          {
+            "schemeUri": "https://ror.org",
+            "nameIdentifier": "https://ror.org/03bvw9g02",
+            "nameIdentifierScheme": "ROR"
+          }
+        ]
+      },
+      {
+        "name": "National Laboratory for Civil Engineering",
+        "nameType": "Organizational",
+        "givenName": null,
+        "familyName": null,
+        "affiliation": [],
+        "contributorType": "DataCollector",
+        "nameIdentifiers": [
+          {
+            "schemeUri": "https://ror.org",
+            "nameIdentifier": "https://ror.org/03bvw9g02",
+            "nameIdentifierScheme": "ROR"
+          }
+        ]
+      },
+      {
+        "name": "European Centre for Training and Research in Earthquake Engineering",
+        "nameType": "Organizational",
+        "givenName": null,
+        "familyName": null,
+        "affiliation": [],
+        "contributorType": "Distributor",
+        "nameIdentifiers": [
+          {
+            "schemeUri": "https://ror.org",
+            "nameIdentifier": "https://ror.org/02dq7z403",
+            "nameIdentifierScheme": "ROR"
+          }
+        ]
+      }
+    ],
+    "dates": [
+      {
+        "date": "2024",
+        "dateType": "Collected",
+        "dateInformation": "Date of experiment"
+      },
+      {
+        "date": "2026",
+        "dateType": "Issued",
+        "dateInformation": "Data published"
+      }
+    ],
+    "language": "en",
+    "types": {
+      "ris": "DATA",
+      "bibtex": "misc",
+      "citeproc": "dataset",
+      "schemaOrg": "Dataset",
+      "resourceType": "Experimental data",
+      "resourceTypeGeneral": "Dataset"
+    },
+    "relatedIdentifiers": [],
+    "relatedItems": [
+      {
+        "titles": [
+          {
+            "title": "Full-Scale Shake Table Test of a RC framed building strengthened by e-CLT system – ERIES-Re-SAFE Project"
+          }
+        ],
+        "relationType": "IsDescribedBy",
+        "relatedItemType": "Report",
+        "relationTypeInformation": "LNEC REPORT 000/2026 – DE/NESDE"
+      },
+      {
+        "titles": [
+          {
+            "title": "Shaking table test of RC framed building strengthened by e-CLT system"
+          }
+        ],
+        "relationType": "IsDescribedBy",
+        "publicationYear": "2026",
+        "relatedItemType": "ConferencePaper",
+        "relationTypeInformation": "ERIES-IW2026"
+      }
+    ],
+    "sizes": [
+      "12.55GB"
+    ],
+    "formats": [
+      "application/zip"
+    ],
+    "version": "1",
+    "rightsList": [
+      {
+        "rights": "Creative Commons Attribution 4.0 International",
+        "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+        "schemeUri": "https://spdx.org/licenses/",
+        "rightsIdentifier": "cc-by-4.0",
+        "rightsIdentifierScheme": "SPDX"
+      }
+    ],
+    "descriptions": [
+      {
+        "lang": "en",
+        "description": "The aim of the RE-Safe project is the seismic characterization of innovative wood-based-skin technology for the integrated retrofitting interventions of existing buildings. The system is based on the idea of cladding the building with an external structural skin realized using Cross Laminated Timber panels (e-CLT) fastened to the existing structure with friction dampers. The RE-Safe project proposed a dynamic investigation of the e-CLT technology by means of shaking table tests on a 3D specimen (strengthened RC frame with strong similarities with previous specimens dynamically tested within the ERIES research infrastructures). Different arrangements (regular and irregular) of the e-CLT system were dynamically investigated.\nThis dataset contains the experimental results of the shake table tests carried out at LNEC on a reduced scale (2/3) specimen. Six specimen configurations were tested, starting with bare frame and following with different combinations of CLT panels distribution and tightening torque on the friction dampers. The specimen was instrumented with accelerometers on the floors and CLT panels, displacement transducers in the friction dampers, and optical transducers for global floor displacements. The 2009 L'Aquila earthquake (L'AQUILA-IT.AVZ.00.HNN.D.IT-2009 record) was selected as target for the shake table tests. The original acceleration time series was cropped and scaled according to the Cauchy-Froude similitude law, and was imposed only in the specimen X direction. The testing protocol consisted of imposing this seismic motion with increasing nominal target intensity, and performing dynamic identification tests in between. When the specimen configuration changed, the instrumentation was adjusted accordingly, and the shake table tests were repeated.\n",
+        "descriptionType": "Abstract"
+      }
+    ],
+    "geoLocations": [],
+    "fundingReferences": [
+      {
+        "awardUri": null,
+        "awardTitle": null,
+        "funderName": "HORIZON EUROPE Research Infrastructures",
+        "awardNumber": null,
+        "funderIdentifier": "https://doi.org/10.13039/100018695",
+        "funderIdentifierType": "Crossref Funder ID"
+      }
+    ],
+    "url": "https://experiments.builtenvdata.eu/datasets/101/",
+    "contentUrl": null,
+    "metadataVersion": 0,
+    "schemaVersion": "http://datacite.org/schema/kernel-4",
+    "source": "fabricaForm",
+    "isActive": true,
+    "state": "findable",
+    "reason": null,
+    "viewCount": 0,
+    "downloadCount": 0,
+    "referenceCount": 0,
+    "citationCount": 0,
+    "partCount": 0,
+    "partOfCount": 0,
+    "versionCount": 0,
+    "versionOfCount": 0,
+    "created": "2026-05-18T09:12:00Z",
+    "registered": null,
+    "published": null,
+    "updated": "2026-05-18T09:12:00Z"
+  },
+  "relationships": {
+    "client": {
+      "data": {
+        "id": "alhd.bed",
+        "type": "clients"
+      }
+    }
+  }
+}

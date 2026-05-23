@@ -1,0 +1,10 @@
+.venv/
+.claude/
+.git/
+.DS_Store
+pdf_library/
+paper/
+docs/
+*.pdf
+*.md
+__pycache__/

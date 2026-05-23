@@ -1,0 +1,290 @@
+{
+  "created": "2026-05-18T13:44:12.506419+00:00",
+  "modified": "2026-05-18T13:44:13.676724+00:00",
+  "id": 20271835,
+  "conceptrecid": "20271834",
+  "doi": "10.5281/zenodo.20271835",
+  "conceptdoi": "10.5281/zenodo.20271834",
+  "doi_url": "https://doi.org/10.5281/zenodo.20271835",
+  "metadata": {
+    "title": "UTwente_Brand7_10F_1_40C_0k_EDLC_single",
+    "doi": "10.5281/zenodo.20271835",
+    "publication_date": "2026-05-18",
+    "description": "<p class=\"MsoNormal\">MetSuperCap Project Dataset 10F SC sample 1 UTwente - EDLC Single - Brand7</p>\n<p class=\"MsoNormal\">Part of the Variable Temperature DataBase: Temp: 40&deg;C</p>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Getiren Sevinç, Bengü",
+        "affiliation": "University of Twente",
+        "orcid": "0000-0002-9551-7082"
+      },
+      {
+        "name": "Venugopal, Prasanth",
+        "affiliation": "University of Twente",
+        "orcid": "0000-0002-7405-1500"
+      },
+      {
+        "name": "Rietveld, Gert",
+        "affiliation": "University of Twente",
+        "orcid": "0000-0002-5239-4019"
+      }
+    ],
+    "version": "1.0",
+    "language": "eng",
+    "resource_type": {
+      "title": "Dataset",
+      "type": "dataset"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "grants": [
+      {
+        "code": "23IND034",
+        "internal_id": "03csrq586::23IND034",
+        "funder": {
+          "name": "European Association of National Metrology Institutes"
+        },
+        "title": "MetSuperCap",
+        "url": "https://www.euramet.org/research-innovation/metrology-partnership"
+      }
+    ],
+    "communities": [
+      {
+        "id": "metrology-for-static-and-dynamic-characterization-of-supercapacitors"
+      }
+    ],
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "20271834"
+          }
+        }
+      ]
+    }
+  },
+  "title": "UTwente_Brand7_10F_1_40C_0k_EDLC_single",
+  "links": {
+    "self": "https://zenodo.org/api/records/20271835",
+    "self_html": "https://zenodo.org/records/20271835",
+    "preview_html": "https://zenodo.org/records/20271835?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.20271835",
+    "self_doi": "https://doi.org/10.5281/zenodo.20271835",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.20271835",
+    "reserve_doi": "https://zenodo.org/api/records/20271835/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/20271834",
+    "parent_html": "https://zenodo.org/records/20271834",
+    "parent_doi": "https://doi.org/10.5281/zenodo.20271834",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.20271834",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:20271835/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:20271835/sequence/default",
+    "files": "https://zenodo.org/api/records/20271835/files",
+    "media_files": "https://zenodo.org/api/records/20271835/media-files",
+    "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:20271835:20260504_2046_UTwente_Brand7_10F_1_EIS_galv_2V43_40C_0k_136_preview.pdf/full/%5E10,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:20271835:20260504_2046_UTwente_Brand7_10F_1_EIS_galv_2V43_40C_0k_136_preview.pdf/full/%5E50,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:20271835:20260504_2046_UTwente_Brand7_10F_1_EIS_galv_2V43_40C_0k_136_preview.pdf/full/%5E100,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:20271835:20260504_2046_UTwente_Brand7_10F_1_EIS_galv_2V43_40C_0k_136_preview.pdf/full/%5E250,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:20271835:20260504_2046_UTwente_Brand7_10F_1_EIS_galv_2V43_40C_0k_136_preview.pdf/full/%5E750,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:20271835:20260504_2046_UTwente_Brand7_10F_1_EIS_galv_2V43_40C_0k_136_preview.pdf/full/%5E1200,/0/default.jpg"
+    },
+    "archive": "https://zenodo.org/api/records/20271835/files-archive",
+    "archive_media": "https://zenodo.org/api/records/20271835/media-files-archive",
+    "latest": "https://zenodo.org/api/records/20271835/versions/latest",
+    "latest_html": "https://zenodo.org/records/20271835/latest",
+    "versions": "https://zenodo.org/api/records/20271835/versions",
+    "draft": "https://zenodo.org/api/records/20271835/draft",
+    "access_links": "https://zenodo.org/api/records/20271835/access/links",
+    "access_grants": "https://zenodo.org/api/records/20271835/access/grants",
+    "access_users": "https://zenodo.org/api/records/20271835/access/users",
+    "access_request": "https://zenodo.org/api/records/20271835/access/request",
+    "access": "https://zenodo.org/api/records/20271835/access",
+    "communities": "https://zenodo.org/api/records/20271835/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/20271835/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/20271835/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/20271835/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/20271835/quota-increase",
+    "requests": "https://zenodo.org/api/records/20271835/requests"
+  },
+  "updated": "2026-05-18T13:44:13.676724+00:00",
+  "recid": "20271835",
+  "revision": 4,
+  "files": [
+    {
+      "id": "59b02c8c-eed5-4e39-9147-97532255a597",
+      "key": "20260504_1811_UTwente_Brand7_10F_1_ESRCDM_2A5_40C_0k_130.txt",
+      "size": 632354,
+      "checksum": "md5:a7b4e4403b73d56e2443f568c08b1f97",
+      "links": {
+        "self": "https://zenodo.org/api/records/20271835/files/20260504_1811_UTwente_Brand7_10F_1_ESRCDM_2A5_40C_0k_130.txt/content"
+      }
+    },
+    {
+      "id": "1596a23f-4316-4992-8cf9-92fe1683352b",
+      "key": "20260504_2046_UTwente_Brand7_10F_1_EIS_galv_2V43_40C_0k_136.txt",
+      "size": 2338,
+      "checksum": "md5:f325b04b7c33ce9776cc28a15e9ea415",
+      "links": {
+        "self": "https://zenodo.org/api/records/20271835/files/20260504_2046_UTwente_Brand7_10F_1_EIS_galv_2V43_40C_0k_136.txt/content"
+      }
+    },
+    {
+      "id": "cf4e009d-d957-4a1f-9fad-48cffca263ee",
+      "key": "20260504_2046_UTwente_Brand7_10F_1_EIS_galv_2V43_40C_0k_136_preview.pdf",
+      "size": 74294,
+      "checksum": "md5:a4f53a44ebf3a87d5aec83aec478c9a4",
+      "links": {
+        "self": "https://zenodo.org/api/records/20271835/files/20260504_2046_UTwente_Brand7_10F_1_EIS_galv_2V43_40C_0k_136_preview.pdf/content"
+      }
+    },
+    {
+      "id": "c4fee30c-0410-4775-ad39-f53946254589",
+      "key": "20260504_1928_UTwente_Brand7_10F_1_EIS_galv_0V27_40C_0k_134_preview.pdf",
+      "size": 75556,
+      "checksum": "md5:d0456c8056252df5d7f392c2bdd678b8",
+      "links": {
+        "self": "https://zenodo.org/api/records/20271835/files/20260504_1928_UTwente_Brand7_10F_1_EIS_galv_0V27_40C_0k_134_preview.pdf/content"
+      }
+    },
+    {
+      "id": "38ef33c4-7e82-4766-85b5-bf6f20fc36ba",
+      "key": "20260504_1928_UTwente_Brand7_10F_1_EIS_galv_0V27_40C_0k_134_aux.txt",
+      "size": 393,
+      "checksum": "md5:6e4204a23c802ad606c2002a3381f021",
+      "links": {
+        "self": "https://zenodo.org/api/records/20271835/files/20260504_1928_UTwente_Brand7_10F_1_EIS_galv_0V27_40C_0k_134_aux.txt/content"
+      }
+    },
+    {
+      "id": "de9f5447-d3fd-4d46-a3b8-072c74ff101f",
+      "key": "20260504_1827_UTwente_Brand7_10F_1_DC_Methods_40C_0k_aux.txt",
+      "size": 519,
+      "checksum": "md5:9fdd074a80495c67a00fc6123141e852",
+      "links": {
+        "self": "https://zenodo.org/api/records/20271835/files/20260504_1827_UTwente_Brand7_10F_1_DC_Methods_40C_0k_aux.txt/content"
+      }
+    },
+    {
+      "id": "eee07fe6-8460-4afa-8103-28059bcf711d",
+      "key": "20260504_2007_UTwente_Brand7_10F_1_EIS_galv_1V35_40C_0k_135_preview.pdf",
+      "size": 74202,
+      "checksum": "md5:c49ef4dd4dfb4f22147616202b71fecf",
+      "links": {
+        "self": "https://zenodo.org/api/records/20271835/files/20260504_2007_UTwente_Brand7_10F_1_EIS_galv_1V35_40C_0k_135_preview.pdf/content"
+      }
+    },
+    {
+      "id": "5d347f45-7333-43c1-a708-a474fc0d22ec",
+      "key": "20260504_2124_UTwente_Brand7_10F_1_EIS_galv_1V35_40C_0k_137.txt",
+      "size": 2337,
+      "checksum": "md5:4414ed9b6042e5bf9d0943bd39ad4191",
+      "links": {
+        "self": "https://zenodo.org/api/records/20271835/files/20260504_2124_UTwente_Brand7_10F_1_EIS_galv_1V35_40C_0k_137.txt/content"
+      }
+    },
+    {
+      "id": "7e48ba4e-2252-46bc-8982-ee048bfbbcd6",
+      "key": "20260504_2124_UTwente_Brand7_10F_1_EIS_galv_1V35_40C_0k_137_aux.txt",
+      "size": 394,
+      "checksum": "md5:cad57bb3bdc80eade148678c69265f2f",
+      "links": {
+        "self": "https://zenodo.org/api/records/20271835/files/20260504_2124_UTwente_Brand7_10F_1_EIS_galv_1V35_40C_0k_137_aux.txt/content"
+      }
+    },
+    {
+      "id": "5e0a1974-cb83-4c2c-a8b8-7c8fff0dfd77",
+      "key": "20260504_1928_UTwente_Brand7_10F_1_EIS_galv_0V27_40C_0k_134.txt",
+      "size": 2337,
+      "checksum": "md5:0e3369a6cbf4982d2ea1315967400ba4",
+      "links": {
+        "self": "https://zenodo.org/api/records/20271835/files/20260504_1928_UTwente_Brand7_10F_1_EIS_galv_0V27_40C_0k_134.txt/content"
+      }
+    },
+    {
+      "id": "2a37adb0-7f14-4b8d-9bc3-569a6760753b",
+      "key": "20260504_2124_UTwente_Brand7_10F_1_EIS_galv_1V35_40C_0k_137_preview.pdf",
+      "size": 104330,
+      "checksum": "md5:c2a9e738fba9422994c56374a1529ce4",
+      "links": {
+        "self": "https://zenodo.org/api/records/20271835/files/20260504_2124_UTwente_Brand7_10F_1_EIS_galv_1V35_40C_0k_137_preview.pdf/content"
+      }
+    },
+    {
+      "id": "5b178525-bf2a-4698-82a1-b142b859dc59",
+      "key": "20260504_2007_UTwente_Brand7_10F_1_EIS_galv_1V35_40C_0k_135_aux.txt",
+      "size": 393,
+      "checksum": "md5:916ea41e026189b280ae6d7128ec61b9",
+      "links": {
+        "self": "https://zenodo.org/api/records/20271835/files/20260504_2007_UTwente_Brand7_10F_1_EIS_galv_1V35_40C_0k_135_aux.txt/content"
+      }
+    },
+    {
+      "id": "1dadf4ce-9aad-4cb9-b0cc-f2edb2a48e92",
+      "key": "20260504_2046_UTwente_Brand7_10F_1_EIS_galv_2V43_40C_0k_136_aux.txt",
+      "size": 393,
+      "checksum": "md5:932692d217e17e478d91926eb66f03d0",
+      "links": {
+        "self": "https://zenodo.org/api/records/20271835/files/20260504_2046_UTwente_Brand7_10F_1_EIS_galv_2V43_40C_0k_136_aux.txt/content"
+      }
+    },
+    {
+      "id": "30f58998-a8d4-42c7-b462-46e990a24344",
+      "key": "20260504_1827_UTwente_Brand7_10F_1_DC_Methods_40C_0k_preview.pdf",
+      "size": 681279,
+      "checksum": "md5:9e3f001512abc47bc6d265fb9caf8b65",
+      "links": {
+        "self": "https://zenodo.org/api/records/20271835/files/20260504_1827_UTwente_Brand7_10F_1_DC_Methods_40C_0k_preview.pdf/content"
+      }
+    },
+    {
+      "id": "243300e7-ada2-440a-bc5a-7e2da5c12de5",
+      "key": "20260504_2007_UTwente_Brand7_10F_1_EIS_galv_1V35_40C_0k_135.txt",
+      "size": 2338,
+      "checksum": "md5:83d13a5eef51a4462321774e5d4a2377",
+      "links": {
+        "self": "https://zenodo.org/api/records/20271835/files/20260504_2007_UTwente_Brand7_10F_1_EIS_galv_1V35_40C_0k_135.txt/content"
+      }
+    },
+    {
+      "id": "da5e012d-f1ef-4e24-a835-3ca2493be362",
+      "key": "20260504_1822_UTwente_Brand7_10F_1_ESRCSDM_2A5_40C_0k_132.txt",
+      "size": 5667433,
+      "checksum": "md5:b84c68c7c31fb7909b79eaf61096bd6f",
+      "links": {
+        "self": "https://zenodo.org/api/records/20271835/files/20260504_1822_UTwente_Brand7_10F_1_ESRCSDM_2A5_40C_0k_132.txt/content"
+      }
+    },
+    {
+      "id": "ce3f8f0f-c654-4918-8b77-38264aeb8c54",
+      "key": "20260504_1827_UTwente_Brand7_10F_1_CAPCCCVDM_2A5_40C_0k_133.txt",
+      "size": 55952343,
+      "checksum": "md5:0bf0c7475fd22fb13aeebb04d45663b1",
+      "links": {
+        "self": "https://zenodo.org/api/records/20271835/files/20260504_1827_UTwente_Brand7_10F_1_CAPCCCVDM_2A5_40C_0k_133.txt/content"
+      }
+    }
+  ],
+  "swh": null,
+  "owners": [
+    {
+      "id": "1422429"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 0,
+    "unique_downloads": 0,
+    "views": 0,
+    "unique_views": 0,
+    "version_downloads": 0,
+    "version_unique_downloads": 0,
+    "version_unique_views": 0,
+    "version_views": 0
+  },
+  "state": "done",
+  "submitted": true
+}

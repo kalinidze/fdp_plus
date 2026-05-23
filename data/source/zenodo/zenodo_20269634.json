@@ -1,0 +1,234 @@
+{
+  "created": "2026-05-18T11:15:31.127970+00:00",
+  "modified": "2026-05-18T11:15:32.430136+00:00",
+  "id": 20269634,
+  "conceptrecid": "17948053",
+  "doi": "10.5281/zenodo.20269634",
+  "conceptdoi": "10.5281/zenodo.17948053",
+  "doi_url": "https://doi.org/10.5281/zenodo.20269634",
+  "metadata": {
+    "title": "Deep Learning Models for Predicting Saudi Stock Market",
+    "doi": "10.5281/zenodo.20269634",
+    "publication_date": "2026-05-18",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Almeman, Khalid",
+        "affiliation": null,
+        "orcid": "0000-0001-8856-0958"
+      }
+    ],
+    "resource_type": {
+      "title": "Dataset",
+      "type": "dataset"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "relations": {
+      "version": [
+        {
+          "index": 1,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "17948053"
+          }
+        }
+      ]
+    }
+  },
+  "title": "Deep Learning Models for Predicting Saudi Stock Market",
+  "links": {
+    "self": "https://zenodo.org/api/records/20269634",
+    "self_html": "https://zenodo.org/records/20269634",
+    "preview_html": "https://zenodo.org/records/20269634?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.20269634",
+    "self_doi": "https://doi.org/10.5281/zenodo.20269634",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.20269634",
+    "reserve_doi": "https://zenodo.org/api/records/20269634/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/17948053",
+    "parent_html": "https://zenodo.org/records/17948053",
+    "parent_doi": "https://doi.org/10.5281/zenodo.17948053",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.17948053",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:20269634/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:20269634/sequence/default",
+    "files": "https://zenodo.org/api/records/20269634/files",
+    "media_files": "https://zenodo.org/api/records/20269634/media-files",
+    "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:20269634:Fig%20(3).tif/full/%5E10,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:20269634:Fig%20(3).tif/full/%5E50,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:20269634:Fig%20(3).tif/full/%5E100,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:20269634:Fig%20(3).tif/full/%5E250,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:20269634:Fig%20(3).tif/full/%5E750,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:20269634:Fig%20(3).tif/full/%5E1200,/0/default.jpg"
+    },
+    "archive": "https://zenodo.org/api/records/20269634/files-archive",
+    "archive_media": "https://zenodo.org/api/records/20269634/media-files-archive",
+    "latest": "https://zenodo.org/api/records/20269634/versions/latest",
+    "latest_html": "https://zenodo.org/records/20269634/latest",
+    "versions": "https://zenodo.org/api/records/20269634/versions",
+    "draft": "https://zenodo.org/api/records/20269634/draft",
+    "access_links": "https://zenodo.org/api/records/20269634/access/links",
+    "access_grants": "https://zenodo.org/api/records/20269634/access/grants",
+    "access_users": "https://zenodo.org/api/records/20269634/access/users",
+    "access_request": "https://zenodo.org/api/records/20269634/access/request",
+    "access": "https://zenodo.org/api/records/20269634/access",
+    "communities": "https://zenodo.org/api/records/20269634/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/20269634/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/20269634/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/20269634/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/20269634/quota-increase",
+    "requests": "https://zenodo.org/api/records/20269634/requests"
+  },
+  "updated": "2026-05-18T11:15:32.430136+00:00",
+  "recid": "20269634",
+  "revision": 4,
+  "files": [
+    {
+      "id": "b9d4ad03-6ae2-48a5-a927-37e6b2871d5b",
+      "key": "statistical_tests_summary.csv",
+      "size": 341,
+      "checksum": "md5:3f7ac6a2a8b1a0aa282e3ca805376241",
+      "links": {
+        "self": "https://zenodo.org/api/records/20269634/files/statistical_tests_summary.csv/content"
+      }
+    },
+    {
+      "id": "6760f71b-466d-45c5-8b01-0eed3a635811",
+      "key": "benchmark_with_nrmse.csv",
+      "size": 99862,
+      "checksum": "md5:e384fb5535e6941b85a480a974db11ee",
+      "links": {
+        "self": "https://zenodo.org/api/records/20269634/files/benchmark_with_nrmse.csv/content"
+      }
+    },
+    {
+      "id": "6d82da9b-aca4-46ab-a8e9-251cb55ff9c6",
+      "key": "sector_best_rmse_avg.csv",
+      "size": 1157,
+      "checksum": "md5:f88d2165c13c6f1a6ad74d38dfcbb6fe",
+      "links": {
+        "self": "https://zenodo.org/api/records/20269634/files/sector_best_rmse_avg.csv/content"
+      }
+    },
+    {
+      "id": "62624a5f-4249-4dc9-bab7-e2fa895115d7",
+      "key": "top25_lowest_rmse.csv",
+      "size": 7958,
+      "checksum": "md5:2e94e49a90a85b65719a63c368d6b95b",
+      "links": {
+        "self": "https://zenodo.org/api/records/20269634/files/top25_lowest_rmse.csv/content"
+      }
+    },
+    {
+      "id": "e37981bf-d5f6-4775-8ff3-21757478a93f",
+      "key": "Fig (3).tif",
+      "size": 277020,
+      "checksum": "md5:139d00949d5dbf3c618baec5adb7fe7f",
+      "links": {
+        "self": "https://zenodo.org/api/records/20269634/files/Fig%20(3).tif/content"
+      }
+    },
+    {
+      "id": "00beb828-5a0b-46c6-956d-8ab08b69801e",
+      "key": "Fig (2).tif",
+      "size": 292760,
+      "checksum": "md5:b38ee60b752f1395188d43c33104a0a3",
+      "links": {
+        "self": "https://zenodo.org/api/records/20269634/files/Fig%20(2).tif/content"
+      }
+    },
+    {
+      "id": "3a38d84f-56b1-4c1d-8439-b9238d3d0c86",
+      "key": "per_company_winners.csv",
+      "size": 30374,
+      "checksum": "md5:ecabdc51655567e55a32c353555c4b5b",
+      "links": {
+        "self": "https://zenodo.org/api/records/20269634/files/per_company_winners.csv/content"
+      }
+    },
+    {
+      "id": "195108e5-fad4-4d05-ad22-241dbb3131a4",
+      "key": "Fig (4).tif",
+      "size": 276024,
+      "checksum": "md5:12a872a6a47f75ef173d41df29ebef84",
+      "links": {
+        "self": "https://zenodo.org/api/records/20269634/files/Fig%20(4).tif/content"
+      }
+    },
+    {
+      "id": "ada61fb9-1ee1-45c9-a38e-c61b6b6d5edf",
+      "key": "sector_volatility_summary.csv",
+      "size": 1812,
+      "checksum": "md5:481ebdedb210eabc9d7074159714cfcd",
+      "links": {
+        "self": "https://zenodo.org/api/records/20269634/files/sector_volatility_summary.csv/content"
+      }
+    },
+    {
+      "id": "f48a5f3a-d766-47ff-b709-48c7cb1c3569",
+      "key": "bottom25_highest_rmse.csv",
+      "size": 7875,
+      "checksum": "md5:523b241b6d12d4faec6e8e5ca6d70309",
+      "links": {
+        "self": "https://zenodo.org/api/records/20269634/files/bottom25_highest_rmse.csv/content"
+      }
+    },
+    {
+      "id": "00b03dec-cb94-41ef-9e4e-36addec7c821",
+      "key": "market_model_averages.csv",
+      "size": 210,
+      "checksum": "md5:edb13adaccadf90d11151502dfc5676b",
+      "links": {
+        "self": "https://zenodo.org/api/records/20269634/files/market_model_averages.csv/content"
+      }
+    },
+    {
+      "id": "c6bf826a-b2ae-439d-89ea-7da27b664c7e",
+      "key": "Fig (5).tif",
+      "size": 276220,
+      "checksum": "md5:83adbc8a129589656aef749159db2667",
+      "links": {
+        "self": "https://zenodo.org/api/records/20269634/files/Fig%20(5).tif/content"
+      }
+    },
+    {
+      "id": "e252c3cd-61dd-4b9e-8944-d4d73cd20f7e",
+      "key": "saudi_market_model_benchmark.csv",
+      "size": 80205,
+      "checksum": "md5:e1ca66360335aee75903b65248c6e9b9",
+      "links": {
+        "self": "https://zenodo.org/api/records/20269634/files/saudi_market_model_benchmark.csv/content"
+      }
+    },
+    {
+      "id": "045210c6-8d54-41f3-bd8f-fc274d2f5d98",
+      "key": "Fig (1).tif",
+      "size": 329740,
+      "checksum": "md5:9e3007a75a8fb10b28b3bf858d67475d",
+      "links": {
+        "self": "https://zenodo.org/api/records/20269634/files/Fig%20(1).tif/content"
+      }
+    }
+  ],
+  "swh": null,
+  "owners": [
+    {
+      "id": "1419801"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 6,
+    "unique_downloads": 6,
+    "views": 20,
+    "unique_views": 20,
+    "version_downloads": 0,
+    "version_unique_downloads": 0,
+    "version_unique_views": 0,
+    "version_views": 0
+  },
+  "state": "done",
+  "submitted": true
+}

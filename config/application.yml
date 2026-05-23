@@ -1,0 +1,18 @@
+# FDP application configuration for RI-AP prototype
+instance:
+  title: "RI-AP FAIR Data Point"
+  description: "Prototype FDP for RI-AP reference architecture demonstration (DAMDID 2026)"
+  index: true
+
+repository:
+  type: 2
+  native:
+    dir: /fdp/repository
+
+security:
+  jwt:
+    token:
+      secret-key: ri-ap-prototype-secret-key-for-demo-only
+
+ping:
+  enabled: false

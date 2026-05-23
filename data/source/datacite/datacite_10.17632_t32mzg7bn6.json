@@ -1,0 +1,113 @@
+{
+  "id": "10.17632/t32mzg7bn6",
+  "type": "dois",
+  "attributes": {
+    "doi": "10.17632/t32mzg7bn6",
+    "identifiers": [],
+    "creators": [
+      {
+        "name": "De La Rosa-Millan, Julian",
+        "nameType": "Personal",
+        "givenName": "Julian",
+        "familyName": "De La Rosa-Millan",
+        "affiliation": [],
+        "nameIdentifiers": []
+      }
+    ],
+    "titles": [
+      {
+        "title": "Electrosynthesis-driven fractionation and structural remodeling of corn starch: Implications for molecular architecture, thermal behavior, and digestibility"
+      }
+    ],
+    "publisher": "Mendeley Data",
+    "container": {},
+    "publicationYear": 2026,
+    "subjects": [
+      {
+        "subject": "Starch"
+      },
+      {
+        "subject": "Digestibility"
+      },
+      {
+        "subject": "Multi-Scale Food Structure"
+      }
+    ],
+    "contributors": [],
+    "dates": [
+      {
+        "date": "2026-05-15T18:23:31Z",
+        "dateType": "Issued"
+      }
+    ],
+    "language": null,
+    "types": {
+      "ris": "DATA",
+      "bibtex": "misc",
+      "citeproc": "dataset",
+      "schemaOrg": "Dataset",
+      "resourceType": "Dataset",
+      "resourceTypeGeneral": "Dataset"
+    },
+    "relatedIdentifiers": [
+      {
+        "relationType": "HasVersion",
+        "relatedIdentifier": "10.17632/t32mzg7bn6.1",
+        "resourceTypeGeneral": "Dataset",
+        "relatedIdentifierType": "DOI"
+      }
+    ],
+    "relatedItems": [],
+    "sizes": [],
+    "formats": [],
+    "version": null,
+    "rightsList": [
+      {
+        "rightsUri": "info:eu-repo/semantics/openAccess"
+      },
+      {
+        "rights": "Creative Commons Attribution 4.0 International",
+        "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+        "schemeUri": "https://spdx.org/licenses/",
+        "rightsIdentifier": "cc-by-4.0",
+        "rightsIdentifierScheme": "SPDX"
+      }
+    ],
+    "descriptions": [
+      {
+        "description": "This dataset contains the experimental data associated with the manuscript entitled “Electrosynthesis-driven fractionation and structural remodeling of corn starch: Implications for molecular architecture, thermal behavior, and digestibility.” The data support the evaluation of electrosynthesis-assisted electro-fractionation as a non-thermal strategy to modify and separate corn starch assemblies after gelatinization, enzymatic hydrolysis, and physical fractionation.\n\nThe dataset includes compositional, thermal, molecular, colloidal, electrokinetic, and in vitro digestibility parameters for native corn starch, non-electrosynthesized light and heavy fractions, α-amylase-treated fractions, isoamylase-treated fractions, and electrosynthesis-treated counterparts. Specifically, the dataset contains values for yield, moisture, protein, fat, ash, total starch, amylose and amylopectin proportions, DSC thermal transition parameters, molecular weight, radius of gyration, amylopectin chain-length distribution, zeta potential, hydrodynamic diameter, polydispersity index, turbidity, stability index, rapidly digestible starch, slowly digestible starch, resistant starch, and predicted glycemic index.\n\nThe data were generated from three independent processing batches. Each batch included gelatinization, enzymatic hydrolysis when applicable, electrosynthesis-assisted or non-electrosynthesis fractionation, phase separation, washing, and freeze-drying. Analytical measurements were performed on the independently prepared samples, and results are reported as mean ± standard deviation where applicable.\n\nThis dataset can be used to reproduce the statistical comparisons, graphical summaries, principal component analysis, and partial least squares regression presented in the manuscript. It may also be useful for researchers interested in starch fractionation, electrically assisted processing, starch molecular architecture, in vitro digestibility, colloidal stability, and structure-function relationships in food hydrocolloid systems.",
+        "descriptionType": "Abstract"
+      }
+    ],
+    "geoLocations": [],
+    "fundingReferences": [],
+    "url": "https://data.mendeley.com/datasets/t32mzg7bn6",
+    "contentUrl": null,
+    "metadataVersion": 0,
+    "schemaVersion": "http://datacite.org/schema/kernel-4",
+    "source": "api",
+    "isActive": true,
+    "state": "findable",
+    "reason": null,
+    "viewCount": 0,
+    "downloadCount": 0,
+    "referenceCount": 0,
+    "citationCount": 0,
+    "partCount": 0,
+    "partOfCount": 0,
+    "versionCount": 1,
+    "versionOfCount": 0,
+    "created": "2026-05-15T18:23:31Z",
+    "registered": "2026-05-15T18:23:32Z",
+    "published": null,
+    "updated": "2026-05-15T18:23:32Z"
+  },
+  "relationships": {
+    "client": {
+      "data": {
+        "id": "bl.mendeley",
+        "type": "clients"
+      }
+    }
+  }
+}

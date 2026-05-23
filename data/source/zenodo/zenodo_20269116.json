@@ -1,0 +1,147 @@
+{
+  "created": "2026-05-18T11:30:15.999943+00:00",
+  "modified": "2026-05-18T11:42:23.079274+00:00",
+  "id": 20269116,
+  "conceptrecid": "20269115",
+  "doi": "10.5281/zenodo.20269116",
+  "conceptdoi": "10.5281/zenodo.20269115",
+  "doi_url": "https://doi.org/10.5281/zenodo.20269116",
+  "metadata": {
+    "title": "Supplementary Data: Structured Unsupervised Framework for Single-Cell Molecular Subtyping of Endometriosis",
+    "doi": "10.5281/zenodo.20269116",
+    "publication_date": "2026-05-18",
+    "description": "<p>Supplementary computational outputs for the manuscript \"Structured Unsupervised Framework for Single-Cell Molecular Subtyping of Endometriosis\". All analyses were performed on the publicly available GSE213216 single-cell RNA sequencing dataset (Gene Expression Omnibus). This deposit contains seven folders: (1) annotation_audit, containing the cluster annotation audit trail, revision logs, and NK cell barcode mappings; (2) differential_expression, containing between-subtype and within-subtype tissue differential expression results; (3) figures, containing all manuscript and supplementary figures in PDF and PNG format; (4) marker_genes, containing the highly variable gene list, cluster markers, and canonical marker detection records; (5) stability_analysis, containing clustering stability ARI values under neighbourhood and subsampling perturbation; (6) statistics, containing pipeline-stage summary statistics for all eight analysis stages from loading through subtype refinement; (7) tables, containing final formatted tables for tissue-class and subtype classification tasks. All tabular data are provided as CSV files. The primary data source (GSE213216) is available at https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE213216.</p>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Awal, Aisha",
+        "affiliation": "Federal University of Technology Minna",
+        "orcid": "0009-0005-1118-3644"
+      },
+      {
+        "name": "Abisoye, Opeyemi Aderiike",
+        "affiliation": "Federal University of Technology Minna"
+      },
+      {
+        "name": "Alhassan, John Kolo",
+        "affiliation": "Federal University of Technology Minna"
+      },
+      {
+        "name": "Kudu, Muhammad Muhammad",
+        "affiliation": "Federal University of Technology Minna"
+      }
+    ],
+    "keywords": [
+      "single-cell RNA sequencing",
+      "scrna",
+      "scanpy"
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE213216",
+        "relation": "cites",
+        "resource_type": "dataset",
+        "scheme": "url"
+      }
+    ],
+    "version": "1.0.0",
+    "language": "eng",
+    "custom": {
+      "code:programmingLanguage": [
+        {
+          "id": "python",
+          "title": {
+            "en": "Python"
+          }
+        }
+      ]
+    },
+    "resource_type": {
+      "title": "Dataset",
+      "type": "dataset"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "20269115"
+          }
+        }
+      ]
+    }
+  },
+  "title": "Supplementary Data: Structured Unsupervised Framework for Single-Cell Molecular Subtyping of Endometriosis",
+  "links": {
+    "self": "https://zenodo.org/api/records/20269116",
+    "self_html": "https://zenodo.org/records/20269116",
+    "preview_html": "https://zenodo.org/records/20269116?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.20269116",
+    "self_doi": "https://doi.org/10.5281/zenodo.20269116",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.20269116",
+    "reserve_doi": "https://zenodo.org/api/records/20269116/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/20269115",
+    "parent_html": "https://zenodo.org/records/20269115",
+    "parent_doi": "https://doi.org/10.5281/zenodo.20269115",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.20269115",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:20269116/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:20269116/sequence/default",
+    "files": "https://zenodo.org/api/records/20269116/files",
+    "media_files": "https://zenodo.org/api/records/20269116/media-files",
+    "archive": "https://zenodo.org/api/records/20269116/files-archive",
+    "archive_media": "https://zenodo.org/api/records/20269116/media-files-archive",
+    "latest": "https://zenodo.org/api/records/20269116/versions/latest",
+    "latest_html": "https://zenodo.org/records/20269116/latest",
+    "versions": "https://zenodo.org/api/records/20269116/versions",
+    "draft": "https://zenodo.org/api/records/20269116/draft",
+    "access_links": "https://zenodo.org/api/records/20269116/access/links",
+    "access_grants": "https://zenodo.org/api/records/20269116/access/grants",
+    "access_users": "https://zenodo.org/api/records/20269116/access/users",
+    "access_request": "https://zenodo.org/api/records/20269116/access/request",
+    "access": "https://zenodo.org/api/records/20269116/access",
+    "communities": "https://zenodo.org/api/records/20269116/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/20269116/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/20269116/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/20269116/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/20269116/quota-increase",
+    "requests": "https://zenodo.org/api/records/20269116/requests"
+  },
+  "updated": "2026-05-18T11:42:23.079274+00:00",
+  "recid": "20269116",
+  "revision": 6,
+  "files": [
+    {
+      "id": "c53428e5-c802-4f5a-b8f8-d7363e3eb4b8",
+      "key": "supplementary data.zip",
+      "size": 214646566,
+      "checksum": "md5:935d800d69ee7f30a266a7f8b1ad3594",
+      "links": {
+        "self": "https://zenodo.org/api/records/20269116/files/supplementary%20data.zip/content"
+      }
+    }
+  ],
+  "swh": null,
+  "owners": [
+    {
+      "id": "1651688"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 0,
+    "unique_downloads": 0,
+    "views": 0,
+    "unique_views": 0,
+    "version_downloads": 0,
+    "version_unique_downloads": 0,
+    "version_unique_views": 0,
+    "version_views": 0
+  },
+  "state": "done",
+  "submitted": true
+}

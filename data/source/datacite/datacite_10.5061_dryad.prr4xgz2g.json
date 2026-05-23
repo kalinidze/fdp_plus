@@ -1,0 +1,410 @@
+{
+  "id": "10.5061/dryad.prr4xgz2g",
+  "type": "dois",
+  "attributes": {
+    "doi": "10.5061/dryad.prr4xgz2g",
+    "identifiers": [],
+    "creators": [
+      {
+        "name": "Mira Hernandez, Juliana",
+        "nameType": "Personal",
+        "givenName": "Juliana",
+        "familyName": "Mira Hernandez",
+        "affiliation": [
+          "University of California, Davis",
+          "Universidad de Antioquia"
+        ],
+        "nameIdentifiers": []
+      },
+      {
+        "name": "Bailey, Logan",
+        "nameType": "Personal",
+        "givenName": "Logan",
+        "familyName": "Bailey",
+        "affiliation": [
+          "University of Washington"
+        ],
+        "nameIdentifiers": []
+      },
+      {
+        "name": "Salemme, Victoria",
+        "nameType": "Personal",
+        "givenName": "Victoria",
+        "familyName": "Salemme",
+        "affiliation": [
+          "University of California, Davis"
+        ],
+        "nameIdentifiers": []
+      },
+      {
+        "name": "Ko, Christopher",
+        "nameType": "Personal",
+        "givenName": "Christopher",
+        "familyName": "Ko",
+        "affiliation": [
+          "University of California, Davis"
+        ],
+        "nameIdentifiers": []
+      },
+      {
+        "name": "Shen, Erin",
+        "nameType": "Personal",
+        "givenName": "Erin",
+        "familyName": "Shen",
+        "affiliation": [
+          "University of California, Davis"
+        ],
+        "nameIdentifiers": []
+      },
+      {
+        "name": "Ngim, Megan",
+        "nameType": "Personal",
+        "givenName": "Megan",
+        "familyName": "Ngim",
+        "affiliation": [
+          "University of California, Davis"
+        ],
+        "nameIdentifiers": []
+      },
+      {
+        "name": "Hoang, Duong",
+        "nameType": "Personal",
+        "givenName": "Duong",
+        "familyName": "Hoang",
+        "affiliation": [
+          "University of California, Davis"
+        ],
+        "nameIdentifiers": []
+      },
+      {
+        "name": "Corea, Melissa",
+        "nameType": "Personal",
+        "givenName": "Melissa",
+        "familyName": "Corea",
+        "affiliation": [
+          "University of California, Davis"
+        ],
+        "nameIdentifiers": []
+      },
+      {
+        "name": "Bossuyt, Julie",
+        "nameType": "Personal",
+        "givenName": "Julie",
+        "familyName": "Bossuyt",
+        "affiliation": [
+          "University of California, Davis"
+        ],
+        "nameIdentifiers": []
+      },
+      {
+        "name": "Davis, Jennifer",
+        "nameType": "Personal",
+        "givenName": "Jennifer",
+        "familyName": "Davis",
+        "affiliation": [
+          "University of Washington"
+        ],
+        "nameIdentifiers": []
+      },
+      {
+        "name": "Bers, Donald",
+        "nameType": "Personal",
+        "givenName": "Donald",
+        "familyName": "Bers",
+        "affiliation": [
+          "University of California, Davis"
+        ],
+        "nameIdentifiers": []
+      },
+      {
+        "name": "Hegyi, Bence",
+        "nameType": "Personal",
+        "givenName": "Bence",
+        "familyName": "Hegyi",
+        "affiliation": [
+          "University of California, Davis"
+        ],
+        "nameIdentifiers": [
+          {
+            "schemeUri": "https://orcid.org",
+            "nameIdentifier": "https://orcid.org/0000-0003-3113-221X",
+            "nameIdentifierScheme": "ORCID"
+          }
+        ]
+      }
+    ],
+    "titles": [
+      {
+        "title": "Data from: Empagliflozin restores cardiac function in obese-diabetic HFpEF mice but further alters gene expression"
+      }
+    ],
+    "publisher": "Dryad",
+    "container": {},
+    "publicationYear": 2026,
+    "subjects": [
+      {
+        "subject": "FOS: Basic medicine",
+        "schemeUri": "https://web-archive.oecd.org/2012-06-15/138575-38235147.pdf",
+        "subjectScheme": "fos"
+      },
+      {
+        "subject": "FOS: Basic medicine",
+        "schemeUri": "http://www.oecd.org/science/inno/38235147.pdf",
+        "subjectScheme": "Fields of Science and Technology (FOS)"
+      },
+      {
+        "subject": "FOS: Health sciences",
+        "schemeUri": "https://web-archive.oecd.org/2012-06-15/138575-38235147.pdf",
+        "subjectScheme": "fos"
+      },
+      {
+        "subject": "FOS: Health sciences",
+        "schemeUri": "http://www.oecd.org/science/inno/38235147.pdf",
+        "subjectScheme": "Fields of Science and Technology (FOS)"
+      },
+      {
+        "subject": "Heart failure",
+        "schemeUri": "https://github.com/PLOS/plos-thesaurus",
+        "subjectScheme": "PLOS Subject Area Thesaurus"
+      },
+      {
+        "subject": "Ion channels",
+        "schemeUri": "https://github.com/PLOS/plos-thesaurus",
+        "subjectScheme": "PLOS Subject Area Thesaurus"
+      },
+      {
+        "subject": "Calcium signaling",
+        "schemeUri": "https://github.com/PLOS/plos-thesaurus",
+        "subjectScheme": "PLOS Subject Area Thesaurus"
+      },
+      {
+        "subject": "Gene expression",
+        "schemeUri": "https://github.com/PLOS/plos-thesaurus",
+        "subjectScheme": "PLOS Subject Area Thesaurus"
+      },
+      {
+        "subject": "Action potentials",
+        "schemeUri": "https://github.com/PLOS/plos-thesaurus",
+        "subjectScheme": "PLOS Subject Area Thesaurus"
+      },
+      {
+        "subject": "Electrophysiology",
+        "schemeUri": "https://github.com/PLOS/plos-thesaurus",
+        "subjectScheme": "PLOS Subject Area Thesaurus"
+      },
+      {
+        "subject": "HFpEF"
+      },
+      {
+        "subject": "empagliflozin"
+      }
+    ],
+    "contributors": [],
+    "dates": [
+      {
+        "date": "2026-04-15T02:55:15Z",
+        "dateType": "Created"
+      },
+      {
+        "date": "2026-05-02T20:20:56Z",
+        "dateType": "Submitted"
+      },
+      {
+        "date": "2026-05-15T00:00:00Z",
+        "dateType": "Issued"
+      },
+      {
+        "date": "2026-05-15T00:00:00Z",
+        "dateType": "Available"
+      }
+    ],
+    "language": "en",
+    "types": {
+      "ris": "DATA",
+      "bibtex": "misc",
+      "citeproc": "dataset",
+      "schemaOrg": "Dataset",
+      "resourceType": "dataset",
+      "resourceTypeGeneral": "Dataset"
+    },
+    "relatedIdentifiers": [
+      {
+        "relationType": "IsCitedBy",
+        "relatedIdentifier": "10.1007/s00395-026-01184-7",
+        "relatedIdentifierType": "DOI"
+      },
+      {
+        "relationType": "IsSupplementedBy",
+        "relatedIdentifier": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE285966",
+        "relatedIdentifierType": "URL"
+      }
+    ],
+    "relatedItems": [],
+    "sizes": [
+      "25668165 bytes"
+    ],
+    "formats": [],
+    "version": "6",
+    "rightsList": [
+      {
+        "rights": "Creative Commons Zero v1.0 Universal",
+        "rightsUri": "https://creativecommons.org/publicdomain/zero/1.0/legalcode",
+        "schemeUri": "https://spdx.org/licenses/",
+        "rightsIdentifier": "cc0-1.0",
+        "rightsIdentifierScheme": "SPDX"
+      }
+    ],
+    "descriptions": [
+      {
+        "description": "This dataset contains the source data supporting the article entitled\n Empagliflozin restores cardiac function in obese-diabetic HFpEF\n mice but further alters gene expression. The dataset supports key findings\n on the effects of chronic in vivo empagliflozin treatment on\n excitation-contraction coupling (ECC), electrophysiology, gene\n transcription, and protein expression in a translational two-hit heart\n failure with preserved ejection fraction (HFpEF) mouse model that combines\n the obese-diabetic leptin receptor deficient db/db mice with chronic\n aldosterone infusion (db/db+Aldo). Morphometry, echocardiography,\n cardiomyocyte electrophysiology (action potentials and ionic currents),\n fluorescent Ca imaging, whole-heart RNA sequencing, and immunoblot data\n are included in separate Excel sheets with individual cell data and group\n statistics. The dataset is structured to follow the sequence of data\n presented in the Figures in the article and to ease the navigation between\n the uploaded data files.",
+        "descriptionType": "Abstract"
+      },
+      {
+        "description": "# Data from: Empagliflozin restores cardiac function in obese-diabetic\n HFpEF mice but further alters gene expression Dataset DOI:\n [10.5061/dryad.prr4xgz2g](https://doi.org/10.5061/dryad.prr4xgz2g) ##\n Description of the data and file structure ### Files and variables ####\n File: Fig1_data_Morphometry.xlsx **Description:** This file contains\n morphometric data of leptin receptor (Lepr)-deficient *db/db* mice with\n chronic aldosterone infusion (*db/db*+Aldo) that induced heart failure\n with preserve ejection fraction (HFpEF) and in vehicle-treated wild-type\n mice (WT+Veh) chronically treated with empagliflozin (Empa) *in vivo* for\n 4 weeks. Data structure follows presentation on Figure 1 in the referenced\n article, and data in each figure panel is included in separate excel\n sheets. \"Panel B\" section provides data for blood glucose levels\n (in millimoles per liter), body mass (in grams), plasma B-type natriuretic\n peptide (BNP, in picograms per liter), and pulmonary oedema (quantified as\n wet to dry lung weight ratio). \"Panel C\" section provides data\n for cardiac hypertrophy (quantified as heart weight to tibial length\n ratio, HW/TL, in grams per millimeter), hepatomegaly (liver weight in\n grams), kidney weight (in grams), and sarcopenia (quantified as combined\n gastrocnemius and soleus muscle weights in grams). One male *db/db*+Aldo\n mouse (not treated with empagliflozin) died before the conclusion of the\n study protocol and the missing data is labelled with \"n/a\".\n ##### Variables * Blood glucose levels (in millimoles per liter) * Body\n mass (in grams) * B-type natriuretic peptide (BNP, in picograms per liter)\n * Pulmonary oedema (quantified as wet to dry lung weight ratio) * Cardiac\n hypertrophy (quantified as heart weight to tibial length ratio, HW/TL, in\n grams per millimeter) * Hepatomegaly (liver weight in grams) * Kidney\n weight (in grams) * Sarcopenia (quantified as combined gastrocnemius and\n soleus muscle weights in grams) #### File: Fig2_data_Echocardiography.xlsx\n **Description:** This file contains data with transthoracic\n echocardiography data in leptin receptor (Lepr)-deficient *db/db* mice\n with chronic aldosterone infusion (*db/db*+Aldo) that induced heart\n failure with preserve ejection fraction (HFpEF) and in vehicle-treated\n wild-type mice (WT+Veh) chronically treated with empagliflozin (Empa) *in\n vivo* for 4 weeks. Data structure follows presentation on Figure 2 in the\n referenced article, and data in each figure panel is included in separate\n excel sheets. “Panel B” section provides data on systolic heart function\n parameters: ejection fraction (EF, %), fractional shortening (FS, %), left\n ventricular internal diameter at diastole (LVIDd, in millimeters), and\n left ventricular posterior wall thickness at diastole (LVPWd, in\n millimeters). “Panel C” section provides data on cardiac hypertrophy and\n diastolic heart function parameters: left ventricular (LV) mass (in\n milligrams), early to late filling velocity ratio (ratio between mitral E\n wave and A wave, E/A), ratio between mitral E wave and e’ wave\n (E/e'), and left atrial (LA) area (in square millimeters). One male\n *db/db*+Aldo mouse (not treated with empagliflozin) died before the\n conclusion of the study protocol and the missing data is labelled with\n \"n/a\". ##### Variables * Ejection fraction (EF, in percentage) *\n Fractional shortening (FS, in percentage) * Left atrial area (LA area, in\n square millimeters) * Left ventricular internal diameter at diastole\n (LVIDs, in millimeters) * Left ventricular mass (LV Mass, in milligrams) *\n Early to late filling velocity ratio (ratio between mitral E wave and A\n wave, E/A) * Ratio between mitral E wave and e’ wave (E/e') * Left\n ventricular posterior wall thickness at diastole (LVPWd, in millimeters)\n #### File: Fig3_data_AP-parameters.xlsx **Description:** This file\n contains data on ventricular cardiomyocyte action potentials (APs) in\n leptin receptor (Lepr)-deficient *db/db* mice with chronic aldosterone\n infusion (*db/db*+Aldo) that induced heart failure with preserve ejection\n fraction (HFpEF) and in vehicle-treated wild-type mice (WT+Veh)\n chronically treated with empagliflozin (Empa) *in vivo* for 4-wks. Data\n structure follows presentation on Figure 3 in the referenced article, and\n data in each figure panel is included in separate excel sheets. “Panel A”\n section provides typical AP waveforms data (time in milliseconds and\n membrane voltage in millivolts) at 1 Hz steady-state pacing. “Panel B”\n section provides fifty consecutive AP duration at 90% repolarization\n (APD~90~) data at 1 Hz steady-state pacing (time in seconds, APD~90~ in\n milliseconds) and the frequency-dependence of APD~90~ (pacing rate in\n Hertz, APD~90~ in milliseconds). “Panel C” section provides data on key AP\n parameters, including resting membrane potential (RMP, in millivolts),\n maximal rate of AP upstroke velocity (dV/dt~max~, in volts per second), AP\n duration at 20% repolarization (APD~20~, in milliseconds). Sheet “Panel D”\n provides additional important AP repolarization data, including AP\n duration at 90% repolarization (APD~90~, in milliseconds), short-term\n variability of APD~90~ (STV, in milliseconds) at 1 Hz pacing, and the\n magnitude of APD~90~ alternans (difference between long and short beats)\n at 10 Hz pacing (in milliseconds). ##### Variables * Action potential\n duration at 20% repolarization (APD~20~, in milliseconds) * Action\n potential duration at 90% repolarization (APD~90~, in milliseconds) *\n APD~90~ alternans magnitude (in milliseconds) * Maximal upstroke velocity\n (dV/dt~max~, in volts per second) * Resting membrane potential (RMP, in\n millivolts) * Short-term variability of APD~90~ (STV, in milliseconds)\n #### File: Fig4_data_DAD.xlsx **Description:** This file contains data on\n delated afterdepolarizations (DADs) recorded in ventricular cardiomyocytes\n following cessation of tachypacing (10 Hz) in vehicle-treated wild-type\n mice (WT+Veh) and in *db/db* mice with chronic aldosterone infusion\n (*db/db*+Aldo) with or without empagliflozin (Empa) *in vivo* treatment.\n Sheet “Panel A” provides representative DAD traces (time in milliseconds\n and membrane voltage in millivolts) and the frequency of DADs (Number of\n DADs per minute). ##### Variables * Delayed afterdepolarization (DAD)\n frequency (Number of DADs per minute) #### File: Fig5_data_IK1_IKv.xlsx\n **Description:** This file contains data on the inward rectifier K^+^\n current (I~K1~) and the voltage-gated K^+^ currents (I~Kv~) in ventricular\n cardiomyocytes isolated from vehicle-treated wild-type mice (WT+Veh) and\n *db/db* mice with chronic aldosterone infusion (*db/db*+Aldo) with or\n without empagliflozin (Empa) *in vivo* treatment. Sheet “Panel A” provides\n typical I~K1~ traces (time in milliseconds and I~K1~ density in amperes\n per farad). Sheet “Panel B” provides data on cell membrane capacitance (in\n picofarads), inward I~K1~ density at -140 millivolts (in amperes per\n farad), and outward I~K1~ density at -40 millivolts (in amperes per\n farad). Sheet “Panel C” provides typical I~Kv~ traces (time in\n milliseconds and I~Kv~ density in amperes per farad). Sheet “Panel D”\n provides data on the current density of the transient outward K^+^ current\n (I~to~), the slowly inactivating K^+^ current (I~K, slow~), and the\n sustained K^+^ current (I~sus~) at +60 millivolts (in amperes per farad).\n These K^+^ currents were separated by biexponential fitting to I~Kv~\n traces. ##### Variables *  Cell membrane capacitance (in picofarads) *\n Inward rectifier K^+^ current (I~K1~) density at -140 millivolts (in\n amperes per farad) * Inward rectifier K^+^ current (I~K1~) density at -40\n millivolts (in amperes per farad) * Slowly inactivating K^+^ current (I~K,\n slow~) density at +60 millivolts (in amperes per farad) * Sustained K^+^\n current (I~sus~) density at +60 millivolts (in amperes per farad) *\n Transient outward K^+^ current (I~to~) density at +60 millivolts (in\n amperes per farad) * Voltage-gated K^+^ current (I~Kv~) density (in\n amperes per farad) #### File: Fig6_data_ICa_L_INa_L.xlsx\n **Description:** This file contains data on the L-type Ca^2+^ current\n (I~Ca,L~) and the late Na^+^ current (I~Na,L~) in ventricular\n cardiomyocytes isolated from vehicle-treated wild-type mice (WT+Veh) and\n *db/db* mice with chronic aldosterone infusion (*db/db*+Aldo) with or\n without empagliflozin (Empa) *in vivo* treatment. Sheet \"Panel\n A\" provides typical I~Ca,L~ traces (time in milliseconds and I~Ca,L~\n density in amperes per farad), and data on the voltage-dependence of\n I~Ca,L~ (current-voltage relationship, I-V, voltage steps are expressed in\n millivolts, and currents are expressed in amperes per farad), and I~Ca,L~\n density at 0 millivolt (in amperes per farad). Sheet \"Panel B\"\n provides typical I~Na,L~ traces (time in milliseconds and I~Na,L~ density\n in amperes per farad) and data on I~Na,L~ density (in amperes per farad).\n ##### Variables * L-type Ca^2+^ current (I~Ca,L~) density (in amperes per\n farad) * Late Na^+^ current (I~Na,L~) density (in amperes per farad) ####\n File: Fig7_data_CaT.xlsx **Description:** This file contains data on\n ventricular cardiomyocyte intracellular Ca^2+^ transient (CaT) in\n vehicle-treated wild-type mice (WT+Veh) and in *db/db* mice with chronic\n aldosterone infusion (*db/db*+Aldo) with or without empagliflozin (Empa)\n *in vivo* treatment. Sheet “Panel A” provides typical CaT traces (time in\n milliseconds and Fluo-4 fluorescence expressed as background corrected\n F/F~0~, where F~0~ is the non-paced baseline fluorescence) at 1 Hz\n steady-state pacing. Sheet “Panel B” provides CaT parameters data,\n including diastolic [Ca^2+^], peak systolic [Ca^2+^], and CaT amplitude\n (difference between baseline and peak fluorescence, normalized to\n non-paced F~0~). Sheet “Panel C” provides additional intracellular Ca^2+^\n handling data, including CaT tau decay (in milliseconds), sarcoplasmic\n reticulum (SR) Ca^2+^ load assessed by rapid caffeine application\n (difference between baseline and peak fluorescence, normalized to\n non-paced F~0~), and diastolic Ca^2+^ spark frequency (number of Ca^2+^\n sparks per 100 micrometer per second). ##### Variables * CaT amplitude\n (difference between baseline and peak fluorescence, normalized to\n non-paced F~0~) * CaT tau decay (in milliseconds) * Sarcoplasmic reticulum\n (SR) Ca^2+^ load assessed by rapid caffeine application (difference\n between baseline and peak fluorescence, normalized to non-paced F~0~) ####\n File: Fig10_data_Immunoblots.xlsx **Description:** This file contains data\n on the protein expression and phosphorylation state of key Ca handling\n proteins in the heart, including sarcoplasmic reticulum Ca^2+^ ATPase 2\n (SERCA2) , Ca^2+^/calmodulin-dependent protein kinase II (CaMKII), and\n phospholamban (PLN), in vehicle-treated wild-type mice (WT+Veh) and in\n *db/db* mice with chronic aldosterone infusion (*db/db*+Aldo) with or\n without empagliflozin (Empa) *in vivo* treatment. Sheet “Panel B” provides\n data on the expression of SERCA2, CaMKII, and its autophosphorylation at\n threonine 287 (pT287) site. Expression of SERCA2 and CaMKII was assessed\n relative to GAPDH, and all reported values are normalized to WT+Vehicle.\n Sheet “Panel D” provided data on the expression and phosphorylation of PLN\n at serine 16 (pS16) and threonine 17 (pT17) site. Expression of PLN was\n assessed relative to GAPDH, and all reported values are normalized to\n WT+Vehicle. ##### Variables * SERCA2/GAPDH immunoblot intensity\n (normalized to WT+Vehicle control) * CaMKII/GAPDH immunoblot intensity\n (normalized to WT+Vehicle control) * pT287 to total CaMKII immunoblot\n intensity (normalized to WT+Vehicle control) * PLN/GAPDH immunoblot\n intensity (normalized to WT+Vehicle control) * pS16 to total PLN\n immunoblot intensity (normalized to WT+Vehicle control) * pT17 to total\n PLN immunoblot intensity (normalized to WT+Vehicle control) #### File:\n RNAseq.zip **Description:** This compressed file contains 7 Excel files\n with RNA-sequencing data. \"Online Resource\n 1_HFpEFvsControl_DEGenes.xslx\" provides differentially expressed\n genes (DEGs) in leptin receptor-deficient *db/db* mice with chronic\n aldosterone infusion (*db/db*+Aldo) versus wild-type vehicle controls\n (WT+Veh) murine hearts. Merged and sex-specific results (“Both sexes”,\n “Female only”, and “Male only”) are provided in separate sheets.\n \"Online Resource 2_HFpEF+EMPAvsControl+EMPA_DEGenes.xlsx\"\n provides differentially expressed genes (DEGs) empagliflozin\n (Empa)-treated leptin receptor-deficient *db/db* mice with chronic\n aldosterone infusion (*db/db*+Aldo) versus wild-type vehicle control\n (WT+Veh) murine hearts. Merged and sex-specific results (“Both sexes”,\n “Female only”, and “Male only”) are provided in separate sheets.\n \"Online Resource 3_DEGenes_comparison_by_condition_sex.xlsx\"\n provides differentially expressed genes (DEGs) in *db/db* mice with\n chronic aldosterone infusion (*db/db*+Aldo) and vehicle-treated wild-type\n mice (WT+Veh) with or without empagliflozin (Empa) *in vivo* treatment,\n and separately in males and females. DEGs in both sexes and\n sex-differences are shown in separate excel sheets. \"Online Resource\n 4_GOTerms_by_condition.xlsx\" provides Gene Ontology (GO) biological\n processes in *db/db* mice with chronic aldosterone infusion (*db/db*+Aldo)\n and vehicle-treated wild-type mice (WT+Veh) with or without empagliflozin\n (Empa) *in vivo* treatment. Differentially downregulated and upregulated\n processes between each group are provided in separate excel sheets.\n \"Online Resource 5_GOTerms_by_sex.xlsx\" provides data on\n sex-specific Gene Ontology (GO) biological processes in *db/db* mice with\n chronic aldosterone infusion (*db/db*+Aldo) and vehicle-treated wild-type\n mice (WT+Veh) with or without empagliflozin (Empa) *in vivo*\n treatment. Differentially downregulated and upregulated processes in male\n and female animals are provided in separate excel sheets. \"Online\n Resource 6_kmeanclusters_clusters_allgenes.xlsx\" provides data on 5\n distinct clusters of genes differentially expressed between control and\n heart failure with preserved ejection fraction (HFpEF) samples following\n K-nearest neighbor (KNN) clustering. \"Online Resource\n 7_GOTerms_cluster3-4.xlsx\" provides data on Gene Ontology (GO)\n biological processes in cluster 3 and 4, identified by K-nearest neighbor\n (KNN) clustering of differentially expressed genes. ##### Variables * Gene\n ID refers to mouse Ensembl ID * BaseMean refers to the average RNA count *\n log2FoldChange refers to the change in RNA expression relative to its\n respective control, expressed as log2 value * lfcSE refers to the standard\n error of log2FoldChange * stat refers to the Wald test statistics, the\n lof2FoldChange divided by lfcSE * pvalue refers to the exact raw p value *\n padj refers to the adjusted p value for false discovery rate * EntrezID\n (or GeneID) refers to a unique, stable numerical identifier assigned to\n genes by the National Center for Biotechnology Information (NCBI) * Symbol\n refers to the abbreviation for a specific gene * Description refers to the\n full name of each gene ## Code/software Microsoft Excel can be used to\n view the data files. ## Access information Other publicly accessible\n locations of the data: * GEO (accession number: GSE285966) Data was\n derived from the following sources: * N/A",
+        "descriptionType": "TechnicalInfo"
+      }
+    ],
+    "geoLocations": [],
+    "fundingReferences": [
+      {
+        "awardUri": "https://reporter.nih.gov/project-details/10677715",
+        "schemeUri": "https://ror.org",
+        "awardTitle": "Project 2 (Bers)",
+        "funderName": "National Heart Lung and Blood Institute",
+        "awardNumber": "5P01HL141084-05",
+        "funderIdentifier": "https://ror.org/012pb6c26",
+        "funderIdentifierType": "ROR"
+      },
+      {
+        "awardUri": "https://reporter.nih.gov/project-details/11052533",
+        "schemeUri": "https://ror.org",
+        "awardTitle": "\n        Integrating Transcriptome Reprogramming Into Cardiac Plasticity\n        Regulatory Mechanisms\n      ",
+        "funderName": "National Heart Lung and Blood Institute",
+        "awardNumber": "5R01HL141187-07",
+        "funderIdentifier": "https://ror.org/012pb6c26",
+        "funderIdentifierType": "ROR"
+      },
+      {
+        "awardUri": "https://reporter.nih.gov/project-details/11128760",
+        "schemeUri": "https://ror.org",
+        "awardTitle": "Uncovering The Mechanogenomic Basis For Cardiac Plasticity",
+        "funderName": "National Heart Lung and Blood Institute",
+        "awardNumber": "5R01HL142624-06",
+        "funderIdentifier": "https://ror.org/012pb6c26",
+        "funderIdentifierType": "ROR"
+      },
+      {
+        "awardUri": "https://reporter.nih.gov/project-details/11135507",
+        "schemeUri": "https://ror.org",
+        "awardTitle": "CaMKII activation and regulation in adult cardiac myocytes",
+        "funderName": "National Heart Lung and Blood Institute",
+        "awardNumber": "5R01HL142282-08",
+        "funderIdentifier": "https://ror.org/012pb6c26",
+        "funderIdentifierType": "ROR"
+      },
+      {
+        "awardUri": "https://reporter.nih.gov/project-details/11115616",
+        "schemeUri": "https://ror.org",
+        "awardTitle": "\n        Regulators of Myofibroblast State Stability & Fibrotic\n        Responsiveness of the Heart\n      ",
+        "funderName": "National Heart Lung and Blood Institute",
+        "awardNumber": "5R01HL162229-04",
+        "funderIdentifier": "https://ror.org/012pb6c26",
+        "funderIdentifierType": "ROR"
+      },
+      {
+        "awardUri": "https://reporter.nih.gov/project-details/11124871",
+        "schemeUri": "https://ror.org",
+        "awardTitle": "Phenotype-specific models, mechanisms, and treatment of HFpEF",
+        "funderName": "National Heart Lung and Blood Institute",
+        "awardNumber": "5R01HL171057-02",
+        "funderIdentifier": "https://ror.org/012pb6c26",
+        "funderIdentifierType": "ROR"
+      },
+      {
+        "awardUri": "https://reporter.nih.gov/project-details/11172509",
+        "schemeUri": "https://ror.org",
+        "awardTitle": "\n        Investigating the Role of MBNL1 in Maintaining Cardiomyocyte Terminal\n        Differentiation.\n      ",
+        "funderName": "National Heart Lung and Blood Institute",
+        "awardNumber": "5F30HL163926-04",
+        "funderIdentifier": "https://ror.org/012pb6c26",
+        "funderIdentifierType": "ROR"
+      },
+      {
+        "schemeUri": "https://ror.org",
+        "awardTitle": "\n        Molecular regulation and therapeutic targeting of the late sodium\n        current in HFpEF\n      ",
+        "funderName": "American Heart Association",
+        "awardNumber": "23CDA1051603",
+        "funderIdentifier": "https://ror.org/013kjyp64",
+        "funderIdentifierType": "ROR"
+      },
+      {
+        "schemeUri": "https://ror.org",
+        "awardTitle": "\n        Targeting CaMKII O‐GlcNAcylation in heart failure with preserved\n        ejection fraction\n      ",
+        "funderName": "Health Resources in Action",
+        "funderIdentifier": "https://ror.org/01ctnwa22",
+        "funderIdentifierType": "ROR"
+      },
+      {
+        "awardUri": "https://reporter.nih.gov/project-details/10889130",
+        "schemeUri": "https://ror.org",
+        "awardTitle": "Diabetic mouse model of heart failure with preserved ejection fraction",
+        "funderName": "National Institute of Diabetes and Digestive and Kidney Diseases",
+        "awardNumber": "5P30DK116074-08",
+        "funderIdentifier": "https://ror.org/00adh9b73",
+        "funderIdentifierType": "ROR"
+      },
+      {
+        "schemeUri": "https://ror.org",
+        "funderName": "Ministerio de Ciencia, Tecnología e Innovación",
+        "funderIdentifier": "https://ror.org/03fd5ne08",
+        "funderIdentifierType": "ROR"
+      },
+      {
+        "awardUri": "https://reporter.nih.gov/project-details/11252579",
+        "schemeUri": "https://ror.org",
+        "awardTitle": "Calmodulin and Regulation of Cardiac Ryanodine Receptor and CaMKII",
+        "funderName": "National Heart Lung and Blood Institute",
+        "awardNumber": "5R01HL092097-14",
+        "funderIdentifier": "https://ror.org/012pb6c26",
+        "funderIdentifierType": "ROR"
+      },
+      {
+        "awardUri": "https://reporter.nih.gov/project-details/10335635",
+        "schemeUri": "https://ror.org",
+        "awardTitle": "Postbaccalaureate Research Education Program at UC Davis",
+        "funderName": "National Institute of General Medical Sciences",
+        "awardNumber": "2R25GM116690-06",
+        "funderIdentifier": "https://ror.org/04q48ey07",
+        "funderIdentifierType": "ROR"
+      }
+    ],
+    "url": "https://datadryad.org/dataset/doi:10.5061/dryad.prr4xgz2g",
+    "contentUrl": null,
+    "metadataVersion": 0,
+    "schemaVersion": "http://datacite.org/schema/kernel-4",
+    "source": "mds",
+    "isActive": true,
+    "state": "findable",
+    "reason": null,
+    "viewCount": 0,
+    "downloadCount": 0,
+    "referenceCount": 0,
+    "citationCount": 0,
+    "partCount": 0,
+    "partOfCount": 0,
+    "versionCount": 0,
+    "versionOfCount": 0,
+    "created": "2026-05-15T08:58:26Z",
+    "registered": "2026-05-15T08:58:28Z",
+    "published": null,
+    "updated": "2026-05-15T08:58:28Z"
+  },
+  "relationships": {
+    "client": {
+      "data": {
+        "id": "dryad.dryad",
+        "type": "clients"
+      }
+    }
+  }
+}

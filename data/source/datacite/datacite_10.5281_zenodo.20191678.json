@@ -1,0 +1,126 @@
+{
+  "id": "10.5281/zenodo.20191678",
+  "type": "dois",
+  "attributes": {
+    "doi": "10.5281/zenodo.20191678",
+    "identifiers": [
+      {
+        "identifier": "oai:zenodo.org:20191678",
+        "identifierType": "oai"
+      }
+    ],
+    "creators": [
+      {
+        "name": "Yiyang, Wang",
+        "nameType": "Personal",
+        "givenName": "Wang",
+        "familyName": "Yiyang",
+        "affiliation": [
+          "Australian National University"
+        ],
+        "nameIdentifiers": [
+          {
+            "nameIdentifier": "0009-0009-6974-6170",
+            "nameIdentifierScheme": "ORCID"
+          }
+        ]
+      },
+      {
+        "name": "Corry, Ben",
+        "nameType": "Personal",
+        "givenName": "Ben",
+        "familyName": "Corry",
+        "affiliation": [
+          "Australian National University"
+        ],
+        "nameIdentifiers": [
+          {
+            "nameIdentifier": "0000-0002-6324-442X",
+            "nameIdentifierScheme": "ORCID"
+          }
+        ]
+      }
+    ],
+    "titles": [
+      {
+        "title": "Dataset of \"Martini 3 overestimates lipid scrambling by membrane proteins\""
+      }
+    ],
+    "publisher": "Zenodo",
+    "container": {},
+    "publicationYear": 2026,
+    "subjects": [],
+    "contributors": [],
+    "dates": [
+      {
+        "date": "2026-05-15",
+        "dateType": "Issued"
+      }
+    ],
+    "language": null,
+    "types": {
+      "ris": "DATA",
+      "bibtex": "misc",
+      "citeproc": "dataset",
+      "schemaOrg": "Dataset",
+      "resourceType": "",
+      "resourceTypeGeneral": "Dataset"
+    },
+    "relatedIdentifiers": [
+      {
+        "relationType": "IsVersionOf",
+        "relatedIdentifier": "10.5281/zenodo.20191677",
+        "relatedIdentifierType": "DOI"
+      }
+    ],
+    "relatedItems": [],
+    "sizes": [],
+    "formats": [],
+    "version": null,
+    "rightsList": [
+      {
+        "rights": "Creative Commons Attribution 4.0 International",
+        "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+        "schemeUri": "https://spdx.org/licenses/",
+        "rightsIdentifier": "cc-by-4.0",
+        "rightsIdentifierScheme": "SPDX"
+      }
+    ],
+    "descriptions": [
+      {
+        "description": "This repository contains the source data and simulation inputs used for “Martini 3 Overestimates Lipid Scrambling by Membrane Proteins.”\n\nDue to storage limitations, we provide the simulation input files, along with key GROMACS outputs, including structure files (.gro) from energy minimisation (em), equilibration (eq1 and eq2), and production molecular dynamics (MD), as well as the corresponding md.tpr files. These files should be sufficient to reproduce the simulation trajectories. If additional files are required, or for any questions related to this dataset, please feel free to contact the authors.\n\nPlease see the paper for the methodological details.\n\nContents and description\n\nscrambling_dataset.tar.gz  \n\nThe dataset is organised using the following directory structure: /<forcefield_or_restraints>/<protein>/<prep_and_analysis>\n\n\n\nThe dataset contains four top-level directories for main simulation conditions: Martini 2 (M2), Martini 3 (M3), Martini 3 modification (M3_modification) and experimental restraints (restraints) simulations . \n\nWithin each of the four directories, a separate folder is provided for each protein. Each protein folder contains two subdirectories: prep and analysis. \n\n\n\nThe prep subdirectory contains simulation input files including protein structure, topology, Parameter (.mdp) files etc. \n\nThe analysis subdirectroy contains key simulation outputs including .gro files from energy minization (em), eqaulibration (eq1 & eq2) and production MD (md) and md.tpr file.  Files with the suffix *-pm.gro contain only the protein and membrane (stripped of their water and ions). \n\n\n\n\n ",
+        "descriptionType": "Abstract"
+      }
+    ],
+    "geoLocations": [],
+    "fundingReferences": [],
+    "url": "https://zenodo.org/doi/10.5281/zenodo.20191678",
+    "contentUrl": null,
+    "metadataVersion": 0,
+    "schemaVersion": "http://datacite.org/schema/kernel-4",
+    "source": "api",
+    "isActive": true,
+    "state": "findable",
+    "reason": null,
+    "viewCount": 0,
+    "downloadCount": 0,
+    "referenceCount": 0,
+    "citationCount": 0,
+    "partCount": 0,
+    "partOfCount": 0,
+    "versionCount": 0,
+    "versionOfCount": 0,
+    "created": "2026-05-15T10:54:51Z",
+    "registered": "2026-05-15T10:54:51Z",
+    "published": null,
+    "updated": "2026-05-15T10:54:51Z"
+  },
+  "relationships": {
+    "client": {
+      "data": {
+        "id": "cern.zenodo",
+        "type": "clients"
+      }
+    }
+  }
+}

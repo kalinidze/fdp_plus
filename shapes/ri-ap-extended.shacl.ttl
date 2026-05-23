@@ -1,0 +1,351 @@
+##############################################################################
+# RI-AP Extended Conformance Shapes
+# Tier: Extended (SHOULD pass for mature RI nodes)
+# Severity: sh:Warning (non-conformant but accepted)
+# Version: 1.1.0
+##############################################################################
+
+@prefix sh:    <http://www.w3.org/ns/shacl#> .
+@prefix dcat:  <http://www.w3.org/ns/dcat#> .
+@prefix dct:   <http://purl.org/dc/terms/> .
+@prefix foaf:  <http://xmlns.com/foaf/0.1/> .
+@prefix prov:  <http://www.w3.org/ns/prov#> .
+@prefix adms:  <http://www.w3.org/ns/adms#> .
+@prefix xsd:   <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix ri-she: <https://w3id.org/riap/shapes/extended/> .
+
+##############################################################################
+# Extended Catalog Shape
+##############################################################################
+
+ri-she:CatalogExtendedShape a sh:NodeShape ;
+    sh:targetClass dcat:Catalog ;
+    rdfs:label "RI-AP Extended: Catalog"@en ;
+
+    # R: Language
+    sh:property [
+        sh:path dct:language ;
+        sh:minCount 1 ;
+        sh:nodeKind sh:IRI ;
+        sh:name "language"@en ;
+        sh:description "The language(s) of the catalog metadata."@en ;
+        sh:severity sh:Warning ;
+    ] ;
+
+    # R: Theme taxonomy
+    sh:property [
+        sh:path dcat:themeTaxonomy ;
+        sh:minCount 1 ;
+        sh:nodeKind sh:IRI ;
+        sh:name "themeTaxonomy"@en ;
+        sh:description "A knowledge organization system used to classify datasets."@en ;
+        sh:severity sh:Warning ;
+    ] ;
+
+    # R: Rights
+    sh:property [
+        sh:path dct:rights ;
+        sh:minCount 1 ;
+        sh:name "rights"@en ;
+        sh:severity sh:Warning ;
+    ] ;
+
+    # R: Homepage
+    sh:property [
+        sh:path foaf:homepage ;
+        sh:maxCount 1 ;
+        sh:nodeKind sh:IRI ;
+        sh:name "homepage"@en ;
+        sh:severity sh:Warning ;
+    ] ;
+
+    # R: Modified date
+    sh:property [
+        sh:path dct:modified ;
+        sh:maxCount 1 ;
+        sh:or (
+            [ sh:datatype xsd:date ]
+            [ sh:datatype xsd:dateTime ]
+        ) ;
+        sh:name "modified"@en ;
+        sh:severity sh:Warning ;
+    ] .
+
+##############################################################################
+# Extended CatalogRecord Shape
+##############################################################################
+
+ri-she:CatalogRecordExtendedShape a sh:NodeShape ;
+    sh:targetClass dcat:CatalogRecord ;
+    rdfs:label "RI-AP Extended: CatalogRecord"@en ;
+
+    # R: Issued date (when the record was first created)
+    sh:property [
+        sh:path dct:issued ;
+        sh:maxCount 1 ;
+        sh:or (
+            [ sh:datatype xsd:date ]
+            [ sh:datatype xsd:dateTime ]
+        ) ;
+        sh:name "issued"@en ;
+        sh:description "Date on which the catalog record was first created."@en ;
+        sh:severity sh:Warning ;
+    ] ;
+
+    # R: Conforms to (profile declaration)
+    sh:property [
+        sh:path dct:conformsTo ;
+        sh:minCount 1 ;
+        sh:nodeKind sh:IRI ;
+        sh:name "conformsTo"@en ;
+        sh:description "The application profile the record conforms to."@en ;
+        sh:severity sh:Warning ;
+    ] .
+
+##############################################################################
+# Extended Dataset Shape
+##############################################################################
+
+ri-she:DatasetExtendedShape a sh:NodeShape ;
+    sh:targetClass dcat:Dataset ;
+    rdfs:label "RI-AP Extended: Dataset"@en ;
+
+    # R: Modified date
+    sh:property [
+        sh:path dct:modified ;
+        sh:minCount 1 ;
+        sh:or (
+            [ sh:datatype xsd:date ]
+            [ sh:datatype xsd:dateTime ]
+        ) ;
+        sh:name "modified"@en ;
+        sh:severity sh:Warning ;
+    ] ;
+
+    # R: Keywords
+    sh:property [
+        sh:path dcat:keyword ;
+        sh:minCount 1 ;
+        sh:datatype xsd:string ;
+        sh:name "keyword"@en ;
+        sh:description "A keyword or tag describing the dataset."@en ;
+        sh:severity sh:Warning ;
+    ] ;
+
+    # R: Theme (from controlled vocabulary)
+    sh:property [
+        sh:path dcat:theme ;
+        sh:minCount 1 ;
+        sh:nodeKind sh:IRI ;
+        sh:name "theme"@en ;
+        sh:description "A category from a controlled vocabulary."@en ;
+        sh:severity sh:Warning ;
+    ] ;
+
+    # R: Spatial coverage
+    sh:property [
+        sh:path dct:spatial ;
+        sh:name "spatial"@en ;
+        sh:description "Spatial coverage of the dataset."@en ;
+        sh:severity sh:Info ;
+    ] ;
+
+    # R: Temporal coverage
+    sh:property [
+        sh:path dct:temporal ;
+        sh:name "temporal"@en ;
+        sh:description "Temporal coverage of the dataset."@en ;
+        sh:severity sh:Info ;
+    ] ;
+
+    # R: Conforms to (profile declaration)
+    sh:property [
+        sh:path dct:conformsTo ;
+        sh:minCount 1 ;
+        sh:nodeKind sh:IRI ;
+        sh:name "conformsTo"@en ;
+        sh:description "An established standard or profile to which the dataset conforms."@en ;
+        sh:severity sh:Warning ;
+    ] ;
+
+    # R: Publisher
+    sh:property [
+        sh:path dct:publisher ;
+        sh:minCount 1 ;
+        sh:nodeKind sh:BlankNodeOrIRI ;
+        sh:name "publisher"@en ;
+        sh:severity sh:Warning ;
+    ] ;
+
+    # R: Access rights
+    sh:property [
+        sh:path dct:accessRights ;
+        sh:minCount 1 ;
+        sh:nodeKind sh:IRI ;
+        sh:name "accessRights"@en ;
+        sh:description "Information about access restrictions."@en ;
+        sh:severity sh:Warning ;
+    ] ;
+
+    # R: Provenance — wasGeneratedBy
+    sh:property [
+        sh:path prov:wasGeneratedBy ;
+        sh:name "wasGeneratedBy"@en ;
+        sh:description "The activity that generated this dataset."@en ;
+        sh:severity sh:Info ;
+    ] ;
+
+    # R: Provenance — wasAttributedTo
+    sh:property [
+        sh:path prov:wasAttributedTo ;
+        sh:name "wasAttributedTo"@en ;
+        sh:description "The agent the dataset is attributed to."@en ;
+        sh:severity sh:Info ;
+    ] .
+
+##############################################################################
+# Extended Distribution Shape
+##############################################################################
+
+ri-she:DistributionExtendedShape a sh:NodeShape ;
+    sh:targetClass dcat:Distribution ;
+    rdfs:label "RI-AP Extended: Distribution"@en ;
+
+    # R: Download URL
+    sh:property [
+        sh:path dcat:downloadURL ;
+        sh:nodeKind sh:IRI ;
+        sh:name "downloadURL"@en ;
+        sh:description "A direct link to a downloadable file."@en ;
+        sh:severity sh:Warning ;
+    ] ;
+
+    # R: Media type (IANA)
+    sh:property [
+        sh:path dcat:mediaType ;
+        sh:nodeKind sh:IRI ;
+        sh:name "mediaType"@en ;
+        sh:description "The media type of the distribution (IANA)."@en ;
+        sh:severity sh:Warning ;
+    ] ;
+
+    # R: Byte size
+    sh:property [
+        sh:path dcat:byteSize ;
+        sh:maxCount 1 ;
+        sh:datatype xsd:nonNegativeInteger ;
+        sh:name "byteSize"@en ;
+        sh:severity sh:Info ;
+    ] ;
+
+    # R: License (distribution-level)
+    sh:property [
+        sh:path dct:license ;
+        sh:nodeKind sh:IRI ;
+        sh:name "license"@en ;
+        sh:severity sh:Warning ;
+    ] ;
+
+    # R: Checksum
+    sh:property [
+        sh:path <http://spdx.org/rdf/terms#checksum> ;
+        sh:name "checksum"@en ;
+        sh:description "A checksum for integrity verification."@en ;
+        sh:severity sh:Info ;
+    ] .
+
+##############################################################################
+# Extended DataService Shape
+##############################################################################
+
+ri-she:DataServiceExtendedShape a sh:NodeShape ;
+    sh:targetClass dcat:DataService ;
+    rdfs:label "RI-AP Extended: DataService"@en ;
+
+    # R: Description
+    sh:property [
+        sh:path dct:description ;
+        sh:minCount 1 ;
+        sh:nodeKind sh:Literal ;
+        sh:name "description"@en ;
+        sh:severity sh:Warning ;
+    ] ;
+
+    # R: Conforms to (API standard)
+    sh:property [
+        sh:path dct:conformsTo ;
+        sh:nodeKind sh:IRI ;
+        sh:name "conformsTo"@en ;
+        sh:description "API standard (e.g., OpenAPI, OGC, SPARQL)."@en ;
+        sh:severity sh:Warning ;
+    ] ;
+
+    # R: Endpoint description
+    sh:property [
+        sh:path dcat:endpointDescription ;
+        sh:nodeKind sh:IRI ;
+        sh:name "endpointDescription"@en ;
+        sh:description "A description of the service endpoints (e.g., OpenAPI doc)."@en ;
+        sh:severity sh:Warning ;
+    ] ;
+
+    # R: License
+    sh:property [
+        sh:path dct:license ;
+        sh:nodeKind sh:IRI ;
+        sh:name "license"@en ;
+        sh:severity sh:Warning ;
+    ] .
+
+##############################################################################
+# Extended Agent Shape
+##############################################################################
+
+ri-she:AgentExtendedShape a sh:NodeShape ;
+    sh:targetClass foaf:Agent ;
+    rdfs:label "RI-AP Extended: Agent"@en ;
+
+    # R: Identifier (ORCID or ROR)
+    sh:property [
+        sh:path dct:identifier ;
+        sh:minCount 1 ;
+        sh:name "identifier"@en ;
+        sh:description "A persistent identifier for the agent (ORCID, ROR)."@en ;
+        sh:severity sh:Warning ;
+    ] ;
+
+    # R: Email
+    sh:property [
+        sh:path foaf:mbox ;
+        sh:maxCount 1 ;
+        sh:nodeKind sh:IRI ;
+        sh:name "mbox"@en ;
+        sh:severity sh:Info ;
+    ] .
+
+##############################################################################
+# Cross-Property Constraints
+##############################################################################
+
+# Note: SHACL-Core cannot express conditional constraints like
+# "if downloadURL then mediaType required" without SPARQL.
+# The mediaType recommendation is already in DistributionExtendedShape.
+# A SHACL-SPARQL version could be added to the Community tier if needed.
+
+##############################################################################
+# PID Pattern Constraints
+##############################################################################
+
+# DOI pattern validation for dataset identifiers
+ri-she:DatasetDOIPattern a sh:NodeShape ;
+    sh:targetClass dcat:Dataset ;
+    rdfs:label "RI-AP Extended: DOI Pattern"@en ;
+    sh:property [
+        sh:path dct:identifier ;
+        sh:pattern "^(https?://doi\\.org/10\\..+|10\\..+/.+)$" ;
+        sh:name "DOI pattern"@en ;
+        sh:description "Dataset identifier should follow DOI format."@en ;
+        sh:severity sh:Info ;
+        sh:message "Dataset identifier does not match DOI pattern. Consider using a DOI."@en ;
+    ] .

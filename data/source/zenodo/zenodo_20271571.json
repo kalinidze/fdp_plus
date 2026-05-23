@@ -1,0 +1,202 @@
+{
+  "created": "2026-05-18T13:16:07.740259+00:00",
+  "modified": "2026-05-18T13:17:26.415408+00:00",
+  "id": 20271571,
+  "conceptrecid": "14228376",
+  "doi": "10.5281/zenodo.20271571",
+  "conceptdoi": "10.5281/zenodo.14228376",
+  "doi_url": "https://doi.org/10.5281/zenodo.20271571",
+  "metadata": {
+    "title": "Complete Mobi-Twin Dataset",
+    "doi": "10.5281/zenodo.20271571",
+    "publication_date": "2026-05-18",
+    "description": "<h1>Complete Mobi-Twin Dataset</h1>\n<h2>In a nutshell</h2>\n<p>The Complete Mobi-Twin dataset is created in the Mobi-Twin (Twin transition and changing patterns of spatial mobility: a regional approach) project funded by the European Union&rsquo;s Horizon Europe Research and Innovation Programme (Grant Agreement no. 101094402).&nbsp;</p>\n<p>This dataset combines existing European-level survey and register datasets with publicly available open and big data sources to produce a data product containing information on mobility flows and regional characteristics from Europe. The dataset is at NUTS 2 (Nomenclature of territorial units for statistics) regional level and covers data from 2005 to 2023. The dataset is an outcome of Mobi-Twin research project.&nbsp;</p>\n<p><strong>The complete dataset includes five interlinked sections:</strong></p>\n<p><strong>1)</strong> Regional characteristics,&nbsp;</p>\n<p><strong>2)</strong> Mobility data,&nbsp;</p>\n<p><strong>3)</strong> Microsimulation data for five pilot regions,&nbsp;</p>\n<p><strong>4)</strong> The Mobi-Twin Survey data,</p>\n<p><strong>5) </strong>The NUTS 2 spatial layers.</p>\n<p>For detailed description of the data and data production please see the include PDF file <a title=\"Complete Mobi-Twin Dataset description\" href=\"https://zenodo.org/records/20271571/files/D1.2_Complete_Mobi-Twin_dataset_v1_1.docx.pdf?download=1\">D1.2_Complete_Mobi-Twin_Dataset_v1_1.pdf</a></p>\n<h2>General Description</h2>\n<p>The regional characteristics dataset provides essential information on the NUTS 2 regions in Europe for understanding and redefining regional attractiveness in the twin transition. This data consists of seven themes ranging from variables describing digitalization and environmental characteristics of the regions to socio-economic, demographic, and typological information.</p>\n<p>The mobility dataset provides information on mobility flows of the three identified mobility forms &ndash; long-term, short-term and circular mobility. The long-term mobility form contains permanent migration and long-term student mobility. The short-term mobility form contains short-term student mobility and seasonal work mobility. The circular mobility form contains long distance commuting, cross-border commuting and multilocal living. The mobility data is extracted from Labour Force Survey data, Twitter data, and Eramus+ mobility data.</p>\n<p>Microsimulation dataset provides essential socio-economic and demographic input data for agent-based modelling in the five case study regions of the Mobi-Twin project. The Mobi-Twin Survey data is a final and clean dataset from the survey conducted during the project, including additional geographical and mobility type profiling variables derived from the initial survey questions. The NUTS 2 spatial layer dataset includes all official versions of the NUTS 2 territorial division.</p>\n<p>This documentation describes in detail the creation and structure of the dataset. The complete dataset can be updated with newer or corrected data during the project. The complete Mobi-Twin dataset will be made openly available after the project ends.</p>\n<p>The Mobi-Twin dataset is a curated collection of five datasets: regional characteristics, mobility flow data, the Mobi-Twin survey data, input data for agent-based modelling in the five pilot regions of the project, and spatial layers for official versions of NUTS 2 division over time.&nbsp;</p>\n<p>The datasets are interconnected to each other based on the unique NUTS 2 identifier code (ID) and mappable via the spatial layer of NUTS 2 regions in Europe (Figure 1). These data have been collected by the Mobi-Twin partners from various sources and are presented in tabular and spatial formats. The dataset is the main output from data collection performed in the beginning of the project and will provide the input data for analyses done later in the project.</p>\n<p>&nbsp;</p>\n<p>Figure 1. The relation between the five sections of the complete Mobi-Twin dataset. Author: Tuomas V&auml;is&auml;nen. <a href=\"https://github.com/DigitalGeographyLab/MobiTwin-Figures/blob/9e4a9ed529ea100ffdb72a7137f8d8bafba533c9/D2.1-Regional%20Attractiveness/D1.2%20Figure%201.png\">Full-sized figure HERE</a>.</p>\n<p><strong>&nbsp;</strong></p>\n<p><strong>The mobility data section </strong>covers seven types of mobility, each of which belongs to one of the three main mobility forms &ndash; long-term, short-term, and circular mobility (Section 2). The long-term mobility form covers permanent migration and long-term student mobility types. This mobility form refers to mobility where the individual is staying in the destination region for longer than 12 months. The short-term mobility form covers short-term student mobility and seasonal work mobility types. This mobility form refers to mobility where the individual is staying in the region for a duration between three and 11 months. Finally, the circular mobility form covers mobility where the mobility between origin and destination region is habitual, frequent, and implies a return trip to the origin region. This form contains the following mobility types: long-distance commuting, cross-border commuting, and multilocal living.</p>\n<p><strong>The regional characteristics data section</strong> of the complete Mobi-Twin dataset provides information on the regions in Europe from 2005 until 2023. These characteristics have been further sectioned into seven themes, that capture different characteristics of these regions. These themes include social fabric, living conditions, economy and labour market, access and connectivity, digitalization, landscape and environment, and finally regional typologies. Each theme includes several variables describing each region throughout the years in the context of the theme. For instance, the social fabric files include variables describing gender balance, population at risk of poverty, income levels and median age of population. The information in the regional characteristics section of the dataset provides essential background information for understanding the mobilities through differences between the receiving and sending regions. To exemplify in the context of the twin transition, student mobility might be better explained by a large difference in the penetration rates of affordable high-speed broadband and mobile internet connections between the regions than climate differences.</p>\n<p><strong>The microsimulation data section</strong> provides a basic regional information on demographics and employment in the five pilot regions for agent-based modelling (Section 4).&nbsp; using the NUTS on its third level (NUTS 3). This data is used to model mobility patterns within the five focus NUTS 2 regions of the project:</p>\n<ul>\n<li>\n<p>Spain: Castilla-La Mancha (ES42)</p>\n</li>\n<li>\n<p>The Netherlands: Groningen (NL11)</p>\n</li>\n<li>\n<p>Italy: Lombardy (ITC4)</p>\n</li>\n<li>\n<p>Greece: Central Macedonia (EL52)</p>\n</li>\n<li>\n<p>Finland: Northern and Eastern Finland (FI1D).</p>\n</li>\n</ul>\n<p>This information consists of tabular data on age/sex structure, marital status, education levels, employment status, and household sizes per NUTS 3 regions that make up the above-mentioned NUTS 2 regions. This data covers the years 2001, 2011, and 2021 where data is available, and some of the years in between depending on data availability per country. Any annual gaps in the data will be filled with interpolation in WP3.</p>\n<p><strong>The Mobi-Twin survey data section</strong> provides survey data on the populations in the five pilot countries regarding their mobility patterns relating to the twin transition (Section 5). The survey data was collected from the Netherlands, Spain, Italy, Greece, and Finland, but also on a more general level from all over Europe. It contains questions on past, current, and future regions of residence, but also on demographics, employment, and attitudes towards the twin transition. The survey data has been processed by the partners to extract mobilities between NUTS 2 regions, to classify respondents as digital nomads, return migrants and retirement migrants, and to provide weights for the respondents.</p>\n<p><strong>The NUTS 2 spatial layer dataset </strong>ensures the interoperability of the four Mobi-Twin datasets with each other (Figure 1), and potential outside sources of the data (Section 6). Here, each data record of the dataset is associated with a NUTS unique code. Regional NUTS 2 regional codes enable enriching mobility flow information with regional characteristics of the origin and destination regions, which is essential for modelling the effects of the twin transition on inter-regional mobilities. Spatial NUTS divisions are available on three levels for statistical analyses of different scopes. Mobi-Twin project focuses on the NUTS 2 level, as that is the level where regional policies are applied, and the availability of the data is better compared to the NUTS 3 or LAU (local area unit) levels.</p>\n<p>&nbsp;</p>\n<h2>Interested to collaborate and use the dataset?</h2>\n<p>Feel free to reach out to Olle J&auml;rv (olle.jarv@helsinki.fi).&nbsp;</p>\n<p>&nbsp;</p>\n<h2>How to cite the Complete Mobi-Twin Dataset?</h2>\n<p>V&auml;is&auml;nen, T., Malekzadeh, M., Havusela, M., Inker&ouml;inen, O. &amp; J&auml;rv, O. (2024) The Complete Mobi-Twin Dataset. DOI: 10.5281/zenodo.14228376</p>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Väisänen, Tuomas",
+        "affiliation": "University of Helsinki",
+        "orcid": "0000-0003-2242-7403"
+      },
+      {
+        "name": "Malekzadeh, Milad",
+        "affiliation": "University of Helsinki",
+        "orcid": "0000-0003-2275-0497"
+      },
+      {
+        "name": "Havusela, Maija",
+        "affiliation": "University of Helsinki",
+        "orcid": "0009-0001-3535-7718"
+      },
+      {
+        "name": "Inkeröinen, Oula",
+        "affiliation": "University of Helsinki",
+        "orcid": "0009-0007-4633-9658"
+      },
+      {
+        "name": "Järv, Olle",
+        "affiliation": "University of Helsinki",
+        "orcid": "0000-0003-3446-1545"
+      }
+    ],
+    "contributors": [
+      {
+        "name": "Panori, Anastasia",
+        "affiliation": "Aristotle University of Thessaloniki",
+        "type": "DataCollector",
+        "orcid": "0000-0002-2551-2032"
+      },
+      {
+        "name": "Ballas, Dimitris",
+        "affiliation": "University of Groningen",
+        "type": "DataCollector",
+        "orcid": "0000-0003-4955-850X"
+      },
+      {
+        "name": "Ziogas, Thanasis",
+        "affiliation": "University of Groningen",
+        "type": "DataCollector",
+        "orcid": "0000-0002-9117-4334"
+      },
+      {
+        "name": "Alfieri, Luca",
+        "affiliation": "Politecnico di Milano",
+        "type": "DataCollector",
+        "orcid": "0000-0001-8437-2933"
+      },
+      {
+        "name": "López-Tamayo, Jordi",
+        "affiliation": "Universitat de Barcelona",
+        "type": "DataCollector",
+        "orcid": "0000-0002-5293-6738"
+      }
+    ],
+    "resource_type": {
+      "title": "Dataset",
+      "type": "dataset"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "grants": [
+      {
+        "code": "101094402",
+        "internal_id": "10.13039/501100000780::101094402",
+        "funder": {
+          "name": "European Commission",
+          "doi": "10.13039/501100000780",
+          "acronym": "EC"
+        },
+        "title": "Twin transition and changing patterns of spatial mobility: a regional approach",
+        "acronym": "MOBI-TWIN",
+        "program": "HORIZON.2.2",
+        "url": "https://cordis.europa.eu/projects/101094402"
+      }
+    ],
+    "communities": [
+      {
+        "id": "eu"
+      },
+      {
+        "id": "mobitwin"
+      }
+    ],
+    "relations": {
+      "version": [
+        {
+          "index": 1,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "14228376"
+          }
+        }
+      ]
+    }
+  },
+  "title": "Complete Mobi-Twin Dataset",
+  "links": {
+    "self": "https://zenodo.org/api/records/20271571",
+    "self_html": "https://zenodo.org/records/20271571",
+    "preview_html": "https://zenodo.org/records/20271571?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.20271571",
+    "self_doi": "https://doi.org/10.5281/zenodo.20271571",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.20271571",
+    "reserve_doi": "https://zenodo.org/api/records/20271571/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/14228376",
+    "parent_html": "https://zenodo.org/records/14228376",
+    "parent_doi": "https://doi.org/10.5281/zenodo.14228376",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.14228376",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:20271571/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:20271571/sequence/default",
+    "files": "https://zenodo.org/api/records/20271571/files",
+    "media_files": "https://zenodo.org/api/records/20271571/media-files",
+    "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:20271571:D1.2_Complete_Mobi-Twin_dataset_v1_1.docx.pdf/full/%5E10,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:20271571:D1.2_Complete_Mobi-Twin_dataset_v1_1.docx.pdf/full/%5E50,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:20271571:D1.2_Complete_Mobi-Twin_dataset_v1_1.docx.pdf/full/%5E100,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:20271571:D1.2_Complete_Mobi-Twin_dataset_v1_1.docx.pdf/full/%5E250,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:20271571:D1.2_Complete_Mobi-Twin_dataset_v1_1.docx.pdf/full/%5E750,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:20271571:D1.2_Complete_Mobi-Twin_dataset_v1_1.docx.pdf/full/%5E1200,/0/default.jpg"
+    },
+    "archive": "https://zenodo.org/api/records/20271571/files-archive",
+    "archive_media": "https://zenodo.org/api/records/20271571/media-files-archive",
+    "latest": "https://zenodo.org/api/records/20271571/versions/latest",
+    "latest_html": "https://zenodo.org/records/20271571/latest",
+    "versions": "https://zenodo.org/api/records/20271571/versions",
+    "draft": "https://zenodo.org/api/records/20271571/draft",
+    "access_links": "https://zenodo.org/api/records/20271571/access/links",
+    "access_grants": "https://zenodo.org/api/records/20271571/access/grants",
+    "access_users": "https://zenodo.org/api/records/20271571/access/users",
+    "access_request": "https://zenodo.org/api/records/20271571/access/request",
+    "access": "https://zenodo.org/api/records/20271571/access",
+    "communities": "https://zenodo.org/api/records/20271571/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/20271571/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/20271571/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/20271571/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/20271571/quota-increase",
+    "requests": "https://zenodo.org/api/records/20271571/requests"
+  },
+  "updated": "2026-05-18T13:17:26.415408+00:00",
+  "recid": "20271571",
+  "revision": 6,
+  "files": [
+    {
+      "id": "462a3bbe-c444-419a-8ab0-674b3b43c504",
+      "key": "D1.2_Complete_Mobi-Twin_dataset_v1_1.docx.pdf",
+      "size": 1451226,
+      "checksum": "md5:9eec43cc107050804c22f9ac56714b1e",
+      "links": {
+        "self": "https://zenodo.org/api/records/20271571/files/D1.2_Complete_Mobi-Twin_dataset_v1_1.docx.pdf/content"
+      }
+    },
+    {
+      "id": "1b04983f-f6e0-4591-932a-a503e7a05c36",
+      "key": "D1.2 Figure 1.png",
+      "size": 276991,
+      "checksum": "md5:6aec1e69f01d37fcdbc5227e944bb211",
+      "links": {
+        "self": "https://zenodo.org/api/records/20271571/files/D1.2%20Figure%201.png/content"
+      }
+    }
+  ],
+  "swh": null,
+  "owners": [
+    {
+      "id": "158457"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 262,
+    "unique_downloads": 202,
+    "views": 1035,
+    "unique_views": 784,
+    "version_downloads": 0,
+    "version_unique_downloads": 0,
+    "version_unique_views": 0,
+    "version_views": 0
+  },
+  "state": "done",
+  "submitted": true
+}

@@ -1,0 +1,139 @@
+{
+  "created": "2026-05-16T12:13:53.780967+00:00",
+  "modified": "2026-05-16T12:13:54.061520+00:00",
+  "id": 20233929,
+  "conceptrecid": "20233928",
+  "doi": "10.5281/zenodo.20233929",
+  "conceptdoi": "10.5281/zenodo.20233928",
+  "doi_url": "https://doi.org/10.5281/zenodo.20233929",
+  "metadata": {
+    "title": "Replication Data for: Numerical Analysis of Blood Flow in Different Synthetic Vascular Grafts for Femoral Artery Bypass Surgery - CFD Meshes and Inlet Waveform",
+    "doi": "10.5281/zenodo.20233929",
+    "publication_date": "2026-05-16",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Bayat, Amir Hossein",
+        "affiliation": null
+      },
+      {
+        "name": "Rassoli, Aisa",
+        "affiliation": null
+      }
+    ],
+    "resource_type": {
+      "title": "Dataset",
+      "type": "dataset"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "20233928"
+          }
+        }
+      ]
+    }
+  },
+  "title": "Replication Data for: Numerical Analysis of Blood Flow in Different Synthetic Vascular Grafts for Femoral Artery Bypass Surgery - CFD Meshes and Inlet Waveform",
+  "links": {
+    "self": "https://zenodo.org/api/records/20233929",
+    "self_html": "https://zenodo.org/records/20233929",
+    "preview_html": "https://zenodo.org/records/20233929?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.20233929",
+    "self_doi": "https://doi.org/10.5281/zenodo.20233929",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.20233929",
+    "reserve_doi": "https://zenodo.org/api/records/20233929/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/20233928",
+    "parent_html": "https://zenodo.org/records/20233928",
+    "parent_doi": "https://doi.org/10.5281/zenodo.20233928",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.20233928",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:20233929/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:20233929/sequence/default",
+    "files": "https://zenodo.org/api/records/20233929/files",
+    "media_files": "https://zenodo.org/api/records/20233929/media-files",
+    "archive": "https://zenodo.org/api/records/20233929/files-archive",
+    "archive_media": "https://zenodo.org/api/records/20233929/media-files-archive",
+    "latest": "https://zenodo.org/api/records/20233929/versions/latest",
+    "latest_html": "https://zenodo.org/records/20233929/latest",
+    "versions": "https://zenodo.org/api/records/20233929/versions",
+    "draft": "https://zenodo.org/api/records/20233929/draft",
+    "access_links": "https://zenodo.org/api/records/20233929/access/links",
+    "access_grants": "https://zenodo.org/api/records/20233929/access/grants",
+    "access_users": "https://zenodo.org/api/records/20233929/access/users",
+    "access_request": "https://zenodo.org/api/records/20233929/access/request",
+    "access": "https://zenodo.org/api/records/20233929/access",
+    "communities": "https://zenodo.org/api/records/20233929/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/20233929/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/20233929/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/20233929/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/20233929/quota-increase",
+    "requests": "https://zenodo.org/api/records/20233929/requests"
+  },
+  "updated": "2026-05-16T12:13:54.061520+00:00",
+  "recid": "20233929",
+  "revision": 4,
+  "files": [
+    {
+      "id": "854963c8-4df2-4d12-aae4-15e8138704b4",
+      "key": "part.CATPart",
+      "size": 93334,
+      "checksum": "md5:fbd1b187e15a801f49528480e52b92e7",
+      "links": {
+        "self": "https://zenodo.org/api/records/20233929/files/part.CATPart/content"
+      }
+    },
+    {
+      "id": "87d377ca-4903-45b3-b74f-b86f09207a29",
+      "key": "Desktopv221file mesh.meshdat",
+      "size": 28643640,
+      "checksum": "md5:2b9cf6e684ef956f898bed0045a7c0b7",
+      "links": {
+        "self": "https://zenodo.org/api/records/20233929/files/Desktopv221file%20mesh.meshdat/content"
+      }
+    },
+    {
+      "id": "40ef0e2b-6950-440b-9d55-a8b9a361c190",
+      "key": "v221file mesh.cgns",
+      "size": 21200896,
+      "checksum": "md5:ae80b6b90919211c746f62a12c08f0bf",
+      "links": {
+        "self": "https://zenodo.org/api/records/20233929/files/v221file%20mesh.cgns/content"
+      }
+    },
+    {
+      "id": "09d5d218-0c4b-4348-88bd-3214552e1405",
+      "key": "inlet- waveform.csv",
+      "size": 54543,
+      "checksum": "md5:d9a5ff538527a2c5d5b878f527e3ed48",
+      "links": {
+        "self": "https://zenodo.org/api/records/20233929/files/inlet-%20waveform.csv/content"
+      }
+    }
+  ],
+  "swh": null,
+  "owners": [
+    {
+      "id": "1649678"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 0,
+    "unique_downloads": 0,
+    "views": 0,
+    "unique_views": 0,
+    "version_downloads": 0,
+    "version_unique_downloads": 0,
+    "version_unique_views": 0,
+    "version_views": 0
+  },
+  "state": "done",
+  "submitted": true
+}

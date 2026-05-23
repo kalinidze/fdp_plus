@@ -1,0 +1,138 @@
+##############################################################################
+# RI-AP: Research Infrastructure Application Profile
+# Version: 1.0.0
+# Based on: DCAT v3, Dublin Core Terms, PROV-O, FOAF, ADMS, SPDX
+# Aligned with: DCAT-AP 3.0, DataCite Metadata Schema 4.5
+# License: CC-BY 4.0
+##############################################################################
+
+@prefix ri-ap: <https://w3id.org/riap/> .
+@prefix dcat:  <http://www.w3.org/ns/dcat#> .
+@prefix dct:   <http://purl.org/dc/terms/> .
+@prefix foaf:  <http://xmlns.com/foaf/0.1/> .
+@prefix prov:  <http://www.w3.org/ns/prov#> .
+@prefix adms:  <http://www.w3.org/ns/adms#> .
+@prefix spdx:  <http://spdx.org/rdf/terms#> .
+@prefix vcard: <http://www.w3.org/2006/vcard/ns#> .
+@prefix skos:  <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:   <http://www.w3.org/2001/XMLSchema#> .
+@prefix owl:   <http://www.w3.org/2002/07/owl#> .
+@prefix prof:  <http://www.w3.org/ns/dx/prof/> .
+
+##############################################################################
+# Profile Declaration
+##############################################################################
+
+ri-ap:profile a prof:Profile ;
+    rdfs:label "Research Infrastructure Application Profile (RI-AP)"@en ;
+    rdfs:comment """A domain-agnostic application profile for describing
+        research infrastructure metadata, aligned with DCAT v3 and
+        DataCite, with tiered SHACL-based conformance."""@en ;
+    prof:isProfileOf <http://www.w3.org/ns/dcat#> ;
+    dct:created "2026-05-17"^^xsd:date ;
+    dct:modified "2026-05-18"^^xsd:date ;
+    dct:creator [
+        foaf:name "Nikolai Kalinin" ;
+        dct:identifier <https://orcid.org/0000-0002-8302-8118>
+    ] ;
+    dct:creator [
+        foaf:name "Nikolay Skvortsov" ;
+        dct:identifier <https://orcid.org/0000-0003-3207-4955>
+    ] ;
+    owl:versionInfo "1.0.0" ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    prof:hasResource ri-ap:core-shapes, ri-ap:extended-shapes,
+                     ri-ap:fdp-shapes, ri-ap:rico-ontology .
+
+ri-ap:core-shapes a prof:ResourceDescriptor ;
+    rdfs:label "Core conformance SHACL shapes"@en ;
+    prof:hasRole <http://www.w3.org/ns/dx/prof/role/constraints> ;
+    prof:hasArtifact <https://w3id.org/riap/shapes/core> ;
+    dct:format <https://www.iana.org/assignments/media-types/text/turtle> .
+
+ri-ap:extended-shapes a prof:ResourceDescriptor ;
+    rdfs:label "Extended conformance SHACL shapes"@en ;
+    prof:hasRole <http://www.w3.org/ns/dx/prof/role/constraints> ;
+    prof:hasArtifact <https://w3id.org/riap/shapes/extended> ;
+    dct:format <https://www.iana.org/assignments/media-types/text/turtle> .
+
+ri-ap:fdp-shapes a prof:ResourceDescriptor ;
+    rdfs:label "FDP compatibility SHACL shapes (optional)"@en ;
+    rdfs:comment "SHACL shapes for FAIR Data Point deployment. Only needed when publishing via FDP."@en ;
+    prof:hasRole <http://www.w3.org/ns/dx/prof/role/constraints> ;
+    prof:hasArtifact <https://w3id.org/riap/shapes/fdp> ;
+    dct:format <https://www.iana.org/assignments/media-types/text/turtle> .
+
+ri-ap:rico-ontology a prof:ResourceDescriptor ;
+    rdfs:label "RICo — Research Infrastructure Core Ontology (optional)"@en ;
+    rdfs:comment "Lightweight ontology extending DCAT/PROV-O with research-process classes (Project, Equipment, Facility) for the Community tier."@en ;
+    prof:hasRole <http://www.w3.org/ns/dx/prof/role/vocabulary> ;
+    prof:hasArtifact <https://w3id.org/riap/ontology/rico/> ;
+    dct:format <https://www.iana.org/assignments/media-types/text/turtle> .
+
+##############################################################################
+# Class Declarations (informational — constraints are in SHACL shapes)
+##############################################################################
+
+# The RI-AP recognizes the following DCAT v3 classes:
+#
+# 1. dcat:Catalog        — An RI node catalog containing datasets and services
+# 2. dcat:CatalogRecord  — A record in the catalog describing a resource
+# 3. dcat:Dataset         — A research dataset within the RI
+# 4. dcat:Distribution    — A specific access form of a dataset
+# 5. dcat:DataService     — An API or service endpoint in the RI
+# 6. foaf:Agent           — A person, organization, or software agent
+#
+# Property obligations per class are defined in the SHACL shapes:
+#   - Core shapes:     enforce Mandatory (M) properties
+#   - Extended shapes:  warn on missing Recommended (R) properties
+#   - Community shapes: user-defined for Optional (O) properties
+
+##############################################################################
+# Vocabulary Bindings
+##############################################################################
+
+# Licenses — bound to SPDX License List
+# Properties: dct:license
+# Values: IRIs from https://spdx.org/licenses/
+
+# Media Types — bound to IANA Media Types
+# Properties: dcat:mediaType
+# Values: IRIs from https://www.iana.org/assignments/media-types/
+
+# Formats — bound to EU File Type vocabulary
+# Properties: dct:format
+# Values: IRIs from http://publications.europa.eu/resource/authority/file-type
+
+# Themes — bound to EU Data Theme vocabulary (or custom SKOS scheme)
+# Properties: dcat:theme
+# Values: IRIs from http://publications.europa.eu/resource/authority/data-theme
+
+# Languages — bound to EU Language vocabulary
+# Properties: dct:language
+# Values: IRIs from http://publications.europa.eu/resource/authority/language
+
+# Access Rights — bound to EU Access Right vocabulary
+# Properties: dct:accessRights
+# Values: IRIs from http://publications.europa.eu/resource/authority/access-right
+
+##############################################################################
+# DataCite Crosswalk
+##############################################################################
+
+# DataCite Mandatory    | RI-AP Property           | Obligation | Notes
+# ----------------------|--------------------------|------------|------
+# Identifier (DOI)      | dct:identifier           | M          | PID (DOI preferred)
+# Creator               | dct:creator              | M          | foaf:Agent with ORCID
+# Title                 | dct:title                | M          |
+# Publisher              | dct:publisher            | M (Catalog)| foaf:Agent with ROR
+# PublicationYear        | dct:issued               | M          | xsd:date or xsd:gYear
+# ResourceType           | dct:type                 | R          | From DataCite resource types
+# Subject                | dcat:theme / dcat:keyword| R          | Theme from vocabulary
+# Contributor            | dct:contributor          | O          | foaf:Agent
+# Date                   | dct:modified             | R          | xsd:date
+# Language               | dct:language             | R          | EU Language vocabulary
+# Rights                 | dct:license              | M          | SPDX license IRI
+# Description            | dct:description          | M          |
+# GeoLocation            | dct:spatial              | O          | GeoJSON or WKT

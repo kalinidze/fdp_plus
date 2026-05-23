@@ -1,0 +1,194 @@
+{
+  "id": "10.57724/jci_20260108_tripoli_op",
+  "type": "dois",
+  "attributes": {
+    "doi": "10.57724/jci_20260108_tripoli_op",
+    "identifiers": [],
+    "creators": [
+      {
+        "name": "UVa, University of Valladolid",
+        "nameType": "Organizational",
+        "givenName": null,
+        "familyName": null,
+        "affiliation": [],
+        "nameIdentifiers": []
+      },
+      {
+        "name": "Cachorro, Victoria E.",
+        "nameType": "Personal",
+        "givenName": "Victoria E.",
+        "familyName": "Cachorro",
+        "affiliation": [],
+        "nameIdentifiers": []
+      },
+      {
+        "name": "Toledano, Carlos",
+        "nameType": "Personal",
+        "givenName": "Carlos",
+        "familyName": "Toledano",
+        "affiliation": [],
+        "nameIdentifiers": []
+      }
+    ],
+    "titles": [
+      {
+        "lang": "eng",
+        "title": "Columnar Aerosol Optical Properties by sun-lunar photometry at BAE Juan Carlos I, 2026",
+        "titleType": null
+      }
+    ],
+    "publisher": "CPE-CNDP",
+    "container": {},
+    "publicationYear": 2026,
+    "subjects": [
+      {
+        "lang": "eng",
+        "subject": "ANGSTROM EXPONENT",
+        "subjectScheme": "Science Keywords"
+      },
+      {
+        "lang": "eng",
+        "subject": "DUST/ASH/SMOKE",
+        "subjectScheme": "Science Keywords"
+      },
+      {
+        "lang": "eng",
+        "subject": "AEROSOLS",
+        "subjectScheme": "Science Keywords"
+      },
+      {
+        "lang": "eng",
+        "subject": "CLOUD OPTICAL DEPTH/THICKNESS",
+        "subjectScheme": "Science Keywords"
+      },
+      {
+        "lang": "eng",
+        "subject": "AEROSOL EXTINCTION",
+        "subjectScheme": "Science Keywords"
+      },
+      {
+        "lang": "eng",
+        "subject": "AEROSOL PARTICLE PROPERTIES",
+        "subjectScheme": "Science Keywords"
+      },
+      {
+        "lang": "eng",
+        "subject": "AEROSOL OPTICAL DEPTH/THICKNESS",
+        "subjectScheme": "Science Keywords"
+      },
+      {
+        "lang": "eng",
+        "subject": "SUN PHOTOMETERS",
+        "subjectScheme": "Instruments"
+      },
+      {
+        "lang": "eng",
+        "subject": "MULTICHANNEL FILTER RADIOMETERS",
+        "subjectScheme": "Instruments"
+      },
+      {
+        "lang": "eng",
+        "subject": "SKY-RADIOMETER",
+        "subjectScheme": "Instruments"
+      },
+      {
+        "lang": "eng",
+        "subject": "FIXED OBSERVATION STATIONS",
+        "subjectScheme": "Platforms"
+      },
+      {
+        "lang": "eng",
+        "subject": "TRIPOD",
+        "subjectScheme": "Platforms"
+      },
+      {
+        "lang": "eng",
+        "subject": "ANTARCTICA",
+        "subjectScheme": "Locations"
+      },
+      {
+        "lang": "eng",
+        "subject": "SOUTH SHETLAND ISLANDS",
+        "subjectScheme": "Locations"
+      },
+      {
+        "lang": "eng",
+        "subject": "LIVINGSTON ISLAND"
+      },
+      {
+        "lang": "eng",
+        "subject": "TRIPOLI (Determination of atmospheric constituents in Polar areas and their impact on climate)",
+        "subjectScheme": "Projects"
+      }
+    ],
+    "contributors": [],
+    "dates": [
+      {
+        "date": "2025-05-14T11:00:00",
+        "dateType": "Created",
+        "dateInformation": null
+      }
+    ],
+    "language": "en",
+    "types": {
+      "ris": "DATA",
+      "bibtex": "misc",
+      "citeproc": "dataset",
+      "schemaOrg": "Dataset",
+      "resourceType": "dataset/Dataset",
+      "resourceTypeGeneral": "Dataset"
+    },
+    "relatedIdentifiers": [],
+    "relatedItems": [],
+    "sizes": [],
+    "formats": [],
+    "version": null,
+    "rightsList": [],
+    "descriptions": [
+      {
+        "lang": "eng",
+        "description": "Photometers, measuring Sun and Moon direct irradiance and sky radiances at several wavelengths, are able to provide accurate information about aerosol and water vapour properties in the atmospheric column. The AERONET (AErosol RObotic NETwork) project is a federation of ground-based remote sensing aerosol networks established by NASA and PHOTONS (PHOtométrie pour le Traitement Opérationnel de Normalisation Satellitaire; Univ. of Lille 1, CNES, and CNRS-INSU). For more than 25 years, the project has provided long-term, continuous and readily accessible public domain database of aerosol optical, microphysical and radiative properties for aerosol research and characterization, validation of satellite retrievals, and synergism with other databases. The are three levels of data: Level 1.0 (unscreened), Level 1.5 (cloud-screened and quality controlled), and Level 2.0 (quality-assured). Level 1.0 and 1.5 are available in near real time.\nWe have created the “Juan_Carlos_I_base” site in Livingston Island, included in AERONET. The public domain database can be easily accessed by https://aeronet.gsfc.nasa.gov/\nVariables than can be found in the database: Aerosol Optical Depth (at 340, 380, 440, 500, 675, 870, 1020, 1640 nm), Ångström Exponent, Water vapor column, single scattering albedo (at 440, 675, 870 and 1020 nm), asymmetry factor (at 440, 675, 870 and 1020 nm), refractive indexes (at 440, 675, 870 and 1020 nm), sphericity fraction, volume size distribution, effective radius, columnar volume concentrations, phase function, zenith sky radiance (at 380, 440, 675, 870 and 1020 nm). A complete description of all these variables can be found in https://aeronet.gsfc.nasa.gov/.",
+        "descriptionType": "Abstract"
+      }
+    ],
+    "geoLocations": [
+      {
+        "geoLocationBox": {
+          "eastBoundLongitude": -60.3864,
+          "northBoundLatitude": -62.6618,
+          "southBoundLatitude": -62.6646,
+          "westBoundLongitude": -60.3921
+        }
+      }
+    ],
+    "fundingReferences": [],
+    "url": "https://cndp.utm.csic.es/geonetwork/srv/eng/catalog.search#/metadata/CNDP_JCI_20260108_TRIPOLI_OP",
+    "contentUrl": null,
+    "metadataVersion": 1,
+    "schemaVersion": "http://datacite.org/schema/kernel-4",
+    "source": "fabricaForm",
+    "isActive": true,
+    "state": "findable",
+    "reason": null,
+    "viewCount": 0,
+    "downloadCount": 0,
+    "referenceCount": 0,
+    "citationCount": 0,
+    "partCount": 0,
+    "partOfCount": 0,
+    "versionCount": 0,
+    "versionOfCount": 0,
+    "created": "2026-05-18T12:20:12Z",
+    "registered": "2026-05-18T12:22:44Z",
+    "published": null,
+    "updated": "2026-05-18T12:22:44Z"
+  },
+  "relationships": {
+    "client": {
+      "data": {
+        "id": "penq.cndp-data",
+        "type": "clients"
+      }
+    }
+  }
+}

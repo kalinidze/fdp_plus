@@ -1,0 +1,104 @@
+# RI-AP FAIR Data Platform — full demo stack
+# Usage: docker compose up -d
+#
+# Ports:
+#   3000  — RI-AP Dashboard (main entry point)
+#   8080  — FDP REST API (Turtle / JSON-LD / RDF+XML)
+#   8088  — FDP Browser UI
+#   8090  — MCP Server (SSE transport for AI agents)
+#
+# Default FDP login: albert.einstein@example.com / password
+
+services:
+  # ---------- infrastructure ----------
+  mongo:
+    image: mongo:6
+    volumes:
+      - mongo_data:/data/db
+    healthcheck:
+      test: ["CMD", "mongosh", "--eval", "db.adminCommand('ping')"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+      start_period: 10s
+    restart: unless-stopped
+
+  # ---------- FAIR Data Point ----------
+  fdp:
+    image: fairdata/fairdatapoint:1.16.2
+    ports:
+      - "8080:80"
+    environment:
+      - FDP_HOST=http://localhost:8080
+    depends_on:
+      mongo:
+        condition: service_healthy
+    volumes:
+      - ./config/application.yml:/fdp/application.yml:ro
+      - fdp_repo:/fdp/repository
+    healthcheck:
+      test: ["CMD-SHELL", "curl -sf http://localhost/ || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 20s
+    restart: unless-stopped
+
+  fdp-client:
+    image: fairdata/fairdatapoint-client:1.16.2
+    ports:
+      - "8088:80"
+    environment:
+      - FDP_HOST=http://fdp
+    depends_on:
+      - fdp
+    restart: unless-stopped
+
+  # ---------- auto-seed on first launch ----------
+  riap-init:
+    build:
+      context: .
+      dockerfile: services/riap/Dockerfile
+    command: ["python", "scripts/seed_fdp.py"]
+    environment:
+      - FDP_URL=http://fdp
+      - FDP_INTERNAL=http://fdp
+      - FDP_EMAIL=albert.einstein@example.com
+      - FDP_PASSWORD=password
+    depends_on:
+      fdp:
+        condition: service_healthy
+    restart: "no"
+
+  # ---------- MCP server ----------
+  mcp-server:
+    build:
+      context: .
+      dockerfile: services/riap/Dockerfile
+    ports:
+      - "8090:8090"
+    command: ["python", "scripts/mcp_server.py"]
+    environment:
+      - RIAP_TTL_PATH=/app/data/transformed/all_transformed.ttl
+      - FASTMCP_PORT=8090
+    restart: unless-stopped
+
+  # ---------- dashboard ----------
+  dashboard:
+    build:
+      context: services/dashboard
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./data/transformed:/app/data/transformed:ro
+    environment:
+      - RIAP_TTL_PATH=/app/data/transformed/all_transformed.ttl
+      - FDP_PUBLIC_URL=http://localhost:8080
+      - FDP_CLIENT_URL=http://localhost:8088
+    depends_on:
+      - fdp
+    restart: unless-stopped
+
+volumes:
+  mongo_data:
+  fdp_repo:

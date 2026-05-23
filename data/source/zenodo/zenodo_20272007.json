@@ -1,0 +1,122 @@
+{
+  "created": "2026-05-18T13:45:40.729243+00:00",
+  "modified": "2026-05-18T13:45:40.915827+00:00",
+  "id": 20272007,
+  "conceptrecid": "20272006",
+  "doi": "10.5281/zenodo.20272007",
+  "conceptdoi": "10.5281/zenodo.20272006",
+  "doi_url": "https://doi.org/10.5281/zenodo.20272007",
+  "metadata": {
+    "title": "Cleaned dataset for PubChem AID 743066: qHTS assay of thyroid receptor (TR) agonists",
+    "doi": "10.5281/zenodo.20272007",
+    "publication_date": "2026-05-18",
+    "description": "<div>This dataset is derived from PubChem BioAssay AID 743066, titled \"qHTS assay to identify small molecule agonists of the thyroid receptor (TR) signaling pathway\".</div>\n<div>&nbsp;</div>\n<div>\n<div>The original assay is part of the Tox21 program and measures activation of thyroid receptor (TR) signaling using a reporter gene assay in a cell-based system. Specifically, TR activation was assessed using a luciferase reporter under the control of thyroid hormone response elements.</div>\n<div>&nbsp;</div>\n<div>\n<div>Original dataset statistics:</div>\n<div>- Tested compounds: 8,099 - Active (agonists): 58 - Inactive: 7,426</div>\n<div>&nbsp;</div>\n<div>\n<div>Data preprocessing:</div>\n<div>- Removed duplicate entries based on compound identifiers. - Resolved conflicting labels by excluding compounds with inconsistent activity annotations.</div>\n<div>&nbsp;</div>\n<div>\n<div>Final cleaned dataset:</div>\n<div>- Total compounds: 7,260 - Positive (agonists): 37 - Negative (inactive): 7,223</div>\n<div>&nbsp;</div>\n</div>\n</div>\n</div>\n</div>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Chavan, Swapnil",
+        "affiliation": null
+      }
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://pubchem.ncbi.nlm.nih.gov/bioassay/743066",
+        "relation": "isDerivedFrom",
+        "resource_type": "dataset",
+        "scheme": "url"
+      }
+    ],
+    "resource_type": {
+      "title": "Dataset",
+      "type": "dataset"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "communities": [
+      {
+        "id": "mistra-safechem"
+      }
+    ],
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "20272006"
+          }
+        }
+      ]
+    }
+  },
+  "title": "Cleaned dataset for PubChem AID 743066: qHTS assay of thyroid receptor (TR) agonists",
+  "links": {
+    "self": "https://zenodo.org/api/records/20272007",
+    "self_html": "https://zenodo.org/records/20272007",
+    "preview_html": "https://zenodo.org/records/20272007?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.20272007",
+    "self_doi": "https://doi.org/10.5281/zenodo.20272007",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.20272007",
+    "reserve_doi": "https://zenodo.org/api/records/20272007/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/20272006",
+    "parent_html": "https://zenodo.org/records/20272006",
+    "parent_doi": "https://doi.org/10.5281/zenodo.20272006",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.20272006",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:20272007/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:20272007/sequence/default",
+    "files": "https://zenodo.org/api/records/20272007/files",
+    "media_files": "https://zenodo.org/api/records/20272007/media-files",
+    "archive": "https://zenodo.org/api/records/20272007/files-archive",
+    "archive_media": "https://zenodo.org/api/records/20272007/media-files-archive",
+    "latest": "https://zenodo.org/api/records/20272007/versions/latest",
+    "latest_html": "https://zenodo.org/records/20272007/latest",
+    "versions": "https://zenodo.org/api/records/20272007/versions",
+    "draft": "https://zenodo.org/api/records/20272007/draft",
+    "access_links": "https://zenodo.org/api/records/20272007/access/links",
+    "access_grants": "https://zenodo.org/api/records/20272007/access/grants",
+    "access_users": "https://zenodo.org/api/records/20272007/access/users",
+    "access_request": "https://zenodo.org/api/records/20272007/access/request",
+    "access": "https://zenodo.org/api/records/20272007/access",
+    "communities": "https://zenodo.org/api/records/20272007/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/20272007/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/20272007/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/20272007/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/20272007/quota-increase",
+    "requests": "https://zenodo.org/api/records/20272007/requests"
+  },
+  "updated": "2026-05-18T13:45:40.915827+00:00",
+  "recid": "20272007",
+  "revision": 4,
+  "files": [
+    {
+      "id": "16f7a093-2389-4c3f-9aaf-c203e1400cdb",
+      "key": "TR_agonist_7260_chem_info.tsv",
+      "size": 1159880,
+      "checksum": "md5:2eed6507f3faf525ebd98ee6082fc057",
+      "links": {
+        "self": "https://zenodo.org/api/records/20272007/files/TR_agonist_7260_chem_info.tsv/content"
+      }
+    }
+  ],
+  "swh": null,
+  "owners": [
+    {
+      "id": "1487482"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 0,
+    "unique_downloads": 0,
+    "views": 0,
+    "unique_views": 0,
+    "version_downloads": 0,
+    "version_unique_downloads": 0,
+    "version_unique_views": 0,
+    "version_views": 0
+  },
+  "state": "done",
+  "submitted": true
+}

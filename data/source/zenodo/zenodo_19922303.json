@@ -1,0 +1,199 @@
+{
+  "created": "2026-05-18T08:56:56.167703+00:00",
+  "modified": "2026-05-18T08:56:56.410448+00:00",
+  "id": 19922303,
+  "conceptrecid": "19922302",
+  "doi": "10.5281/zenodo.19922303",
+  "conceptdoi": "10.5281/zenodo.19922302",
+  "doi_url": "https://doi.org/10.5281/zenodo.19922303",
+  "metadata": {
+    "title": "SINAPSE neutron-gamma discrimination",
+    "doi": "10.5281/zenodo.19922303",
+    "publication_date": "2026-04-30",
+    "description": "<h2>Context</h2>\n<p>This dataset contains signals collected with the VENDETA detection array at the<br>Los Alamos National Laboratory (LANL) facility, from the spontaneous fission of&nbsp;<br>$^{240}\\text{Pu}$. It is intended to support the development and benchmarking of<br>neutron-gamma discrimination techniques, with a particular focus on the<br>low charge (low light output) regime. Experimental details are described<br>in <a href=\"https://doi.org/10.1016/j.nima.2025.170824\">Syrett et al. (2025)</a>.</p>\n<h2>Dataset description</h2>\n<p>The dataset is provided as a single HDF5 file: <code>SINAPSE-neutron_gamma.hdf5</code>.<br>The file contains 4 subsets, spanning different light output and $\\beta$ ranges:</p>\n<table>\n<tbody>\n<tr>\n<td>Subset</td>\n<td>Light Ouput Range [keVee]</td>\n<td>beta range</td>\n<td>description</td>\n</tr>\n<tr>\n<td>train</td>\n<td>200 - 510</td>\n<td>0.0 - 0.6</td>\n<td>training set</td>\n</tr>\n<tr>\n<td>val</td>\n<td>100 - 200</td>\n<td>0.0 - 0.6</td>\n<td>validation set</td>\n</tr>\n<tr>\n<td>test</td>\n<td>0 - 200&nbsp;</td>\n<td>0.0 - 0.6&nbsp;</td>\n<td>test set&nbsp;</td>\n</tr>\n<tr>\n<td>prompt_gamma</td>\n<td>0 - 100</td>\n<td>0.8 - 1.2&nbsp;</td>\n<td>pure gamma ray set</td>\n</tr>\n</tbody>\n</table>\n<p>Each subset exposes 3 fields:</p>\n<table>\n<tbody>\n<tr>\n<td>Field</td>\n<td>Type</td>\n<td>Description</td>\n</tr>\n<tr>\n<td>waveform</td>\n<td>array of float32</td>\n<td>Digitized pulse waveforms, z-score normalized</td>\n</tr>\n<tr>\n<td>light_output_MeVee</td>\n<td>float32</td>\n<td>Light output in MeVee</td>\n</tr>\n<tr>\n<td>label</td>\n<td>int16</td>\n<td>Label: 0: $\\gamma$, 1: neutron, -1: unidentified</td>\n</tr>\n</tbody>\n</table>\n<h2>Example usage</h2>\n<pre class=\"language-python\"><code>import h5py\n\nwith h5py.File(\"SINAPSE-neutron_gamma.hdf5\", \"r\") as file:\n    train_samples = file[\"dataset/train/samples\"][:]\n\ntrain_dataset = {\n    \"waveform\": train_samples[\"waveform\"],\n    \"light_output_MeVee\": train_samples[\"light_output_MeVee\"],\n    \"label\": train_samples[\"label\"],\n}</code></pre>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Owen, Syrett",
+        "affiliation": "Commissariat à l'Énergie Atomique et aux Énergies Alternatives: Paris, Île-de-France, FR",
+        "orcid": "0009-0006-2821-6702"
+      },
+      {
+        "name": "Thomas, Carreau",
+        "affiliation": "Laboratoire de Physique Corpusculaire de Caen: Caen, Normandy, FR",
+        "orcid": "0009-0003-5296-6704"
+      },
+      {
+        "name": "Matta, Adrien",
+        "affiliation": "University of Caen Normandy, ENSICAEN, CNRS/IN2P3, LPC Caen UMR6534, F-14000 Caen, France",
+        "orcid": "0000-0002-0331-1563"
+      },
+      {
+        "name": "Mauss, Benoît",
+        "affiliation": "CEA, DAM, DIF, Arpajon, F-91297, France 2) Université Paris-Saclay, CEA, Laboratoire Matière en Conditions Extrêmes, Bruyères-le-Chatêl, F-91680, France",
+        "orcid": "0009-0001-7218-3462"
+      },
+      {
+        "name": "Etasse, David",
+        "affiliation": "University of Caen Normandy, ENSICAEN, CNRS/IN2P3, LPC Caen UMR6534, F-14000 Caen, France"
+      },
+      {
+        "name": "CHATILLON, Audrey",
+        "affiliation": "CEA, DAM, DIF, Arpajon, F-91297, France 2) Université Paris-Saclay, CEA, Laboratoire Matière en Conditions Extrêmes, Bruyères-le-Chatêl, F-91680, France",
+        "orcid": "0000-0001-9488-5484"
+      },
+      {
+        "name": "Lenain, Cyril",
+        "affiliation": "CEA, DAM, DIF, Arpajon, F-91297, France 2) Université Paris-Saclay, CEA, Laboratoire Matière en Conditions Extrêmes, Bruyères-le-Chatêl, F-91680, France",
+        "orcid": "0000-0002-6578-3291"
+      },
+      {
+        "name": "Morfouace, Pierre",
+        "affiliation": "CEA, DAM, DIF, Arpajon, F-91297, France 2) Université Paris-Saclay, CEA, Laboratoire Matière en Conditions Extrêmes, Bruyères-le-Chatêl, F-91680, France",
+        "orcid": "0000-0002-2131-2199"
+      },
+      {
+        "name": "Taieb, Julien",
+        "affiliation": "CEA, DAM, DIF, Arpajon, F-91297, France 2) Université Paris-Saclay, CEA, Laboratoire Matière en Conditions Extrêmes, Bruyères-le-Chatêl, F-91680, France"
+      },
+      {
+        "name": "Regnier, David",
+        "affiliation": "CEA, DAM, DIF, Arpajon, F-91297, France 2) Université Paris-Saclay, CEA, Laboratoire Matière en Conditions Extrêmes, Bruyères-le-Chatêl, F-91680, France",
+        "orcid": "0000-0002-0345-7271"
+      },
+      {
+        "name": "Delvin, Matthew",
+        "affiliation": "Los Alamos National Laboratory, Los Alamos, New Mexico 87545, USA",
+        "orcid": "0000-0002-6948-2154"
+      },
+      {
+        "name": "Copp, Patrick",
+        "affiliation": "Los Alamos National Laboratory, Los Alamos, New Mexico 87545, USA",
+        "orcid": "0000-0002-4786-2404"
+      },
+      {
+        "name": "Surault, Charlène",
+        "affiliation": "CEA, DAM, DIF, Arpajon, F-91297, France 2) Université Paris-Saclay, CEA, Laboratoire Matière en Conditions Extrêmes, Bruyères-le-Chatêl, F-91680, France"
+      },
+      {
+        "name": "Surbrook, Jason",
+        "affiliation": "Los Alamos National Laboratory",
+        "orcid": "0000-0003-3794-0269"
+      }
+    ],
+    "version": "1",
+    "custom": {
+      "code:codeRepository": "https://gitlab.in2p3.fr/sinapse/sinapse-training.git",
+      "code:programmingLanguage": [
+        {
+          "id": "python",
+          "title": {
+            "en": "Python"
+          }
+        }
+      ],
+      "code:developmentStatus": {
+        "id": "active",
+        "title": {
+          "en": "Active"
+        }
+      }
+    },
+    "resource_type": {
+      "title": "Dataset",
+      "type": "dataset"
+    },
+    "license": {
+      "id": "cc-by-sa-4.0"
+    },
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "19922302"
+          }
+        }
+      ]
+    }
+  },
+  "title": "SINAPSE neutron-gamma discrimination",
+  "links": {
+    "self": "https://zenodo.org/api/records/19922303",
+    "self_html": "https://zenodo.org/records/19922303",
+    "preview_html": "https://zenodo.org/records/19922303?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.19922303",
+    "self_doi": "https://doi.org/10.5281/zenodo.19922303",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.19922303",
+    "reserve_doi": "https://zenodo.org/api/records/19922303/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/19922302",
+    "parent_html": "https://zenodo.org/records/19922302",
+    "parent_doi": "https://doi.org/10.5281/zenodo.19922302",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.19922302",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:19922303/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:19922303/sequence/default",
+    "files": "https://zenodo.org/api/records/19922303/files",
+    "media_files": "https://zenodo.org/api/records/19922303/media-files",
+    "archive": "https://zenodo.org/api/records/19922303/files-archive",
+    "archive_media": "https://zenodo.org/api/records/19922303/media-files-archive",
+    "latest": "https://zenodo.org/api/records/19922303/versions/latest",
+    "latest_html": "https://zenodo.org/records/19922303/latest",
+    "versions": "https://zenodo.org/api/records/19922303/versions",
+    "draft": "https://zenodo.org/api/records/19922303/draft",
+    "access_links": "https://zenodo.org/api/records/19922303/access/links",
+    "access_grants": "https://zenodo.org/api/records/19922303/access/grants",
+    "access_users": "https://zenodo.org/api/records/19922303/access/users",
+    "access_request": "https://zenodo.org/api/records/19922303/access/request",
+    "access": "https://zenodo.org/api/records/19922303/access",
+    "communities": "https://zenodo.org/api/records/19922303/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/19922303/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/19922303/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/19922303/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/19922303/quota-increase",
+    "requests": "https://zenodo.org/api/records/19922303/requests"
+  },
+  "updated": "2026-05-18T08:56:56.410448+00:00",
+  "recid": "19922303",
+  "revision": 4,
+  "files": [
+    {
+      "id": "b67b9b32-e29b-42c3-8c87-a3f910bc9333",
+      "key": "SINAPSE-neutron_gamma.hdf5",
+      "size": 322110862,
+      "checksum": "md5:fe593a16f93ae4a060608815ab6f5643",
+      "links": {
+        "self": "https://zenodo.org/api/records/19922303/files/SINAPSE-neutron_gamma.hdf5/content"
+      }
+    },
+    {
+      "id": "d638b59e-c4f5-4871-9ac4-c752224f826d",
+      "key": "README.md",
+      "size": 1676,
+      "checksum": "md5:4c6d1fd32445c20993a7448a1e9fb318",
+      "links": {
+        "self": "https://zenodo.org/api/records/19922303/files/README.md/content"
+      }
+    }
+  ],
+  "swh": null,
+  "owners": [
+    {
+      "id": "267350"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 0,
+    "unique_downloads": 0,
+    "views": 0,
+    "unique_views": 0,
+    "version_downloads": 0,
+    "version_unique_downloads": 0,
+    "version_unique_views": 0,
+    "version_views": 0
+  },
+  "state": "done",
+  "submitted": true
+}

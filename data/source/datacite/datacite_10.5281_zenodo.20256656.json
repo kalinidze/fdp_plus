@@ -1,0 +1,205 @@
+{
+  "id": "10.5281/zenodo.20256656",
+  "type": "dois",
+  "attributes": {
+    "doi": "10.5281/zenodo.20256656",
+    "identifiers": [
+      {
+        "identifier": "oai:zenodo.org:20256656",
+        "identifierType": "oai"
+      }
+    ],
+    "creators": [
+      {
+        "name": "Ray, Valerie",
+        "nameType": "Personal",
+        "givenName": "Valerie",
+        "familyName": "Ray",
+        "nameIdentifiers": [
+          {
+            "nameIdentifier": "0009-0002-5166-9153",
+            "nameIdentifierScheme": "ORCID"
+          }
+        ],
+        "affiliation": []
+      }
+    ],
+    "titles": [
+      {
+        "title": "Colorism as a Meaning System in Higher Education: The Webb IRIS Interpretive Qualitative Codebook"
+      }
+    ],
+    "publisher": "Zenodo",
+    "container": {},
+    "publicationYear": 2026,
+    "subjects": [
+      {
+        "subject": "I.R.I.S. Framework"
+      },
+      {
+        "subject": "IRIS Framework"
+      },
+      {
+        "subject": "qualitative codebook"
+      },
+      {
+        "subject": "interpretive qualitative research"
+      },
+      {
+        "subject": "colorism"
+      },
+      {
+        "subject": "campus climate"
+      },
+      {
+        "subject": "higher education"
+      },
+      {
+        "subject": "student sense-making"
+      },
+      {
+        "subject": "identity formation"
+      },
+      {
+        "subject": "belonging"
+      },
+      {
+        "subject": "intra-racial inequality"
+      },
+      {
+        "subject": "qualitative coding scheme"
+      },
+      {
+        "subject": "thematic analysis"
+      },
+      {
+        "subject": "small-N qualitative research"
+      },
+      {
+        "subject": "digital ethnography"
+      },
+      {
+        "subject": "qualitative methodology"
+      },
+      {
+        "subject": "race and ethnicity in education"
+      },
+      {
+        "subject": "skin tone stratification"
+      },
+      {
+        "subject": "racialized aesthetics"
+      },
+      {
+        "subject": "student experience"
+      },
+      {
+        "subject": "institutional analysis"
+      },
+      {
+        "subject": "relational analysis"
+      },
+      {
+        "subject": "systemic inequality"
+      },
+      {
+        "subject": "academic identity"
+      },
+      {
+        "subject": "peer interaction"
+      },
+      {
+        "subject": "interpretive analysis"
+      },
+      {
+        "subject": "qualitative research"
+      },
+      {
+        "subject": "sense-making"
+      }
+    ],
+    "contributors": [],
+    "dates": [
+      {
+        "date": "2026-05-17",
+        "dateType": "Issued"
+      },
+      {
+        "date": "2026-05-17",
+        "dateType": "Available",
+        "dateInformation": "Codebook"
+      }
+    ],
+    "language": "en",
+    "types": {
+      "ris": "DATA",
+      "bibtex": "misc",
+      "citeproc": "dataset",
+      "schemaOrg": "Dataset",
+      "resourceType": "",
+      "resourceTypeGeneral": "Dataset"
+    },
+    "relatedIdentifiers": [
+      {
+        "relationType": "IsSupplementTo",
+        "relatedIdentifier": "10.7910/DVN/ES6YEU",
+        "resourceTypeGeneral": "Dataset",
+        "relatedIdentifierType": "DOI"
+      },
+      {
+        "relationType": "IsVersionOf",
+        "relatedIdentifier": "10.5281/zenodo.20256655",
+        "relatedIdentifierType": "DOI"
+      }
+    ],
+    "relatedItems": [],
+    "sizes": [],
+    "formats": [],
+    "version": "v1",
+    "rightsList": [
+      {
+        "rights": "Creative Commons Attribution 4.0 International",
+        "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+        "schemeUri": "https://spdx.org/licenses/",
+        "rightsIdentifier": "cc-by-4.0",
+        "rightsIdentifierScheme": "SPDX"
+      }
+    ],
+    "descriptions": [
+      {
+        "description": "Colorism as a Meaning System in Higher Education: The Webb IRIS Interpretive Qualitative Codebook\n\nThis qualitative codebook provides a structured interpretive framework for analyzing how students construct meaning around colorism, belonging, identity, and institutional experience within higher education contexts.\n\nGrounded in Dr. Sarah L. Webb’s IRIS framework (Individual, Relational, Institutional, Systemic), the codebook operationalizes a multi-level interpretive approach to examining how colorism functions as a socially embedded meaning system across academic, interpersonal, familial, and broader cultural environments. Rather than treating colorism solely as interpersonal bias, the framework conceptualizes skin tone as an interpretive lens through which experiences of legitimacy, inclusion, and opportunity are negotiated.\n\nPurpose and Scope\n\nThe codebook was developed to support interpretive qualitative analysis of:\n\n\n\nOpen-ended survey narratives\n\nSemi-structured interview transcripts\n\nParticipant observation materials\n\nSupplementary digital ethnographic discourse (e.g., TikTok and Reddit narratives)\n\n\nIt is designed for use in qualitative higher education research, identity and belonging studies, organizational climate research, and interpretive analyses of intra-racial inequality.\n\nCoding Structure\n\nThe codebook includes:\n\n\n\nDefinitions and analytic indicators for each IRIS dimension\n\n\n\nIndividual\n\nRelational\n\nInstitutional\n\nSystemic\n\n\n\nInclusion and exclusion criteria for coding consistency\n\nIllustrative qualitative excerpts\n\nCross-cutting thematic tags for interpretive comparison\n\nGuidance for multi-level narrative coding across intersecting contexts\n\n\nMethodological Orientation\n\nThis resource is situated within a constructivist and interpretive qualitative research paradigm emphasizing meaning-making, narrative interpretation, and socially mediated experience rather than frequency-based coding or positivist measurement.\n\nWithin this framework, campus climate is treated as an interpretive field shaped through institutional interaction, relational dynamics, and broader cultural narratives. Publicly accessible digital discourse is incorporated as contextual interpretive material used to triangulate and situate participant narratives rather than as a bounded participant sample.\n\nRelated Research Outputs\n\nThis interpretive qualitative codebook serves as a supplementary methodological resource to the associated Harvard Dataverse dataset, Colorism and Student Sense-Making of Campus Climate in Higher Education (Harvard Dataverse Dataset), providing the analytic framework used to organize narrative interpretation across individual, relational, institutional, and systemic dimensions. This dataset is a structured qualitative research resource examining how colorism operates as a socially embedded meaning system across educational, interpersonal, familial, and digital contexts. The dataset contains coded qualitative narratives, survey responses, and digital ethnographic observations focused on identity formation, intra-racial differentiation, institutional belonging, assimilation pressures, and the reproduction of Eurocentric beauty hierarchies.URL: https://doi.org/10.7910/DVN/ES6YEUThe framework also supports an associated scholarly manuscript examining colorism as a meaning system within higher education campus climate research.\n\nLicense and Ethical Use\n\nThis resource is intended for academic research and educational purposes. Users are encouraged to follow ethical standards for qualitative secondary analysis, including contextual sensitivity, anonymization practices, interpretive transparency, and responsible use of publicly accessible digital materials.\n\nAuthor\n\nValerie RayIndependent ResearcherORCID: https://orcid.org/0009-0002-5166-9153\n\nDOI (Zenodo record): https://doi.org/10.5281/zenodo.20256656",
+        "descriptionType": "Abstract"
+      }
+    ],
+    "geoLocations": [],
+    "fundingReferences": [],
+    "url": "https://zenodo.org/doi/10.5281/zenodo.20256656",
+    "contentUrl": null,
+    "metadataVersion": 0,
+    "schemaVersion": "http://datacite.org/schema/kernel-4",
+    "source": "api",
+    "isActive": true,
+    "state": "findable",
+    "reason": null,
+    "viewCount": 0,
+    "downloadCount": 0,
+    "referenceCount": 0,
+    "citationCount": 0,
+    "partCount": 0,
+    "partOfCount": 0,
+    "versionCount": 0,
+    "versionOfCount": 0,
+    "created": "2026-05-17T11:27:54Z",
+    "registered": "2026-05-17T11:27:55Z",
+    "published": null,
+    "updated": "2026-05-17T11:27:55Z"
+  },
+  "relationships": {
+    "client": {
+      "data": {
+        "id": "cern.zenodo",
+        "type": "clients"
+      }
+    }
+  }
+}

@@ -1,0 +1,263 @@
+##############################################################################
+# RI-AP FDP Compatibility Layer
+# Tier: OPTIONAL (for FAIR Data Point deployment only)
+# Severity: sh:Warning -- these are FDP-specific requirements, NOT RI-AP core
+# Version: 1.0.0
+#
+# Purpose:
+#   This file provides OPTIONAL shapes for deploying RI-AP metadata through
+#   a FAIR Data Point (FDP). These constraints are NOT required for non-FDP
+#   deployments of RI-AP. They ensure that the metadata records carry the
+#   fdp-o: "metadata-about-metadata" properties that FDP software expects.
+#
+# Note on fdp-o: properties:
+#   The fdp-o: namespace defines properties that track metadata-about-metadata:
+#   when the *description* (metadata record) was created or modified, as
+#   distinct from the *resource itself*. For example, fdp-o:metadataIssued
+#   records when the catalog description was first published to the FDP,
+#   while dct:issued records when the catalog itself was established.
+#   fdp-o:metadataIdentifier is a persistent identifier for the metadata
+#   record, not the described resource.
+##############################################################################
+
+@prefix sh:      <http://www.w3.org/ns/shacl#> .
+@prefix dcat:    <http://www.w3.org/ns/dcat#> .
+@prefix dct:     <http://purl.org/dc/terms/> .
+@prefix foaf:    <http://xmlns.com/foaf/0.1/> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix fdp-o:   <https://w3id.org/fdp/fdp-o#> .
+@prefix ri-shf:  <https://w3id.org/riap/shapes/fdp/> .
+
+##############################################################################
+# FDP Root Shape
+##############################################################################
+
+ri-shf:FDPShape a sh:NodeShape ;
+    sh:targetClass fdp-o:FAIRDataPoint ;
+    rdfs:label "RI-AP FDP: FAIR Data Point"@en ;
+    rdfs:comment """FDP-specific constraints for the FAIR Data Point root resource.
+        These are OPTIONAL -- only relevant when metadata is served via an FDP."""@en ;
+
+    # M: Title
+    sh:property [
+        sh:path dct:title ;
+        sh:minCount 1 ;
+        sh:nodeKind sh:Literal ;
+        sh:name "title"@en ;
+        sh:description "The name of the FAIR Data Point."@en ;
+        sh:severity sh:Warning ;
+    ] ;
+
+    # M: Publisher
+    sh:property [
+        sh:path dct:publisher ;
+        sh:minCount 1 ;
+        sh:nodeKind sh:BlankNodeOrIRI ;
+        sh:name "publisher"@en ;
+        sh:description "The entity responsible for the FAIR Data Point."@en ;
+        sh:severity sh:Warning ;
+    ] ;
+
+    # M: Endpoint URL
+    sh:property [
+        sh:path dcat:endpointURL ;
+        sh:minCount 1 ;
+        sh:nodeKind sh:IRI ;
+        sh:name "endpoint URL"@en ;
+        sh:description "The root URL of the FAIR Data Point API."@en ;
+        sh:severity sh:Warning ;
+    ] ;
+
+    # M: Metadata Catalog (at least one catalog exposed)
+    sh:property [
+        sh:path fdp-o:metadataCatalog ;
+        sh:minCount 1 ;
+        sh:nodeKind sh:IRI ;
+        sh:name "metadata catalog"@en ;
+        sh:description "A catalog exposed through this FAIR Data Point."@en ;
+        sh:severity sh:Warning ;
+    ] ;
+
+    # M: Metadata Identifier (exactly one)
+    sh:property [
+        sh:path fdp-o:metadataIdentifier ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:nodeKind sh:IRI ;
+        sh:name "metadata identifier"@en ;
+        sh:description "A persistent identifier for this FDP metadata record."@en ;
+        sh:severity sh:Warning ;
+    ] ;
+
+    # M: Metadata Issued (exactly one)
+    sh:property [
+        sh:path fdp-o:metadataIssued ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:datatype xsd:dateTime ;
+        sh:name "metadata issued"@en ;
+        sh:description "Date/time when this FDP metadata record was first created."@en ;
+        sh:severity sh:Warning ;
+    ] ;
+
+    # M: Metadata Modified (exactly one)
+    sh:property [
+        sh:path fdp-o:metadataModified ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:datatype xsd:dateTime ;
+        sh:name "metadata modified"@en ;
+        sh:description "Date/time when this FDP metadata record was last modified."@en ;
+        sh:severity sh:Warning ;
+    ] .
+
+##############################################################################
+# Catalog FDP Shape
+##############################################################################
+
+ri-shf:CatalogFDPShape a sh:NodeShape ;
+    sh:targetClass dcat:Catalog ;
+    rdfs:label "RI-AP FDP: Catalog"@en ;
+    rdfs:comment """FDP-specific constraints for catalogs served through a FAIR Data Point.
+        Adds metadata-about-metadata tracking and child-to-parent navigation."""@en ;
+
+    # Metadata Identifier (at most one)
+    sh:property [
+        sh:path fdp-o:metadataIdentifier ;
+        sh:maxCount 1 ;
+        sh:nodeKind sh:IRI ;
+        sh:name "metadata identifier"@en ;
+        sh:description "A persistent identifier for this catalog metadata record."@en ;
+        sh:severity sh:Warning ;
+    ] ;
+
+    # Metadata Issued (at most one)
+    sh:property [
+        sh:path fdp-o:metadataIssued ;
+        sh:maxCount 1 ;
+        sh:datatype xsd:dateTime ;
+        sh:name "metadata issued"@en ;
+        sh:description "Date/time when this catalog metadata record was first created."@en ;
+        sh:severity sh:Warning ;
+    ] ;
+
+    # Metadata Modified (at most one)
+    sh:property [
+        sh:path fdp-o:metadataModified ;
+        sh:maxCount 1 ;
+        sh:datatype xsd:dateTime ;
+        sh:name "metadata modified"@en ;
+        sh:description "Date/time when this catalog metadata record was last modified."@en ;
+        sh:severity sh:Warning ;
+    ] ;
+
+    # Child-to-parent navigation (back to FDP)
+    sh:property [
+        sh:path dct:isPartOf ;
+        sh:minCount 1 ;
+        sh:nodeKind sh:IRI ;
+        sh:name "is part of"@en ;
+        sh:description "Link to the parent FDP or parent catalog (child-to-parent navigation)."@en ;
+        sh:severity sh:Warning ;
+    ] .
+
+##############################################################################
+# Dataset FDP Shape
+##############################################################################
+
+ri-shf:DatasetFDPShape a sh:NodeShape ;
+    sh:targetClass dcat:Dataset ;
+    rdfs:label "RI-AP FDP: Dataset"@en ;
+    rdfs:comment """FDP-specific constraints for datasets served through a FAIR Data Point.
+        Adds metadata-about-metadata tracking and child-to-parent navigation."""@en ;
+
+    # Metadata Identifier (at most one)
+    sh:property [
+        sh:path fdp-o:metadataIdentifier ;
+        sh:maxCount 1 ;
+        sh:nodeKind sh:IRI ;
+        sh:name "metadata identifier"@en ;
+        sh:description "A persistent identifier for this dataset metadata record."@en ;
+        sh:severity sh:Warning ;
+    ] ;
+
+    # Metadata Issued (at most one)
+    sh:property [
+        sh:path fdp-o:metadataIssued ;
+        sh:maxCount 1 ;
+        sh:datatype xsd:dateTime ;
+        sh:name "metadata issued"@en ;
+        sh:description "Date/time when this dataset metadata record was first created."@en ;
+        sh:severity sh:Warning ;
+    ] ;
+
+    # Metadata Modified (at most one)
+    sh:property [
+        sh:path fdp-o:metadataModified ;
+        sh:maxCount 1 ;
+        sh:datatype xsd:dateTime ;
+        sh:name "metadata modified"@en ;
+        sh:description "Date/time when this dataset metadata record was last modified."@en ;
+        sh:severity sh:Warning ;
+    ] ;
+
+    # Child-to-parent navigation (back to catalog)
+    sh:property [
+        sh:path dct:isPartOf ;
+        sh:minCount 1 ;
+        sh:nodeKind sh:IRI ;
+        sh:name "is part of"@en ;
+        sh:description "Link to the parent catalog (child-to-parent navigation)."@en ;
+        sh:severity sh:Warning ;
+    ] .
+
+##############################################################################
+# Distribution FDP Shape
+##############################################################################
+
+ri-shf:DistributionFDPShape a sh:NodeShape ;
+    sh:targetClass dcat:Distribution ;
+    rdfs:label "RI-AP FDP: Distribution"@en ;
+    rdfs:comment """FDP-specific constraints for distributions served through a FAIR Data Point.
+        Adds metadata-about-metadata tracking and child-to-parent navigation."""@en ;
+
+    # Metadata Identifier (at most one)
+    sh:property [
+        sh:path fdp-o:metadataIdentifier ;
+        sh:maxCount 1 ;
+        sh:nodeKind sh:IRI ;
+        sh:name "metadata identifier"@en ;
+        sh:description "A persistent identifier for this distribution metadata record."@en ;
+        sh:severity sh:Warning ;
+    ] ;
+
+    # Metadata Issued (at most one)
+    sh:property [
+        sh:path fdp-o:metadataIssued ;
+        sh:maxCount 1 ;
+        sh:datatype xsd:dateTime ;
+        sh:name "metadata issued"@en ;
+        sh:description "Date/time when this distribution metadata record was first created."@en ;
+        sh:severity sh:Warning ;
+    ] ;
+
+    # Metadata Modified (at most one)
+    sh:property [
+        sh:path fdp-o:metadataModified ;
+        sh:maxCount 1 ;
+        sh:datatype xsd:dateTime ;
+        sh:name "metadata modified"@en ;
+        sh:description "Date/time when this distribution metadata record was last modified."@en ;
+        sh:severity sh:Warning ;
+    ] ;
+
+    # Child-to-parent navigation (back to dataset)
+    sh:property [
+        sh:path dct:isPartOf ;
+        sh:minCount 1 ;
+        sh:nodeKind sh:IRI ;
+        sh:name "is part of"@en ;
+        sh:description "Link to the parent dataset (child-to-parent navigation)."@en ;
+        sh:severity sh:Warning ;
+    ] .

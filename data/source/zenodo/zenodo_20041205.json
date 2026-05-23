@@ -1,0 +1,469 @@
+{
+  "created": "2026-05-18T12:47:30.432117+00:00",
+  "modified": "2026-05-18T12:47:32.333685+00:00",
+  "id": 20041205,
+  "conceptrecid": "19112762",
+  "doi": "10.5281/zenodo.20041205",
+  "conceptdoi": "10.5281/zenodo.19112762",
+  "doi_url": "https://doi.org/10.5281/zenodo.20041205",
+  "metadata": {
+    "title": "CalvingMIP - Calving algorithm simulations",
+    "doi": "10.5281/zenodo.20041205",
+    "publication_date": "2026",
+    "description": "<p>Results for the calving algorithm simulations of CalvingMIP. Full details of the experiments and variable names can be found on the project web page <a href=\"https://github.com/JRowanJordan/CalvingMIP/wiki\">here.iki</a></p>\n<p>Full list of members of the CalvingMIP team:</p>\n<ul>\n<li>James R. Jordan (1)</li>\n<li>Frank Pattyn (2)</li>\n<li>Daniel Abele (3,4,5)</li>\n<li>Torsten Albrecht (6,7)</li>\n<li>Jorge Alvarez-Solas (8)</li>\n<li>Jowan M. Barnes (9)</li>\n<li>C. J. Berends (10)</li>\n<li>J. A. Bernales (11)</li>\n<li>Javier Blasco (3)</li>\n<li>Gong Cheng (12)</li>\n<li>Youngmin Choi (13)</li>\n<li>Stephen L. Cornford (14)</li>\n<li>Cruz Garcia-Molina (15)</li>\n<li>Fabien Gillet-Chaulet (15)</li>\n<li>G. Hilmar Gudmundsson (9)</li>\n<li>Angelika Humbert (3,16)</li>\n<li>Gunter R. Leguy (17)</li>\n<li>William H. Lipscomb (17)</li>\n<li>Marisa Montoya (8,18)</li>\n<li>Daniel Moreno-Parada (2)</li>\n<li>Mathieu Morlighem (12)</li>\n<li>Tyler Pelle (19)</li>\n<li>Alexander Robinson (3)</li>\n<li>Martin R&uuml;ckamp (20)</li>\n<li>H&eacute;l&egrave;ne Seroussi (21)</li>\n<li>Yanmei Tian (22)</li>\n<li>Luisa Wagner (3,20)</li>\n<li>R. S. W. van de Wal (10,23)</li>\n<li>Liyun Zhao (22)</li>\n<li>Thomas Zwinger (24)</li>\n</ul>\n<p><br>1 Department of Geography, Swansea University, Swansea, United Kingdom<br>2 Laboratoire de Glaciologie, Universit&eacute; libre de Bruxelles (ULB), Brussels, Belgium<br>3 Alfred Wegener Institute Helmholtz Center for Polar and Marine Research, Bremerhaven/Potsdam, Germany<br>4 Institute of Software Technology, German Aerospace Center (DLR), Oberpfaffenhofen, Germany<br>5 School of Computation, Information and Technology, Technical University Munich (TUM), Munich, Germany<br>6 Potsdam Institute for Climate Impact Research (PIK), Member of the Leibniz Association, Potsdam, Germany<br>7 Department of Integrative Earth System Science, Max Planck Institute of Geoanthropology, Jena, Germany<br>8 Instituto de Geociencias, Consejo Superior de Investigaciones Cient&iacute;ficas, Universidad Complutense de Madrid, Madrid,<br>Spain<br>9 School of Geography and Natural Sciences, Northumbria University, Newcastle upon Tyne, United Kingdom<br>10 Institute for Marine and Atmospheric Research Utrecht (IMAU), Utrecht University, Utrecht, The Netherlands<br>11 Danish Meteorological Institute (DMI), Copenhagen, Denmark<br>12 Department of Earth Sciences, Dartmouth College, Hanover, NH, USA<br>13 Earth System Science Interdisciplinary Center, University of Maryland, College Park, MD, USA<br>14 School of Geographical Sciences, University of Bristol, Bristol, UK<br>15 Univ. Grenoble Alpes, CNRS, IRD, Grenoble INP, INRAE, IGE, 38000 Grenoble, France<br>16 Faculty of Geosciences, University of Bremen, Bremen, Germany<br>17 Climate and Global Dynamics Laboratory, NSF National Center for Atmospheric Research, Boulder, CO, USA<br>18 Departamento de F&iacute;sica de la Tierra y Astrof&iacute;sica, Facultad de Ciencias F&iacute;sicas, Universidad Complutense de Madrid,<br>Madrid, Spain<br>19 Scripps Institution of Oceanography, University of California, San Diego, La Jolla, CA, USA<br>20 Bavarian Academy of Sciences and Humanities, Munich, Germany<br>21 Thayer School of Engineering, Dartmouth College, Hanover, NH, USA<br>22 State Key Laboratory of Earth Surface Processes and Hazards Risk Governance (ESPHR), Faculty of Geographical Science,<br>Beijing Normal University, Beijing 100875, China<br>23 Department of Physical Geography, Faculty of Geosciences, Utrecht University, Utrecht, the Netherlands<br>24 CSC - IT Center for Science, Espoo, Finland</p>\n<p>&nbsp;</p>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "JORDAN, J",
+        "affiliation": "Swansea University, Department of Geography"
+      },
+      {
+        "name": "Pattyn, Frank",
+        "affiliation": "Université Libre de Bruxelles",
+        "orcid": "0000-0003-4805-5636"
+      },
+      {
+        "name": "CalvingMIP Team",
+        "affiliation": null
+      }
+    ],
+    "resource_type": {
+      "title": "Dataset",
+      "type": "dataset"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "relations": {
+      "version": [
+        {
+          "index": 1,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "19112762"
+          }
+        }
+      ]
+    }
+  },
+  "title": "CalvingMIP - Calving algorithm simulations",
+  "links": {
+    "self": "https://zenodo.org/api/records/20041205",
+    "self_html": "https://zenodo.org/records/20041205",
+    "preview_html": "https://zenodo.org/records/20041205?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.20041205",
+    "self_doi": "https://doi.org/10.5281/zenodo.20041205",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.20041205",
+    "reserve_doi": "https://zenodo.org/api/records/20041205/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/19112762",
+    "parent_html": "https://zenodo.org/records/19112762",
+    "parent_doi": "https://doi.org/10.5281/zenodo.19112762",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.19112762",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:20041205/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:20041205/sequence/default",
+    "files": "https://zenodo.org/api/records/20041205/files",
+    "media_files": "https://zenodo.org/api/records/20041205/media-files",
+    "archive": "https://zenodo.org/api/records/20041205/files-archive",
+    "archive_media": "https://zenodo.org/api/records/20041205/media-files-archive",
+    "latest": "https://zenodo.org/api/records/20041205/versions/latest",
+    "latest_html": "https://zenodo.org/records/20041205/latest",
+    "versions": "https://zenodo.org/api/records/20041205/versions",
+    "draft": "https://zenodo.org/api/records/20041205/draft",
+    "access_links": "https://zenodo.org/api/records/20041205/access/links",
+    "access_grants": "https://zenodo.org/api/records/20041205/access/grants",
+    "access_users": "https://zenodo.org/api/records/20041205/access/users",
+    "access_request": "https://zenodo.org/api/records/20041205/access/request",
+    "access": "https://zenodo.org/api/records/20041205/access",
+    "communities": "https://zenodo.org/api/records/20041205/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/20041205/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/20041205/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/20041205/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/20041205/quota-increase",
+    "requests": "https://zenodo.org/api/records/20041205/requests"
+  },
+  "updated": "2026-05-18T12:47:32.333685+00:00",
+  "recid": "20041205",
+  "revision": 4,
+  "files": [
+    {
+      "id": "93b09c7b-b82b-46a1-8d6a-d3f8c7212304",
+      "key": "Fig_10.m",
+      "size": 14256,
+      "checksum": "md5:e23fd0661f13d4dc68f3e0d06401800b",
+      "links": {
+        "self": "https://zenodo.org/api/records/20041205/files/Fig_10.m/content"
+      }
+    },
+    {
+      "id": "63160451-d02d-4be6-b1e6-acdf016ff8e0",
+      "key": "Fig_3.m",
+      "size": 12147,
+      "checksum": "md5:e2e571e31757ce73982f267372c46dc2",
+      "links": {
+        "self": "https://zenodo.org/api/records/20041205/files/Fig_3.m/content"
+      }
+    },
+    {
+      "id": "28eb3413-8f78-4752-9b13-b45ae012d232",
+      "key": "Fig_7.m",
+      "size": 7277,
+      "checksum": "md5:d175771dd5b11b55bdb0384df9f54e9d",
+      "links": {
+        "self": "https://zenodo.org/api/records/20041205/files/Fig_7.m/content"
+      }
+    },
+    {
+      "id": "8a1164bd-a053-497a-b3c2-0cb4ccdfd845",
+      "key": "Fig_11.m",
+      "size": 5426,
+      "checksum": "md5:2c394b0d4a3b10f8e49d2560c40e4050",
+      "links": {
+        "self": "https://zenodo.org/api/records/20041205/files/Fig_11.m/content"
+      }
+    },
+    {
+      "id": "6607406a-72bf-4618-acc5-aeeb60b37511",
+      "key": "Fig_14.m",
+      "size": 16599,
+      "checksum": "md5:368325d7cac46c6a3d94d20b04b67a09",
+      "links": {
+        "self": "https://zenodo.org/api/records/20041205/files/Fig_14.m/content"
+      }
+    },
+    {
+      "id": "5b891879-6d15-4ec6-8aeb-55d86ac731ce",
+      "key": "Fig_4.m",
+      "size": 14025,
+      "checksum": "md5:79bbb2a11854ac2f4139a4bca329c537",
+      "links": {
+        "self": "https://zenodo.org/api/records/20041205/files/Fig_4.m/content"
+      }
+    },
+    {
+      "id": "6b91468c-6549-4811-94e8-709a9380f35a",
+      "key": "Fig_12.m",
+      "size": 14455,
+      "checksum": "md5:e50d08da9082b812a1c84aa6126ba861",
+      "links": {
+        "self": "https://zenodo.org/api/records/20041205/files/Fig_12.m/content"
+      }
+    },
+    {
+      "id": "edbcea9b-8579-4184-9214-83999a31a27e",
+      "key": "Fig2.m",
+      "size": 7315,
+      "checksum": "md5:9a4faadd9ed19db0894ec32c89a49b9f",
+      "links": {
+        "self": "https://zenodo.org/api/records/20041205/files/Fig2.m/content"
+      }
+    },
+    {
+      "id": "25ff6e6f-0b9d-4eb7-aba5-fe82c06c4e6e",
+      "key": "Fig_13.m",
+      "size": 7214,
+      "checksum": "md5:5321253791d101972e22c133910c3aaf",
+      "links": {
+        "self": "https://zenodo.org/api/records/20041205/files/Fig_13.m/content"
+      }
+    },
+    {
+      "id": "a7ac883d-76ea-426e-9c8b-10e6c91812db",
+      "key": "Fig1.m",
+      "size": 6489,
+      "checksum": "md5:e8854507d49dbad0fe986c044bd5177c",
+      "links": {
+        "self": "https://zenodo.org/api/records/20041205/files/Fig1.m/content"
+      }
+    },
+    {
+      "id": "2b8f8120-cb4c-453d-b1af-a8bc8f83fa1d",
+      "key": "Fig_5.m",
+      "size": 5346,
+      "checksum": "md5:33c604e5d5907371ea1b117a0d12a87f",
+      "links": {
+        "self": "https://zenodo.org/api/records/20041205/files/Fig_5.m/content"
+      }
+    },
+    {
+      "id": "4e10b43a-e703-4287-b976-7cec1b91715e",
+      "key": "CalvingMIP-Exp2-AWI-ISSM.nc",
+      "size": 132234288,
+      "checksum": "md5:10f14efacdd95b2e97d986943be32389",
+      "links": {
+        "self": "https://zenodo.org/api/records/20041205/files/CalvingMIP-Exp2-AWI-ISSM.nc/content"
+      }
+    },
+    {
+      "id": "f2dd2aab-47fa-4991-81fa-7a94b20b5fd6",
+      "key": "CalvingMIP-Exp2-ULB-KORI.nc",
+      "size": 115301737,
+      "checksum": "md5:87b0665063ecb7a6ec6ab3fb2f245772",
+      "links": {
+        "self": "https://zenodo.org/api/records/20041205/files/CalvingMIP-Exp2-ULB-KORI.nc/content"
+      }
+    },
+    {
+      "id": "9abe175e-9574-442a-adc5-e980e11c0bf4",
+      "key": "CalvingMIP-Exp4-AWI-YELMO.nc",
+      "size": 26658879,
+      "checksum": "md5:f5f4a0009f6ce289c37a50c99e0ecba7",
+      "links": {
+        "self": "https://zenodo.org/api/records/20041205/files/CalvingMIP-Exp4-AWI-YELMO.nc/content"
+      }
+    },
+    {
+      "id": "5faf87b0-7814-4ac7-97d4-a49777cbc392",
+      "key": "CalvingMIP-Exp2-UNN-UA.nc",
+      "size": 302914345,
+      "checksum": "md5:551ad0290e180748d2235854b96adec2",
+      "links": {
+        "self": "https://zenodo.org/api/records/20041205/files/CalvingMIP-Exp2-UNN-UA.nc/content"
+      }
+    },
+    {
+      "id": "afa738de-cc45-41b6-b572-d740c714e153",
+      "key": "CalvingMIP-Exp2-BADW-ISSM.nc",
+      "size": 4137587,
+      "checksum": "md5:ffc9560bf75361b386997217212e40c7",
+      "links": {
+        "self": "https://zenodo.org/api/records/20041205/files/CalvingMIP-Exp2-BADW-ISSM.nc/content"
+      }
+    },
+    {
+      "id": "5e20b870-88e6-4556-89ab-f0c3d16fbf41",
+      "key": "CalvingMIP-Exp2-NCAR-CISM.nc",
+      "size": 43581039,
+      "checksum": "md5:84f09235f8d2680ea70f3359f2c61cc8",
+      "links": {
+        "self": "https://zenodo.org/api/records/20041205/files/CalvingMIP-Exp2-NCAR-CISM.nc/content"
+      }
+    },
+    {
+      "id": "f53fb2e7-e50e-4f94-b0bc-d54dbe02855a",
+      "key": "CalvingMIP-Exp2-DARTMOUTH-ISSM-molho.nc",
+      "size": 103741980,
+      "checksum": "md5:e9d15fb96f3a92c43bd4fbfa1a4f10a9",
+      "links": {
+        "self": "https://zenodo.org/api/records/20041205/files/CalvingMIP-Exp2-DARTMOUTH-ISSM-molho.nc/content"
+      }
+    },
+    {
+      "id": "3d3055ab-63d1-441d-a51d-a996decbb1cf",
+      "key": "CalvingMIP-Exp2-AWI-YELMO.nc",
+      "size": 38004458,
+      "checksum": "md5:0066edb029132f4c3a20691eddd1d7e3",
+      "links": {
+        "self": "https://zenodo.org/api/records/20041205/files/CalvingMIP-Exp2-AWI-YELMO.nc/content"
+      }
+    },
+    {
+      "id": "95f554ef-fc7b-4cb7-953c-8ade45110e14",
+      "key": "CalvingMIP-Exp2-PIK-PISM.nc",
+      "size": 37086438,
+      "checksum": "md5:19ad327e43cbe22a67b9e4573379836a",
+      "links": {
+        "self": "https://zenodo.org/api/records/20041205/files/CalvingMIP-Exp2-PIK-PISM.nc/content"
+      }
+    },
+    {
+      "id": "4c048773-7e70-46e7-beee-d2b7103ccca1",
+      "key": "CalvingMIP-Exp2-DARTMOUTH-ISSM-ssa.nc",
+      "size": 103741980,
+      "checksum": "md5:e340acb562265df085b2c77954ed4db8",
+      "links": {
+        "self": "https://zenodo.org/api/records/20041205/files/CalvingMIP-Exp2-DARTMOUTH-ISSM-ssa.nc/content"
+      }
+    },
+    {
+      "id": "26d9d59b-175c-4cdf-8368-4b61acde7525",
+      "key": "CalvingMIP-Exp4-DARTMOUTH-ISSM-ho.nc",
+      "size": 101985215,
+      "checksum": "md5:ff7ba579db777499ee1a5f9019e64298",
+      "links": {
+        "self": "https://zenodo.org/api/records/20041205/files/CalvingMIP-Exp4-DARTMOUTH-ISSM-ho.nc/content"
+      }
+    },
+    {
+      "id": "fe8d2858-b6f2-45fa-b0bf-1a834ef043c8",
+      "key": "CalvingMIP-Exp2-BNU-ELMERICE.nc",
+      "size": 32708765,
+      "checksum": "md5:2c209016b8b18beebe091912a79ffaf6",
+      "links": {
+        "self": "https://zenodo.org/api/records/20041205/files/CalvingMIP-Exp2-BNU-ELMERICE.nc/content"
+      }
+    },
+    {
+      "id": "5bbba51f-49bc-46cf-ac6a-7b11fb993747",
+      "key": "CalvingMIP-Exp4-UNN-UA.nc",
+      "size": 237247119,
+      "checksum": "md5:dd0ca386a693b5f4885b95d23d9c5e12",
+      "links": {
+        "self": "https://zenodo.org/api/records/20041205/files/CalvingMIP-Exp4-UNN-UA.nc/content"
+      }
+    },
+    {
+      "id": "1e40ee6a-e3d4-486f-ab3d-d0c9ef8ac198",
+      "key": "CalvingMIP-Exp4-DARTMOUTH-ISSM-molho.nc",
+      "size": 101985215,
+      "checksum": "md5:9aef9b0f58bba4197c3a5181fe0ae951",
+      "links": {
+        "self": "https://zenodo.org/api/records/20041205/files/CalvingMIP-Exp4-DARTMOUTH-ISSM-molho.nc/content"
+      }
+    },
+    {
+      "id": "98b737e8-c254-4a47-8072-6125177290ca",
+      "key": "CalvingMIP-Exp4-NCAR-CISM.nc",
+      "size": 32960230,
+      "checksum": "md5:fb8cf446b34fd66a712c56f3e38910ff",
+      "links": {
+        "self": "https://zenodo.org/api/records/20041205/files/CalvingMIP-Exp4-NCAR-CISM.nc/content"
+      }
+    },
+    {
+      "id": "2f0b8a8e-36e2-4a69-9293-8dd17daebece",
+      "key": "CalvingMIP-Exp4-ULB-KORI.nc",
+      "size": 83280577,
+      "checksum": "md5:9f0f4882b502c365dc897468635d0c43",
+      "links": {
+        "self": "https://zenodo.org/api/records/20041205/files/CalvingMIP-Exp4-ULB-KORI.nc/content"
+      }
+    },
+    {
+      "id": "cbcb8ba4-62d5-40e7-80ae-293ab3ab260d",
+      "key": "Calvingmip-Exp4-DARTMOUTH-ISSM-ssa.nc",
+      "size": 101985215,
+      "checksum": "md5:236eb6a434e6739e5720ab2801be2e59",
+      "links": {
+        "self": "https://zenodo.org/api/records/20041205/files/Calvingmip-Exp4-DARTMOUTH-ISSM-ssa.nc/content"
+      }
+    },
+    {
+      "id": "358b3e29-005b-4804-80e1-b5751e5bd18b",
+      "key": "CalvingMIP-Exp4-IMAU-UFEMISM.nc",
+      "size": 84814306,
+      "checksum": "md5:1d1cea1cd8cacd1e3be2ac2efbb7aec3",
+      "links": {
+        "self": "https://zenodo.org/api/records/20041205/files/CalvingMIP-Exp4-IMAU-UFEMISM.nc/content"
+      }
+    },
+    {
+      "id": "b1e6184f-21fd-437c-823e-45e0ae9c37f9",
+      "key": "CalvingMIP-Exp2-UOB-BISICLES.nc",
+      "size": 619847474,
+      "checksum": "md5:57f64e494c8dfceb249d32d1852a2027",
+      "links": {
+        "self": "https://zenodo.org/api/records/20041205/files/CalvingMIP-Exp2-UOB-BISICLES.nc/content"
+      }
+    },
+    {
+      "id": "1c96f363-7183-4259-af45-84ab04cb648b",
+      "key": "CalvingMIP-Exp4-BNU-ELMERICE.nc",
+      "size": 31043018,
+      "checksum": "md5:6125b263d86fdd356f05946402466ab0",
+      "links": {
+        "self": "https://zenodo.org/api/records/20041205/files/CalvingMIP-Exp4-BNU-ELMERICE.nc/content"
+      }
+    },
+    {
+      "id": "94b93ea3-70c1-4380-91b4-50e180ffec9e",
+      "key": "CalvingMIP-Exp2-DARTMOUTH-ISSM-ho.nc",
+      "size": 99480539,
+      "checksum": "md5:5d238b7b19c37851ea44beec072a4ab6",
+      "links": {
+        "self": "https://zenodo.org/api/records/20041205/files/CalvingMIP-Exp2-DARTMOUTH-ISSM-ho.nc/content"
+      }
+    },
+    {
+      "id": "691fcd86-8514-47e0-957d-83fad1cfc7f4",
+      "key": "CalvingMIP-Exp2-IMAU-UFEMISM.nc",
+      "size": 109477646,
+      "checksum": "md5:4ee5891a6c8ac4e9486027aba6b5bacf",
+      "links": {
+        "self": "https://zenodo.org/api/records/20041205/files/CalvingMIP-Exp2-IMAU-UFEMISM.nc/content"
+      }
+    },
+    {
+      "id": "68843f4d-02c4-4dab-b310-129a69c313f8",
+      "key": "CalvingMIP-Exp4-UOB-BISICLES.nc",
+      "size": 623435836,
+      "checksum": "md5:a2d2ee3e8b1a5f1513ec1edc6cf28771",
+      "links": {
+        "self": "https://zenodo.org/api/records/20041205/files/CalvingMIP-Exp4-UOB-BISICLES.nc/content"
+      }
+    },
+    {
+      "id": "375687dd-b560-4f54-8dc5-832c38b18da2",
+      "key": "CalvingMIP-Exp4-BADW-ISSM.nc",
+      "size": 2076767,
+      "checksum": "md5:0d660da745c62f1afe28393c6cb2668a",
+      "links": {
+        "self": "https://zenodo.org/api/records/20041205/files/CalvingMIP-Exp4-BADW-ISSM.nc/content"
+      }
+    },
+    {
+      "id": "de7df522-f960-45b4-9f72-d00bb9276844",
+      "key": "CalvingMIP-Exp4-AWI-ISSM.nc",
+      "size": 127753020,
+      "checksum": "md5:405c8f13cd0cbb150177b98714be58a4",
+      "links": {
+        "self": "https://zenodo.org/api/records/20041205/files/CalvingMIP-Exp4-AWI-ISSM.nc/content"
+      }
+    },
+    {
+      "id": "291fb449-b417-4de8-983e-ea2b8a46315a",
+      "key": "CalvingMIP-Exp4-PIK-PISM.nc",
+      "size": 32778061,
+      "checksum": "md5:eb79a3c09cc3cf916829308c9c5fa633",
+      "links": {
+        "self": "https://zenodo.org/api/records/20041205/files/CalvingMIP-Exp4-PIK-PISM.nc/content"
+      }
+    },
+    {
+      "id": "3265aafc-79b2-4875-8857-2fb0205cccfb",
+      "key": "Fig_9.m",
+      "size": 12135,
+      "checksum": "md5:03645ed007c21a6c8171bfcdbe895302",
+      "links": {
+        "self": "https://zenodo.org/api/records/20041205/files/Fig_9.m/content"
+      }
+    },
+    {
+      "id": "6fcaee42-3556-4adc-9529-814b8f96d193",
+      "key": "Fig_8.m",
+      "size": 16290,
+      "checksum": "md5:28f04c71cd38aed87f7667678a02141f",
+      "links": {
+        "self": "https://zenodo.org/api/records/20041205/files/Fig_8.m/content"
+      }
+    },
+    {
+      "id": "c5d3439b-ad9b-445d-ab56-b49f614a8e02",
+      "key": "Fig_6.m",
+      "size": 14465,
+      "checksum": "md5:936a344cdb0d77c26465c98ffa6ab8a0",
+      "links": {
+        "self": "https://zenodo.org/api/records/20041205/files/Fig_6.m/content"
+      }
+    }
+  ],
+  "swh": null,
+  "owners": [
+    {
+      "id": "1580439"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 2,
+    "unique_downloads": 2,
+    "views": 22,
+    "unique_views": 15,
+    "version_downloads": 0,
+    "version_unique_downloads": 0,
+    "version_unique_views": 0,
+    "version_views": 0
+  },
+  "state": "done",
+  "submitted": true
+}

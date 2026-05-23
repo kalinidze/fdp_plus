@@ -1,0 +1,481 @@
+% This is samplepaper.tex, a sample chapter demonstrating the
+% LLNCS macro package for Springer Computer Science proceedings;
+% Version 2.21 of 2022/01/12
+%
+\documentclass[runningheads]{llncs}
+%
+\usepackage[T1]{fontenc}
+% T1 fonts will be used to generate the final print and online PDFs,
+% so please use T1 fonts in your manuscript whenever possible.
+% Other font encondings may result in incorrect characters.
+%
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{hyperref}
+% Used for displaying a sample figure. If possible, figure files should
+% be included in EPS format.
+%
+% If you use the hyperref package, please uncomment the following two lines
+% to display URLs in blue roman font according to Springer's eBook style:
+%\usepackage{color}
+%\renewcommand\UrlFont{\color{blue}\rmfamily}
+%\urlstyle{rm}
+%
+\begin{document}
+%
+\title{A Reference Architecture for Semantic Layers\\in FAIR Research Infrastructures}
+%
+%\titlerunning{Abbreviated paper title}
+% If the paper title is too long for the running head, you can set
+% an abbreviated paper title here
+%
+\titlerunning{A Reference Architecture for Semantic Layers in FAIR Research Infrastructures}
+% If the paper title is too long for the running head, you can set
+% an abbreviated paper title here
+%
+\author{Nikolai Kalinin  \orcidID{0000-0002-8302-8118},
+Nikolay Skvortsov \orcidID{0000-0003-3207-4955} }
+%
+\authorrunning{N. Kalinin, N. Skvortsov}
+% First names are abbreviated in the running head.
+% If there are more than two authors, 'et al.' is used.
+%
+\institute{
+Federal Research Center “Computer Science and Control” of the Russian Academy of Sciences, Moscow 119333, Russia\\
+\email{kalinin-na@yandex.ru, nskv@mail.ru}
+}
+%
+\maketitle              % typeset the header of the contribution
+%
+
+\begin{abstract}
+Research infrastructures produce metadata in heterogeneous formats, which limits cross-domain interoperability. Although the FAIR principles require machine-actionable metadata, existing approaches often address only separate aspects of FAIR implementation. This paper proposes an integrated reference architecture for the semantic layer of FAIR research infrastructures.
+The architecture combines reusable vocabularies, application profile validation, ontology-based enrichment, FAIR Data Point publication, and FAIR assessment. It uses a vocabulary kernel based on DCAT~v3, Dublin Core Terms, PROV-O, and FOAF, extended with links to domain ontologies such as ENVO, EDAM, and AGROVOC. It also introduces RI-AP, a domain-agnostic application profile with tiered SHACL conformance levels, and RICo, a lightweight ontology bridging DCAT, CERIF, and OIL-E. Metadata from heterogeneous sources is transformed, semantically enriched, and published through a FAIR Data Point. The architecture is illustrated on 40 records from Zenodo and DataCite. Evaluation combines Core SHACL validation with selected RDA FAIR Data Maturity Model indicators.
+
+\keywords{FAIR principles \and Research Infrastructure \and DCAT \and SHACL \and Application Profile \and Domain Ontology \and Semantic Web}
+
+\end{abstract}
+
+\newpage
+
+\section{Introduction}
+\label{sec:intro}
+
+Research infrastructures (RIs) produce metadata in heterogeneous and source-specific formats. Despite a significant efforts in the field of the FAIR principles~\cite{Wilkinson2016} implementation, cross-domain metadata interoperability remains challenging. The EOSC Interoperability Framework~\cite{EOSCIF2021} requires FAIR-compliant metadata exchange, but it mainly defines policy expectations rather than reusable technical blueprints. The RDA FAIR Data Maturity Model~\cite{Bahim2020} translates FAIR into 41~indicators, yet recent analysis shows that existing assessment tools cover only part of these indicators and often produce inconsistent results~\cite{Candela2024}.
+
+Several standards address parts of this problem. W3C DCAT~v3~\cite{DCATv3} defines a general model for describing datasets, catalogs, services, and distributions, while DCAT-AP~3.0~\cite{DCATAP2024} constrains this model into a common application profile. Domain-specific profiles, such as GeoDCAT-AP~\cite{GeoDCATAP2024}, HealthDCAT-AP~\cite{HealthDCATAP2024}, and MLDCAT-AP~\cite{MLDCATAP2024}, adapt the model to particular communities. However, they remain domain-oriented and do not provide a shared profile for research infrastructures that operate across multiple domains. SHACL~\cite{SHACL2017} supports RDF validation, but existing DCAT-AP shape implementations usually follow a flat structure, without clear separation of constraints by obligation level or conformance stage~\cite{DCATAPSHACL2024}. This also leads domain extensions to duplicate base constraints in separate shape files instead of extending them modularly~\cite{GeoDCATAPSHACL2024,MLDCATAPSHACL2024}.
+
+This paper addresses this issue by proposing a reference architecture for the semantic layer of FAIR research infrastructures. The architecture covers vocabulary selection, application profile definition, metadata transformation, validation, publication, and FAIR evaluation. It introduces RI-AP, a domain-agnostic application profile with tiered SHACL conformance levels (Core/Extended/FDP/Community), where obligation levels are represented through SHACL severity. It also introduces RICo, a lightweight ontology that bridges DCAT, CERIF~\cite{CERIF2019}, and OIL-E~\cite{Zhao2020} without upper ontology dependencies. The possibility of  domain-specific enrichment is demonstrated through SKOS mappings to ENVO~\cite{Buttigieg2016}, EDAM~\cite{Ison2013}, and AGROVOC, together with \texttt{dcat:DataService} descriptions for source APIs.
+
+The proposed architecture is implemented as an open-source prototype with domain community shape sets and an MCP server~\cite{MCP2024} for LLM-based agents access to FAIR metadata. It is evaluated using 14~RDA FDMM indicators on 40~records from Zenodo and DataCite and verified against a live FAIR Data Point deployment.
+
+The remainder of the paper is organized as follows. Section~\ref{sec:background} reviews the background. Section~\ref{sec:requirements} derives the requirements. Section~\ref{sec:architecture} presents the architecture, including the tiered conformance model. Section~\ref{sec:prototype} describes the prototype. Section~\ref{sec:evaluation} reports the evaluation results. Section~\ref{sec:conclusion} concludes the paper.
+
+\section{Background and Related Work}
+\label{sec:background}
+
+The FAIR principles, introduced by Wilkinson et al.~\cite{Wilkinson2016}, define Findability, Accessibility, Interoperability, and Reusability as guiding principles for scientific data stewardship. To implement these principles, the RDA FAIR Data Maturity Model~\cite{Bahim2020} proposed 41~measurable indicators evaluated on a three-level scale: not addressed, partially addressed, and fully addressed. This model provides a common basis for FAIR assessment, but the assessment landscape remains fragmented. Candela et al.~\cite{Candela2024} surveyed 20~FAIR assessment tools and identified 1,180~metrics and 345~cross-tool discrepancies, showing that FAIR evaluation still lacks consistency across tools and implementations.
+
+Metadata interoperability also depends on shared vocabularies and application profiles. A vocabulary defines common classes and properties for describing resources, while an application profile specifies how these terms are used in a given context, including mandatory, recommended, and optional properties. W3C DCAT~v3~\cite{DCATv3} is a standard vocabulary for data catalogs, with core concepts such as Catalog, Dataset, Distribution, and DataService. DCAT-AP~3.0~\cite{DCATAP2024}, developed under the European Commission's SEMIC initiative, constrains DCAT~v3 into an application profile for European data portals. Domain-specific profiles further adapt DCAT-AP to particular communities. GeoDCAT-AP~\cite{GeoDCATAP2024} adds geospatial metadata based on ISO~19115, HealthDCAT-AP~\cite{HealthDCATAP2024} introduces health-specific concepts, MLDCAT-AP~\cite{MLDCATAP2024} adapts the profile for machine learning datasets, and ChemDCAT-AP~\cite{ChemDCATAP2025} proposes a layered approach for chemical data. These profiles demonstrate that DCAT-AP can be extended, but they remain oriented toward individual domains rather than cross-domain research infrastructures.
+
+Metadata validation is commonly addressed through SHACL~\cite{SHACL2017}, a language for describing and validating RDF graph structures. Ferranti et al.~\cite{Ferranti2024} show that SHACL-Core is expressive enough for catalog metadata validation, while Cortes et al.~\cite{Cortes2025} demonstrate that 69~data quality metrics can be represented as SHACL constraints. SHACL is therefore suitable for checking metadata quality and conformance. However, its use in DCAT-based profiles is limited by how shape sets are organized. The official DCAT-AP~3.0 SHACL shapes~\cite{DCATAPSHACL2024} do not differentiate severity levels: constraints are treated as \texttt{sh:Violation}, although the specification distinguishes mandatory, recommended, and optional properties. Domain extensions such as GeoDCAT-AP~\cite{GeoDCATAPSHACL2024} and MLDCAT-AP~\cite{MLDCATAPSHACL2024} repeat base DCAT-AP constraints in separate files, which reduces modularity and makes possible extension harder.
+
+For metadata publication, the FAIR Data Point (FDP)~\cite{daSilvaSantos2023} defines a layered publication model with the hierarchy FAIRDataPoint $>$ Catalog $>$ Dataset $>$ Distribution. FDP also introduces the \texttt{fdp-o:} namespace for metadata-about-metadata properties, such as \texttt{metadataIdentifier}, \texttt{metadataIssued}, and \texttt{metadataModified}. These properties describe the metadata record itself and allow metadata creation and modification dates to be tracked independently from the described resource. FDP therefore provides useful infrastructure for FAIR metadata publication, but its requirements are not fully covered by standard DCAT-AP. As a result, metadata aligned with DCAT-AP does not automatically satisfy FDP requirements.
+
+Several works address metadata architectures for research infrastructures. Bailo et al.~\cite{Bailo2022} describe the EPOS metadata platform for Earth science using DCAT-AP with a custom schema. Zhao and Hellstrom~\cite{Zhao2020} present the ENVRIplus Reference Model and OIL-E, an ontology for environmental research infrastructure lifecycles. Beyvers et al.~\cite{Beyvers2026} propose FFDE as a conceptual framework for federated FAIR data ecosystems, while Longo et al.~\cite{Longo2025} present xFAIR, a multi-layer platform for FAIR data management. At the policy level, the EOSC Interoperability Framework~\cite{EOSCIF2021} and the EOSC Semantic Task Force~\cite{EOSCSemanticTF2024} provide guidance for semantic interoperability, but they do not define a reusable technical blueprint for implementation. Research infrastructure modeling is also supported by several ontologies. CERIF-OWL~\cite{CERIF2019} models entities such as Project, Equipment, and Facility. OIL-E~\cite{Zhao2020} covers lifecycle stages such as Acquisition, Processing, Curation, and Publishing, but it is focused on environmental research infrastructures. VIVO-ISF~\cite{VIVO2021} previously provided infrastructure-related modeling support, but it was deprecated in 2021.
+
+Taken together, existing work provides important elements for FAIR research infrastructure metadata: FAIR assessment models, DCAT-based vocabularies and profiles, SHACL validation, FAIR Data Point publication, RI architectures, and domain-specific ontologies. However, these elements are usually developed and applied separately. Existing DCAT-based profiles are mostly domain-specific; SHACL implementations rarely support tiered machine-readable obligation levels; FDP requirements are not directly aligned with DCAT-AP; and existing RI ontologies are either domain-specific, CRIS-oriented, deprecated, or dependent on broader modeling assumptions. To the best of our knowledge, no existing approach combines a domain-agnostic application profile, composable tiered SHACL validation, lightweight RI ontology alignment, FAIR Data Point publication, and quantitative FAIR evaluation in a single reference architecture for the semantic layer of research infrastructures.
+
+
+\section{Requirements for the Semantic Layer}
+\label{sec:requirements}
+
+We derive five objectives from the gaps identified in Sect.~\ref{sec:background}:
+
+\begin{description}
+    \item[O1: Domain-agnostic interoperability.] Source metadata from different repositories (Zenodo, DataCite, domain systems) must be transformable into a common representation without losing essential information.
+    \item[O2: Tiered conformance.] Different RI nodes have different metadata capabilities; the architecture must support incremental adoption.
+    \item[O3: Ecosystem compatibility.] The architecture must work with DCAT-AP, FDP, and DataCite without requiring users to abandon existing standards.
+    \item[O4: Domain extensibility.] Earth science, biomedical, and ML communities must be able to add constraints without modifying the base profile.
+    \item[O5: Measurable improvement.] The architecture must produce quantifiable FAIR gains against an established evaluation framework.
+\end{description}
+
+Table~\ref{tab:traceability} traces FAIR sub-principles to requirements, RDA FDMM indicators, and architecture components.
+
+\begin{table}[t]
+\caption{Requirements traceability matrix (selected rows).}
+\label{tab:traceability}
+\centering
+\small
+\begin{tabular}{@{}llll@{}}
+\toprule
+FAIR & Requirement & RDA Indicator & Component \\
+\midrule
+F1 & Persistent identifiers & RDA-F1-01M & C2, C4 \\
+F2 & Rich descriptive metadata & RDA-F2-01M & C2 \\
+F4 & Metadata harvestable & RDA-F4-01M & C5 \\
+A1 & Standard access protocol & RDA-A1-04M & C5 \\
+I1 & Standard KR language & RDA-I1-01M & C1, C3 \\
+I2 & FAIR-compliant vocabularies & RDA-I2-01M & C1 \\
+R1.1 & Clear data usage license & RDA-R1.1-01M & C2, C4 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Reference Architecture}
+\label{sec:architecture}
+
+\subsection{Architecture Overview}
+
+The architecture has six components organized as a pipeline:
+
+\begin{itemize}
+    \item \textbf{C1: Vocabulary Kernel} - shared vocabulary foundation (DCAT~v3, DC~Terms, PROV-O, FOAF; optionally RICo and domain ontologies).
+    \item \textbf{C2: Application Profile (RI-AP)} - property obligations and cardinality constraints per class.
+    \item \textbf{C3: Mapping Layer} - source-specific adapters transforming JSON/XML to RI-AP RDF.
+    \item \textbf{C4: Validation Layer} - tiered SHACL validation with severity-based conformance.
+    \item \textbf{C5: Publication Layer} - FAIR Data Point deployment for machine-accessible metadata.
+    \item \textbf{C6: Evaluation Layer} - RDA FDMM scoring for before/after measurement.
+\end{itemize}
+
+\subsection{Component Specifications}
+
+\textbf{C1: Vocabulary Kernel.}
+The vocabulary stack has three layers.
+Layer~1 provides catalog semantics via DCAT~v3, DC~Terms, PROV-O, and FOAF--used in the Core and Extended conformance tiers.
+Layer~2 provides research-process semantics via RICo (Sect.~\ref{sec:rico}), used in the Community tier.
+Layer~3 links to established domain ontologies through SKOS concept mappings: ENVO~\cite{Buttigieg2016} for environmental terms, EDAM~\cite{Ison2013} for bioinformatics, and AGROVOC for agriculture.
+This three-layer separation is important because it decouples the shared interoperability foundation (Layer~1) from domain-specific semantics (Layer~3). All RI nodes share a common vocabulary regardless of their research domain, while domain ontologies are added as optional extensions without modifying the base profile. Domain concepts are linked via \texttt{dcat:theme} and typed as \texttt{skos:Concept}, which means they are discoverable by any DCAT-aware harvester and do not require consumers to understand the source ontology. This design enables cross-domain queries: a catalog can list datasets from environmental science, genomics, and machine learning under a unified DCAT model, while domain-specific tools can still follow the SKOS links to ENVO, EDAM, or AGROVOC for richer interpretation.
+
+The vocabulary kernel is based on three design decisions. DCAT~v3 is selected over Schema.org because it is the W3C standard for catalog interoperability and underlies both DCAT-AP and FDP. DCAT~v3 is also preferred over CERIF as the core model, since CERIF is mainly oriented toward Current Research Information Systems; relevant CERIF concepts are represented separately in RICo. Finally, domain ontologies are linked through SKOS concepts using \texttt{dcat:theme}, instead of being imported as OWL dependencies, to avoid tight coupling with domain-specific ontology structures.
+
+\textbf{C2: Application Profile (RI-AP).} Detailed in Sect.~\ref{sec:tiers}.
+
+\textbf{C3: Mapping Layer.}
+Uses the source adapter pattern: an abstract \texttt{SourceAdapter} class defines \texttt{transform(raw) $\to$ Graph}, with concrete implementations per source.
+Each adapter maps source JSON fields to RI-AP properties, resolves licenses to SPDX URIs, normalizes dates and formats, and enriches metadata with domain concepts.
+For enrichment, adapters resolve DataCite FOS (Fields of Science) subjects to ENVO/EDAM/AGROVOC URIs and apply keyword matching for common terms.
+Each concept is typed as \texttt{skos:Concept} with \texttt{skos:inScheme} linking to its source ontology.
+Adapters also create \texttt{dcat:DataService} instances for source APIs, linked to datasets via \texttt{dcat:servesDataset} and \texttt{dcat:accessService}.
+
+\textbf{C4: Validation Layer.} Detailed in Sect.~\ref{sec:tiers}.
+
+\textbf{C5: Publication Layer.}
+Uses the FAIR Data Point~\cite{daSilvaSantos2023} for metadata publication.
+FDP provides persistent identifiers, HTTP/REST access, LDP navigation, and \texttt{dct:conformsTo} declarations.
+Metadata is published through the four-level hierarchy (MetadataService $>$ Catalog $>$ Dataset $>$ Distribution).
+FDP was chosen over generic SPARQL endpoints because it implements FAIR principles natively, and over CKAN/DSpace because it is RDF-native and built for machine-actionable metadata.
+As a complementary access pattern, an MCP server~\cite{MCP2024} exposes the same metadata as tools callable by AI agents.
+
+\textbf{C6: Evaluation Layer.}
+Scores metadata against 14~RDA FDMM indicators selected for the semantic layer.
+Infrastructure-level indicators (uptime, backup, authentication) are excluded.
+Scoring compares source metadata  with transformed RDF.
+
+\subsection{RICo: Research Infrastructure Core Ontology}
+\label{sec:rico}
+
+RICo is a lightweight ontology, based on our previous contribution, extending DCAT~v3 and PROV-O.
+It defines 10~classes, 5~properties, and 4~lifecycle-stage individuals in three groups:
+\begin{enumerate}
+    \item \textbf{Research activities} (subclasses of \texttt{prov:Activity}): Research\-Activity, Experiment, Observation, Simulation.
+    \item \textbf{Infrastructure concepts} (bridging DCAT and CRIS): Project (\texttt{prov:Activity} subclass), Equipment and Facility (\texttt{prov:Entity} subclasses).
+    \item \textbf{Dataset subclasses}: Experimental\-Dataset, Observational\-Dataset, Simulation\-Dataset--extending \texttt{dcat:Dataset} for community-level typing.
+    \item \textbf{Lifecycle vocabulary} (from OIL-E~\cite{Zhao2020}): Data\-Lifecycle\-Stage with four individuals--Acquisition, Processing, Curation, Publishing.
+\end{enumerate}
+
+RICo is aligned with CERIF and FRAPO through SKOS mappings in a separate alignment file.
+It avoids direct imports of CERIF or OIL-E to prevent pulling in domain-specific upper ontologies.
+
+\subsection{FAIR Traceability}
+
+To verify that the architecture covers all four FAIR dimensions, Table~\ref{tab:fair-trace} traces each sub-principle to the responsible component and its implementation mechanism. Findability is addressed primarily by mandatory identifiers (C2) and the FDP index (C5). Accessibility relies on the FDP's HTTP/REST interface with LDP navigation (C5). Interoperability is grounded in the vocabulary kernel (C1) and the mapping layer (C3), which convert source-specific formats into RDF with standard vocabularies. Reusability is enforced through mandatory license and provenance properties in the application profile (C2) and validated by SHACL shapes (C4).
+
+\begin{table}[t]
+\caption{FAIR principle to component traceability.}
+\label{tab:fair-trace}
+\centering
+\small
+\begin{tabular}{@{}lll@{}}
+\toprule
+Principle & Component & Mechanism \\
+\midrule
+F1: PIDs & C2, C4 & \texttt{dct:identifier} mandatory; PID validation \\
+F2: Rich metadata & C2, C4 & RI-AP mandatory set via Core SHACL \\
+F3: ID in metadata & C2 & \texttt{dct:identifier} structural requirement \\
+F4: Searchable & C5 & FDP index service and REST API \\
+A1: Standard protocol & C5 & FDP HTTP/REST with LDP navigation \\
+A1.1: Open protocol & C5 & FDP open API (no auth for reads) \\
+A2: Persistence & C5 & FDP with RDF4J Native Store \\
+I1: KR language & C1, C3 & RDF/Turtle with W3C vocabularies \\
+I2: FAIR vocabularies & C1, C2 & DCAT v3, DC Terms, PROV-O, FOAF \\
+I3: Qualified references & C2, C3 & \texttt{dcat:theme} with SKOS concepts \\
+R1: Rich attributes & C2, C4 & RI-AP Extended tier property set \\
+R1.1: License & C2, C4 & \texttt{dct:license} mandatory; SPDX vocab \\
+R1.2: Provenance & C3 & \texttt{prov:wasGeneratedBy} for funding \\
+R1.3: Community standards & C2, C4 & \texttt{dct:conformsTo} profile URI \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+
+\subsection{Tiered Conformance Model}
+\label{sec:tiers}
+
+The central methodological contribution is the tiered conformance model, which maps obligation levels to SHACL severity (Table~\ref{tab:tiers}).
+
+\begin{table}[t]
+\caption{Conformance tiers. Each tier adds constraints at a specific severity level. Shapes compose without duplication.}
+\label{tab:tiers}
+\centering
+\small
+\begin{tabular}{@{}llll@{}}
+\toprule
+Tier & Purpose & SHACL Severity & Who Must Pass \\
+\midrule
+Core & Minimum viable FAIR metadata & \texttt{sh:Violation} & All RI nodes \\
+Extended & Better interoperability & \texttt{sh:Warning} & Mature RI nodes \\
+FDP & FAIR Data Point deployment & \texttt{sh:Warning} & FDP-published nodes \\
+Community & Domain-specific constraints & \texttt{sh:Info} & Domain communities \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Comparison with existing approaches.}
+DCAT-AP~3.0's SHACL shapes~\cite{DCATAPSHACL2024} have no severity differentiation. All constraints use \texttt{sh:Violation}, even though the spec text distinguishes mandatory from recommended.
+GeoDCAT-AP~\cite{GeoDCATAPSHACL2024} and MLDCAT-AP~\cite{MLDCATAPSHACL2024} duplicate all base DCAT-AP constraints in one file, preventing independent evolution.
+
+Our approach has five advantages:
+(1)~\emph{No duplication}: community shapes add domain properties without repeating base constraints.
+(2)~\emph{Independent evolution}: Core and Extended shapes are versioned separately.
+(3)~\emph{Machine-readable obligations}: obligation levels (M/R/O) are encoded as SHACL severity, not only in spec text.
+(4)~\emph{Composable validation}: any subset of shape files can be applied; community shapes compose with Core+Extended without interference.
+(5)~\emph{Incremental adoption}: RI nodes can start at Core and add Extended and Community requirements over time.
+
+\subsection{Domain Community Extensions}
+
+Three community shape sets demonstrate extensibility:
+
+\textbf{Earth Science} (aligned with GeoDCAT-AP~\cite{GeoDCATAP2024}): requires \texttt{dct:spatial} (bounding box), \texttt{dct:temporal}, \texttt{dcat:spatialResolutionInMeters}; recommends instrument metadata via \texttt{prov:wasGeneratedBy}.
+
+\textbf{Biomedical} (aligned with HealthDCAT-AP~\cite{HealthDCATAP2024}): requires \texttt{dct:accessRights} with EU vocabulary, \texttt{dct:type} for study classification; recommends ethical approval documentation.
+
+\textbf{Machine Learning} (aligned with MLDCAT-AP~\cite{MLDCATAP2024}): requires \texttt{dct:type} for ML task classification, \texttt{dct:conformsTo} for benchmark reference; recommends \texttt{dcat:temporalResolution} and provenance linkage.
+
+All community shapes use \texttt{sh:severity sh:Info}, so generic cross-domain records are not penalized for lacking domain-specific properties.
+
+\subsection{FDP Compatibility Layer}
+
+A separate shapes file enforces FDP-specific \texttt{fdp-o:} properties: \texttt{fdp-o:metadataIdentifier}, \texttt{fdp-o:metadataIssued}, and \texttt{fdp-o:metadataModified}~\cite{daSilvaSantos2023}.
+These use \texttt{sh:severity sh:Warning}, so validation works with or without FDP deployment.
+
+\section{Prototype Implementation}
+\label{sec:prototype}
+
+\subsection{Pipeline Overview}
+
+The prototype implements all six components as a Python pipeline, using rdflib~\cite{rdflib2023} for RDF manipulation and pySHACL~\cite{pyshacl2023} for SHACL validation.
+The pipeline runs via a Makefile (\texttt{make all}).
+
+Technology stack:
+Python~3 with rdflib~$\geq$7.0 for graph manipulation;
+pySHACL~$\geq$0.26 for SHACL validation;
+Docker Compose for FDP deployment (FDP~1.16.2 + MongoDB~6 + RDF4J Native Store);
+FastMCP for the MCP server; FastAPI for the demo dashboard.
+
+\subsection{Source Data}
+
+We harvest 40~records from two research data repositories:
+\begin{itemize}
+    \item \textbf{Zenodo} (20~records): queried across five disciplines: climate science, genomics, ML benchmarks, seismology, and clinical studies via the Zenodo REST API.
+    \item \textbf{DataCite} (20~records): queried with the same discipline distribution via the DataCite REST API, filtering for datasets.
+\end{itemize}
+
+Both sources provide DOIs, but differ in metadata structure.
+Zenodo uses a flat JSON schema; DataCite uses a nested \texttt{attributes} structure conforming to DataCite Metadata Schema~4.5.
+
+\subsection{Transformation and Validation}
+
+The Mapping Layer implements the source adapter pattern: \texttt{SourceAdapter} defines \texttt{transform(raw: dict) $\to$ Graph}, with \texttt{ZenodoAdapter} and \texttt{DataCiteAdapter} as implementations.
+Each adapter:
+(1)~creates \texttt{dcat:Catalog}, \texttt{dcat:Dataset}, and \texttt{dcat:Distribution} instances;
+(2)~maps source fields to RI-AP mandatory properties;
+(3)~resolves licenses to SPDX URIs;
+(4)~resolves formats to EU File Type vocabulary URIs;
+(5)~normalizes dates;
+(6)~classifies datasets into EU Data Theme entries using keyword heuristics;
+(7)~resolves OECD FOS subjects to domain ontology concepts (ENVO, EDAM, AGROVOC) as \texttt{skos:Concept} instances with \texttt{skos:inScheme} provenance;
+(8)~maps keywords to domain ontology terms;
+(9)~maps related identifiers with typed relations;
+(10)~links funding references to RICo Project instances via \texttt{rico:hasFunding} and \texttt{prov:wasGeneratedBy};
+(11)~maps geospatial coverage to \texttt{dct:spatial} with WKT literals;
+(12)~resolves languages to EU Language vocabulary;
+(13)~creates two \texttt{dcat:DataService} instances for source APIs.
+
+Transformation of 40~records produces 1,802~RDF triples (778 from Zenodo, 979 from DataCite), including 7~domain ontology concepts and 2~DataService descriptions.
+Tiered SHACL validation results:
+\begin{itemize}
+    \item \textbf{Core tier}: 0~violations across all 40~records (100\% pass rate).
+    \item \textbf{Extended tier}: 0~violations, 196~warnings for recommended properties absent in source metadata.
+    \item \textbf{Community tiers} (Earth, Bio, ML): 0~violations, 0~warnings; informational results for domain-specific properties.
+\end{itemize}
+
+\subsection{FDP Publication}
+
+The Publication Layer publishes transformed metadata to a FAIR Data Point using its four-level hierarchy (FDP $>$ Catalog $>$ Dataset $>$ Distribution).
+Docker Compose deploys a local FDP instance (v1.16.2) with MongoDB~6 for configuration and RDF4J Native Store for persistent RDF storage.
+A publication script authenticates via JWT, adapts RI-AP output to FDP requirements (dateTime normalization, literal mediaType, isPartOf linking), and publishes metadata through the FDP REST API.
+All 40~datasets across 2~catalogs were published and verified accessible via HTTP content negotiation (Turtle, JSON-LD, RDF/XML) and LDP container navigation.
+
+The full stack FDP, auto-seeding, MCP server, and demo dashboard is packaged as a Docker Compose configuration.
+A single \texttt{docker compose up} command starts all services and populates the FDP with transformed data.
+
+\section{Evaluation}
+\label{sec:evaluation}
+
+\subsection{Method}
+
+We evaluate the architecture using 14~RDA FDMM indicators~\cite{Bahim2020} relevant to the semantic layer.
+Infrastructure-level indicators (uptime, backup, authentication) are excluded.
+Each indicator uses the FDMM scale: 0 (not addressed), 1 (partial), 2 (fully addressed).
+
+\emph{Before} scores come from raw source metadata (Zenodo JSON, DataCite JSON).
+\emph{After} scores come from RI-AP transformed RDF.
+Accessibility indicators (A1-01M, A1-03M, A1-04M) are verified against the live FDP serving all 40~records.
+We report per-indicator averages and per-dimension aggregates over all 40~records.
+
+\subsection{Results}
+
+We report three sets of results: per-indicator FDMM scores (Table~\ref{tab:fdmm}), aggregate scores by FAIR dimension (Table~\ref{tab:dimensions}), and SHACL conformance rates per tier (Table~\ref{tab:shacl}). Together, they show that the architecture improves all four FAIR dimensions and that tiered validation works as designed.
+
+\begin{table}[t]
+\caption{Before/after RDA FDMM scores (14 indicators, averaged over 40 records).}
+\label{tab:fdmm}
+\centering
+\small
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Indicator & Dim & Before & After & Delta \\
+\midrule
+RDA-F1-01M: Metadata PID          & F & 1.00 & 2.00 & $+$1.00 \\
+RDA-F1-02D: Data PID              & F & 2.00 & 2.00 & 0.00 \\
+RDA-F2-01M: Rich metadata         & F & 2.00 & 2.00 & 0.00 \\
+RDA-F3-01M: Data ID in metadata   & F & 2.00 & 2.00 & 0.00 \\
+RDA-F4-01M: Metadata harvestable  & F & 1.00 & 2.00 & $+$1.00 \\
+RDA-A1-01M: Access information    & A & 1.95 & 2.00 & $+$0.05 \\
+RDA-A1-03M: ID resolves           & A & 1.50 & 2.00 & $+$0.50 \\
+RDA-A1-04M: Standard protocol     & A & 1.00 & 2.00 & $+$1.00 \\
+RDA-I1-01M: Standard KR language  & I & 0.50 & 2.00 & $+$1.50 \\
+RDA-I1-02M: Machine-readable KR   & I & 1.00 & 2.00 & $+$1.00 \\
+RDA-I2-01M: FAIR vocabularies     & I & 0.50 & 2.00 & $+$1.50 \\
+RDA-I3-01M: Qualified references  & I & 1.15 & 2.00 & $+$0.85 \\
+RDA-R1-01M: Plurality of attr.    & R & 2.00 & 2.00 & 0.00 \\
+RDA-R1.1-01M: License info        & R & 1.95 & 2.00 & $+$0.05 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\caption{Aggregate FAIR dimension scores.}
+\label{tab:dimensions}
+\centering
+\small
+\begin{tabular}{@{}lrrl@{}}
+\toprule
+Dimension & Before & After & Improvement \\
+\midrule
+Findability (F) & 1.60 & 2.00 & $+$0.40 ($+$25\%) \\
+Accessibility (A) & 1.48 & 2.00 & $+$0.52 ($+$35\%) \\
+Interoperability (I) & 0.79 & 2.00 & $+$1.21 ($+$153\%) \\
+Reusability (R) & 1.98 & 2.00 & $+$0.02 ($+$1\%) \\
+\midrule
+\textbf{Overall} & \textbf{1.46} & \textbf{2.00} & \textbf{$+$0.54 ($+$37\%)} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\caption{SHACL conformance rates (40 records, after transformation).}
+\label{tab:shacl}
+\centering
+\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Tier & Pass Rate & Violations & Warnings & Infos \\
+\midrule
+Core & 100\% & 0 & 0 & 0 \\
+Extended & 100\% & 0 & 196 & 0 \\
+FDP & 100\% & 0 & 120 & 0 \\
+Community-Earth & 100\% & 0 & 0 & 149 \\
+Community-Bio & 100\% & 0 & 0 & 150 \\
+Community-ML & 100\% & 0 & 0 & 129 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+
+\textbf{Interoperability shows the largest gain ($+$153\%).}
+Converting from proprietary JSON (Zenodo custom format, DataCite metadata schema) to RDF with standard DCAT/DCT/FOAF vocabularies produces the biggest improvement.
+RDA-I1-01M ($+$1.50) and RDA-I2-01M ($+$1.50) reflect the shift from source-specific formats to a shared semantic foundation.
+
+\textbf{Accessibility improves by 35\%.}
+The main driver is RDA-A1-04M ($+$1.00): HTTP/LDP via FDP replaces source-specific APIs.
+Identifier resolution (RDA-A1-03M, $+$0.50) also improves since RDF resources are natively dereferenceable.
+These scores are verified empirically: all 43~endpoints (1~FDP root + 2~catalogs + 40~datasets) respond with correct content via HTTP, supporting Turtle, JSON-LD, and RDF/XML content negotiation.
+
+\textbf{Findability improves by 25\%.}
+RDA-F4-01M ($+$1.00) reflects that DCAT RDF is natively harvestable by standard catalog harvesters.
+RDA-F1-01M ($+$1.00) improves because the Core shape enforces \texttt{dct:identifier} with DOI URIs.
+
+\textbf{Reusability shows minimal change ($+$1\%).}
+Both Zenodo and DataCite already provide rich metadata and license information.
+The small gain comes from standardizing license references to SPDX URIs.
+
+\textbf{Tiered conformance works as designed.}
+The 100\% Core pass rate confirms that transformation adapters produce valid RI-AP output.
+The Extended tier's 196~warnings are recommended properties absent from source metadata.
+Communities can track warning reduction as metadata quality improves.
+Community tier infos show domain enrichment opportunities.
+
+\textbf{Composable validation works.}
+Adding Community shapes alongside Core+Extended does not produce false violations.
+
+\section{Conclusion and Future Work}
+\label{sec:conclusion}
+
+This paper presented a reference architecture for the semantic layer of FAIR research infrastructures. The architecture focuses on the part of RI interoperability where metadata vocabularies, application profiles, validation rules, ontology links, publication mechanisms, and FAIR assessment meet. It is intended to complement existing RI platforms rather than replace them: instead of providing a full platform, it defines reusable semantic artifacts that can be adopted by different infrastructures.
+
+The proposed architecture combines a DCAT-based vocabulary kernel, the RI-AP application profile with tiered SHACL conformance, the lightweight RICo ontology, transformation adapters, FAIR Data Point publication, and quantitative FAIR evaluation. A central element is the use of composable SHACL shape sets, where different conformance levels support incremental adoption and domain-specific extension. This helps avoid the duplication of base constraints in separate domain profiles and makes the validation structure easier to maintain.
+
+Cross-domain ontology integration is another important part of the approach. RICo bridges selected concepts from DCAT, CERIF~\cite{CERIF2019}, and OIL-E~\cite{Zhao2020} without introducing heavy upper-ontology dependencies. Domain ontologies such as ENVO, EDAM, and AGROVOC are connected through SKOS concept mappings rather than imported as full OWL dependencies. This keeps the core model lightweight while still enabling semantic enrichment for domain communities and compatibility with existing ontology-based tools.
+
+The prototype demonstrates the architecture on records from Zenodo and DataCite, published through a FAIR Data Point and evaluated with selected RDA FAIR Data Maturity Model indicators. The results show that the proposed workflow can improve the evaluated FAIR dimensions and support Core SHACL validation. The \texttt{dcat:DataService} descriptions and MCP server also illustrate how FAIR metadata can be exposed not only for human users, but also for LLM-based agents and other automated clients~\cite{MCP2024}.
+
+The work has several limitations. The evaluation is based on 40~records from two sources, so broader testing across repositories such as Figshare, Dryad, and PANGAEA is needed. The scoring is computed programmatically and should be complemented by manual assessment with inter-rater agreement. The current prototype uses a single-node FDP deployment, while federated deployment across several RI nodes remains future work. In addition, RICo has not yet been formally evaluated with ontology quality metrics, and the current provenance model captures only minimal links between datasets and funding projects.
+
+Future work will focus on federated FDP deployment, additional community profiles for further domains, integration with automated FAIR assessment tools such as F-UJI~\cite{Devaraju2021}, and formal evaluation of RICo using ontology quality frameworks. Another direction is to extend the MCP server into a more mature AI access layer for FAIR metadata and to align the profile structure with the PROF~\cite{PROF2019} ecosystem for profile discovery.
+
+\begin{credits}
+    The authors have no competing interests to declare that are
+    relevant to the content of this article.
+    \end{credits}
+    
+    %
+    % the environments 'definition', 'lemma', 'proposition', 'corollary',
+    % 'remark', and 'example' are defined in the LLNCS documentclass as well.
+    %
+    
+    %
+    % ---- Bibliography ----
+    %
+    % BibTeX users should specify bibliography style 'splncs04'.
+    % References will then be sorted and formatted in the correct style.
+    %
+    \bibliographystyle{splncs04}
+    \bibliography{ref}
+    
+    
+    
+    \end{document}
+    

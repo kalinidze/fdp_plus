@@ -1,0 +1,85 @@
+{
+  "id": "10.21227/g8c7-2y58",
+  "type": "dois",
+  "attributes": {
+    "doi": "10.21227/g8c7-2y58",
+    "identifiers": [],
+    "creators": [
+      {
+        "name": "天赐 让",
+        "affiliation": [],
+        "nameIdentifiers": []
+      }
+    ],
+    "titles": [
+      {
+        "title": "\"\\u865a\\u5047\\u7528\\u6237\\u68c0\\u6d4b\""
+      }
+    ],
+    "publisher": "IEEE DataPort",
+    "container": {},
+    "publicationYear": 2026,
+    "subjects": [],
+    "contributors": [],
+    "dates": [],
+    "language": null,
+    "types": {
+      "ris": "DATA",
+      "bibtex": "misc",
+      "citeproc": "dataset",
+      "schemaOrg": "Dataset",
+      "resourceType": "Dataset",
+      "resourceTypeGeneral": "Dataset"
+    },
+    "relatedIdentifiers": [],
+    "relatedItems": [],
+    "sizes": [],
+    "formats": [],
+    "version": null,
+    "rightsList": [
+      {
+        "rights": "Creative Commons Attribution 4.0 International",
+        "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+        "schemeUri": "https://spdx.org/licenses/",
+        "rightsIdentifier": "cc-by-4.0",
+        "rightsIdentifierScheme": "SPDX"
+      }
+    ],
+    "descriptions": [
+      {
+        "description": "\"This dataset collection provides five benchmark datasets for fake user detection and graph-based anomaly detection, including Amazon, Yelp, T-Finance, Reddit, and Weibo. The datasets cover multiple real-world scenarios, such as e-commerce platforms, review systems, financial networks, online communities, and social media platforms. They contain user behavior records, interaction information, and graph-structured relationships that can be used to detect fraudulent, suspicious, or abnormal users.The purpose of this dataset collection is to support reproducible research on fake user detection. It can be used to train, validate, and evaluate machine learning and deep learning models, especially graph neural network-based detection methods. The collection is suitable for tasks including binary user classification, fraud detection, anomaly detection, suspicious user identification, and cross-domain robustness evaluation. By providing datasets from different domains, this collection enables researchers to assess the effectiveness and generalization capability of fake user detection methods under diverse data distributions.\"",
+        "descriptionType": "Abstract"
+      }
+    ],
+    "geoLocations": [],
+    "fundingReferences": [],
+    "url": "https://ieee-dataport.org/documents/xujiayonghujiance",
+    "contentUrl": null,
+    "metadataVersion": 0,
+    "schemaVersion": null,
+    "source": "api",
+    "isActive": true,
+    "state": "findable",
+    "reason": null,
+    "viewCount": 0,
+    "downloadCount": 0,
+    "referenceCount": 0,
+    "citationCount": 0,
+    "partCount": 0,
+    "partOfCount": 0,
+    "versionCount": 0,
+    "versionOfCount": 0,
+    "created": "2026-05-15T13:18:14Z",
+    "registered": "2026-05-15T13:18:14Z",
+    "published": null,
+    "updated": "2026-05-15T13:18:14Z"
+  },
+  "relationships": {
+    "client": {
+      "data": {
+        "id": "ieee.dataport",
+        "type": "clients"
+      }
+    }
+  }
+}

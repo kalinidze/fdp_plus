@@ -1,0 +1,295 @@
+##############################################################################
+# RI-AP Core Conformance Shapes
+# Tier: Core (MUST pass for all RI nodes)
+# Severity: sh:Violation (non-conformant if fails)
+# Version: 1.2.0
+#
+# Alignment with DCAT-AP 3.0:
+#   - Follows DCAT-AP 3.0 mandatory property set as baseline
+#   - STRICTER than DCAT-AP in: dct:issued (mandatory on Catalog),
+#     dct:creator (mandatory on Dataset), dct:license (mandatory on Dataset),
+#     dcat:distribution (mandatory on Dataset)
+#   - Rationale: these are needed for FAIR alignment (F2, R1.1, R1.2)
+#     per RDA FDMM indicators
+#   - dct:format uses sh:nodeKind sh:IRI (aligned with DCAT-AP 3.0)
+#   - dct:publisher uses maxCount 1 on Catalog (aligned with DCAT-AP 3.0)
+#   - Titles/descriptions use nodeKind sh:Literal (language-tagged or plain)
+#     to match DCAT-AP convention (not xsd:string)
+##############################################################################
+
+@prefix sh:    <http://www.w3.org/ns/shacl#> .
+@prefix dcat:  <http://www.w3.org/ns/dcat#> .
+@prefix dct:   <http://purl.org/dc/terms/> .
+@prefix foaf:  <http://xmlns.com/foaf/0.1/> .
+@prefix prov:  <http://www.w3.org/ns/prov#> .
+@prefix adms:  <http://www.w3.org/ns/adms#> .
+@prefix xsd:   <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix ri-sh: <https://w3id.org/riap/shapes/core/> .
+
+##############################################################################
+# Catalog Shape
+##############################################################################
+
+ri-sh:CatalogShape a sh:NodeShape ;
+    sh:targetClass dcat:Catalog ;
+    rdfs:label "RI-AP Core: Catalog"@en ;
+    rdfs:comment """Core constraints for an RI node catalog.
+        Aligned with DCAT-AP 3.0 mandatory set plus RI-specific additions
+        (dct:issued is mandatory for FAIR F2)."""@en ;
+
+    # M: Title (DCAT-AP 3.0: mandatory)
+    sh:property [
+        sh:path dct:title ;
+        sh:minCount 1 ;
+        sh:nodeKind sh:Literal ;
+        sh:name "title"@en ;
+        sh:description "The name of the catalog."@en ;
+        sh:severity sh:Violation ;
+    ] ;
+
+    # M: Description (DCAT-AP 3.0: mandatory)
+    sh:property [
+        sh:path dct:description ;
+        sh:minCount 1 ;
+        sh:nodeKind sh:Literal ;
+        sh:name "description"@en ;
+        sh:description "A free-text account of the catalog."@en ;
+        sh:severity sh:Violation ;
+    ] ;
+
+    # M: Publisher (DCAT-AP 3.0: mandatory, maxCount 1)
+    sh:property [
+        sh:path dct:publisher ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:nodeKind sh:BlankNodeOrIRI ;
+        sh:name "publisher"@en ;
+        sh:description "The entity responsible for making the catalog available."@en ;
+        sh:severity sh:Violation ;
+    ] ;
+
+    # M: Dataset (DCAT-AP 3.0: mandatory)
+    sh:property [
+        sh:path dcat:dataset ;
+        sh:minCount 1 ;
+        sh:nodeKind sh:IRI ;
+        sh:name "dataset"@en ;
+        sh:description "A dataset that is part of the catalog."@en ;
+        sh:severity sh:Violation ;
+    ] ;
+
+    # M: Issued date (DCAT-AP 3.0: recommended; RI-AP: mandatory for FAIR F2)
+    sh:property [
+        sh:path dct:issued ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:or (
+            [ sh:datatype xsd:date ]
+            [ sh:datatype xsd:dateTime ]
+            [ sh:datatype xsd:gYear ]
+        ) ;
+        sh:name "issued"@en ;
+        sh:description "Date of formal issuance of the catalog."@en ;
+        sh:severity sh:Violation ;
+    ] .
+
+##############################################################################
+# CatalogRecord Shape
+##############################################################################
+
+ri-sh:CatalogRecordShape a sh:NodeShape ;
+    sh:targetClass dcat:CatalogRecord ;
+    rdfs:label "RI-AP Core: CatalogRecord"@en ;
+    rdfs:comment """Core constraints for a catalog record.
+        Aligned with DCAT-AP 3.0 mandatory set."""@en ;
+
+    # M: Primary topic (the dataset/service described)
+    sh:property [
+        sh:path foaf:primaryTopic ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:nodeKind sh:IRI ;
+        sh:name "primaryTopic"@en ;
+        sh:description "The dcat:Resource (Dataset, Service) described by this record."@en ;
+        sh:severity sh:Violation ;
+    ] ;
+
+    # M: Modified date
+    sh:property [
+        sh:path dct:modified ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:or (
+            [ sh:datatype xsd:date ]
+            [ sh:datatype xsd:dateTime ]
+        ) ;
+        sh:name "modified"@en ;
+        sh:description "Date on which the catalog record was last changed."@en ;
+        sh:severity sh:Violation ;
+    ] .
+
+##############################################################################
+# Dataset Shape
+##############################################################################
+
+ri-sh:DatasetShape a sh:NodeShape ;
+    sh:targetClass dcat:Dataset ;
+    rdfs:label "RI-AP Core: Dataset"@en ;
+    rdfs:comment "Core constraints for a research dataset."@en ;
+
+    # M: Title
+    sh:property [
+        sh:path dct:title ;
+        sh:minCount 1 ;
+        sh:nodeKind sh:Literal ;
+        sh:name "title"@en ;
+        sh:severity sh:Violation ;
+    ] ;
+
+    # M: Description
+    sh:property [
+        sh:path dct:description ;
+        sh:minCount 1 ;
+        sh:nodeKind sh:Literal ;
+        sh:name "description"@en ;
+        sh:severity sh:Violation ;
+    ] ;
+
+    # M: Identifier (PID)
+    sh:property [
+        sh:path dct:identifier ;
+        sh:minCount 1 ;
+        sh:name "identifier"@en ;
+        sh:description "A unique identifier for the dataset, preferably a PID (DOI, Handle)."@en ;
+        sh:severity sh:Violation ;
+    ] ;
+
+    # M: Creator
+    sh:property [
+        sh:path dct:creator ;
+        sh:minCount 1 ;
+        sh:nodeKind sh:BlankNodeOrIRI ;
+        sh:name "creator"@en ;
+        sh:description "The entity primarily responsible for producing the dataset."@en ;
+        sh:severity sh:Violation ;
+    ] ;
+
+    # M: Issued date
+    sh:property [
+        sh:path dct:issued ;
+        sh:minCount 1 ;
+        sh:or (
+            [ sh:datatype xsd:date ]
+            [ sh:datatype xsd:dateTime ]
+            [ sh:datatype xsd:gYear ]
+        ) ;
+        sh:name "issued"@en ;
+        sh:severity sh:Violation ;
+    ] ;
+
+    # M: License
+    sh:property [
+        sh:path dct:license ;
+        sh:minCount 1 ;
+        sh:nodeKind sh:IRI ;
+        sh:name "license"@en ;
+        sh:description "A legal document under which the dataset is made available."@en ;
+        sh:severity sh:Violation ;
+    ] ;
+
+    # M: Distribution (at least one)
+    sh:property [
+        sh:path dcat:distribution ;
+        sh:minCount 1 ;
+        sh:nodeKind sh:BlankNodeOrIRI ;
+        sh:name "distribution"@en ;
+        sh:description "An available distribution of the dataset."@en ;
+        sh:severity sh:Violation ;
+    ] .
+
+##############################################################################
+# Distribution Shape
+##############################################################################
+
+ri-sh:DistributionShape a sh:NodeShape ;
+    sh:targetClass dcat:Distribution ;
+    rdfs:label "RI-AP Core: Distribution"@en ;
+    rdfs:comment "Core constraints for a dataset distribution."@en ;
+
+    # M: Access URL
+    sh:property [
+        sh:path dcat:accessURL ;
+        sh:minCount 1 ;
+        sh:nodeKind sh:IRI ;
+        sh:name "accessURL"@en ;
+        sh:description "A URL that gives access to the distribution."@en ;
+        sh:severity sh:Violation ;
+    ] ;
+
+    # M: Format (DCAT-AP 3.0: recommended; RI-AP: mandatory for FAIR I2)
+    sh:property [
+        sh:path dct:format ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:nodeKind sh:IRI ;
+        sh:name "format"@en ;
+        sh:description "The file format of the distribution, as IRI from EU File Type vocabulary or IANA media type."@en ;
+        sh:severity sh:Violation ;
+    ] .
+
+##############################################################################
+# DataService Shape
+##############################################################################
+
+ri-sh:DataServiceShape a sh:NodeShape ;
+    sh:targetClass dcat:DataService ;
+    rdfs:label "RI-AP Core: DataService"@en ;
+    rdfs:comment "Core constraints for an RI data service."@en ;
+
+    # M: Title
+    sh:property [
+        sh:path dct:title ;
+        sh:minCount 1 ;
+        sh:nodeKind sh:Literal ;
+        sh:name "title"@en ;
+        sh:severity sh:Violation ;
+    ] ;
+
+    # M: Endpoint URL
+    sh:property [
+        sh:path dcat:endpointURL ;
+        sh:minCount 1 ;
+        sh:nodeKind sh:IRI ;
+        sh:name "endpointURL"@en ;
+        sh:description "The root location of the service."@en ;
+        sh:severity sh:Violation ;
+    ] ;
+
+    # M: Serves dataset
+    sh:property [
+        sh:path dcat:servesDataset ;
+        sh:minCount 1 ;
+        sh:nodeKind sh:IRI ;
+        sh:name "servesDataset"@en ;
+        sh:description "A dataset served by this data service."@en ;
+        sh:severity sh:Violation ;
+    ] .
+
+##############################################################################
+# Agent Shape
+##############################################################################
+
+ri-sh:AgentShape a sh:NodeShape ;
+    sh:targetClass foaf:Agent ;
+    rdfs:label "RI-AP Core: Agent"@en ;
+    rdfs:comment "Core constraints for an agent (person or organization)."@en ;
+
+    # M: Name
+    sh:property [
+        sh:path foaf:name ;
+        sh:minCount 1 ;
+        sh:datatype xsd:string ;
+        sh:name "name"@en ;
+        sh:severity sh:Violation ;
+    ] .

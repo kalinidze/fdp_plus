@@ -1,0 +1,115 @@
+##############################################################################
+# RI-AP Community Shapes: Biomedical & Health Research
+# Tier: Community (MAY pass, domain-specific constraints)
+# Severity: sh:Info
+# Extends: ri-ap-core + ri-ap-extended
+#
+# Demonstrates domain-specific constraints for clinical/health datasets.
+#
+# Relevant vocabularies:
+#   - HealthDCAT-AP: https://healthdcat-ap.github.io/
+#   - SNOMED CT: http://snomed.info/sct
+#   - ICD-10/11: https://icd.who.int/
+#   - OBI (Ontology for Biomedical Investigations): http://purl.obolibrary.org/obo/obi.owl
+#   - DUO (Data Use Ontology): https://github.com/EBISPOT/DUO
+##############################################################################
+
+@prefix sh:      <http://www.w3.org/ns/shacl#> .
+@prefix dcat:    <http://www.w3.org/ns/dcat#> .
+@prefix dct:     <http://purl.org/dc/terms/> .
+@prefix foaf:    <http://xmlns.com/foaf/0.1/> .
+@prefix prov:    <http://www.w3.org/ns/prov#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dpv:     <https://w3id.org/dpv#> .
+@prefix ri-shcb: <https://w3id.org/riap/shapes/community/biomedical/> .
+
+##############################################################################
+# Biomedical Dataset — requires access rights, ethical approval, data use
+##############################################################################
+
+ri-shcb:BiomedicalDatasetShape a sh:NodeShape ;
+    sh:targetClass dcat:Dataset ;
+    rdfs:label "RI-AP Community (Biomedical): Dataset"@en ;
+    rdfs:comment """Biomedical datasets SHOULD declare access restrictions,
+        ethical approval, data use conditions, and anonymization status.
+        Modeled after HealthDCAT-AP patterns."""@en ;
+
+    # Access rights (critical for health data — must be explicit)
+    sh:property [
+        sh:path dct:accessRights ;
+        sh:minCount 1 ;
+        sh:nodeKind sh:IRI ;
+        sh:name "accessRights"@en ;
+        sh:description "Access restriction level. Use EU Access Rights vocabulary (PUBLIC, NON_PUBLIC, RESTRICTED)."@en ;
+        sh:severity sh:Info ;
+        sh:message "Biomedical datasets must declare access restrictions."@en ;
+    ] ;
+
+    # Ethical approval reference
+    sh:property [
+        sh:path dct:relation ;
+        sh:name "ethicalApproval"@en ;
+        sh:description "Link to ethical approval document or IRB identifier."@en ;
+        sh:severity sh:Info ;
+        sh:message "Biomedical datasets should reference ethical approval."@en ;
+    ] ;
+
+    # Conforms to — data standard (e.g., FHIR, OMOP CDM, CDISC)
+    sh:property [
+        sh:path dct:conformsTo ;
+        sh:minCount 1 ;
+        sh:nodeKind sh:IRI ;
+        sh:name "conformsTo"@en ;
+        sh:description "Data standard (e.g., HL7 FHIR, OMOP CDM, CDISC, HealthDCAT-AP)."@en ;
+        sh:severity sh:Info ;
+        sh:message "Biomedical datasets should declare the health data standard they conform to."@en ;
+    ] ;
+
+    # Temporal coverage (study period)
+    sh:property [
+        sh:path dct:temporal ;
+        sh:minCount 1 ;
+        sh:name "temporal"@en ;
+        sh:description "Study period covered by the dataset."@en ;
+        sh:severity sh:Info ;
+    ] ;
+
+    # Provenance — study or trial
+    sh:property [
+        sh:path prov:wasGeneratedBy ;
+        sh:minCount 1 ;
+        sh:name "wasGeneratedBy"@en ;
+        sh:description "The clinical study or trial that generated this dataset."@en ;
+        sh:severity sh:Info ;
+        sh:message "Biomedical datasets should link to the generating study/trial."@en ;
+    ] ;
+
+    # Study type classification
+    sh:property [
+        sh:path dct:type ;
+        sh:nodeKind sh:IRI ;
+        sh:name "type"@en ;
+        sh:description "Study type (e.g., RCT, cohort, case-control). Use a controlled vocabulary."@en ;
+        sh:severity sh:Info ;
+        sh:message "Biomedical datasets should declare the study type."@en ;
+    ] .
+
+##############################################################################
+# Biomedical Distribution — restricted access patterns
+##############################################################################
+
+ri-shcb:BiomedicalDistributionShape a sh:NodeShape ;
+    sh:targetClass dcat:Distribution ;
+    rdfs:label "RI-AP Community (Biomedical): Distribution"@en ;
+
+    # License must be explicit for health data
+    sh:property [
+        sh:path dct:license ;
+        sh:minCount 1 ;
+        sh:nodeKind sh:IRI ;
+        sh:name "license"@en ;
+        sh:description "License for data use. Health data often uses restricted licenses."@en ;
+        sh:severity sh:Info ;
+        sh:message "Biomedical distributions should specify a license."@en ;
+    ] .

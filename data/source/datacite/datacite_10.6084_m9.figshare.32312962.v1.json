@@ -1,0 +1,182 @@
+{
+  "id": "10.6084/m9.figshare.32312962.v1",
+  "type": "dois",
+  "attributes": {
+    "doi": "10.6084/m9.figshare.32312962.v1",
+    "identifiers": [],
+    "creators": [
+      {
+        "name": "Dsouza, Ashel Chelsea",
+        "givenName": "Ashel Chelsea",
+        "familyName": "Dsouza",
+        "affiliation": [],
+        "nameIdentifiers": []
+      },
+      {
+        "name": "Kaur, Jasleen",
+        "givenName": "Jasleen",
+        "familyName": "Kaur",
+        "affiliation": [],
+        "nameIdentifiers": []
+      },
+      {
+        "name": "M, Swathi",
+        "givenName": "Swathi",
+        "familyName": "M",
+        "affiliation": [],
+        "nameIdentifiers": []
+      },
+      {
+        "name": "Khazi, K. Md. Shoyaib",
+        "givenName": "K. Md. Shoyaib",
+        "familyName": "Khazi",
+        "affiliation": [],
+        "nameIdentifiers": []
+      },
+      {
+        "name": "Dsouza, Aster Chelson",
+        "givenName": "Aster Chelson",
+        "familyName": "Dsouza",
+        "affiliation": [],
+        "nameIdentifiers": []
+      },
+      {
+        "name": "Sathyanarayan, Anudeep",
+        "givenName": "Anudeep",
+        "familyName": "Sathyanarayan",
+        "affiliation": [],
+        "nameIdentifiers": []
+      },
+      {
+        "name": "T, Chinmayee J.",
+        "givenName": "Chinmayee J.",
+        "familyName": "T",
+        "affiliation": [],
+        "nameIdentifiers": []
+      }
+    ],
+    "titles": [
+      {
+        "title": "Health-related quality of life after orbital exenteration for COVID-19–associated rhino-orbital-cerebral mucormycosis in South India: a cross-sectional SF-36 study and systematic review"
+      }
+    ],
+    "publisher": "Taylor & Francis",
+    "container": {},
+    "publicationYear": 2026,
+    "subjects": [
+      {
+        "subject": "Medicine"
+      },
+      {
+        "subject": "Cell Biology"
+      },
+      {
+        "subject": "Biotechnology"
+      },
+      {
+        "subject": "Sociology"
+      },
+      {
+        "subject": "FOS: Sociology",
+        "schemeUri": "http://www.oecd.org/science/inno/38235147.pdf",
+        "subjectScheme": "Fields of Science and Technology (FOS)"
+      },
+      {
+        "subject": "Developmental Biology"
+      },
+      {
+        "subject": "Cancer"
+      },
+      {
+        "subject": "Science Policy"
+      }
+    ],
+    "contributors": [],
+    "dates": [
+      {
+        "date": "2026-05-18",
+        "dateType": "Created"
+      },
+      {
+        "date": "2026-05-18",
+        "dateType": "Updated"
+      },
+      {
+        "date": "2026-05-18",
+        "dateType": "Issued"
+      }
+    ],
+    "language": null,
+    "types": {
+      "ris": "DATA",
+      "bibtex": "misc",
+      "citeproc": "dataset",
+      "schemaOrg": "Dataset",
+      "resourceType": "Dataset",
+      "resourceTypeGeneral": "Dataset"
+    },
+    "relatedIdentifiers": [
+      {
+        "relationType": "IsIdenticalTo",
+        "relatedIdentifier": "10.6084/m9.figshare.32312962",
+        "relatedIdentifierType": "DOI"
+      },
+      {
+        "relationType": "IsSupplementTo",
+        "relatedIdentifier": "10.1080/01676830.2026.2671182",
+        "relatedIdentifierType": "DOI"
+      }
+    ],
+    "relatedItems": [],
+    "sizes": [
+      "3104819 Bytes"
+    ],
+    "formats": [],
+    "version": "1",
+    "rightsList": [
+      {
+        "rights": "Creative Commons Attribution 4.0 International",
+        "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+        "schemeUri": "https://spdx.org/licenses/",
+        "rightsIdentifier": "cc-by-4.0",
+        "rightsIdentifierScheme": "SPDX"
+      }
+    ],
+    "descriptions": [
+      {
+        "description": "Rhino-orbital-cerebral mucormycosis (ROCM) surged during the COVID-19 pandemic, often necessitating orbital exenteration for disease control. While survival outcomes are increasingly reported, long-term health-related quality of life (HRQoL) among survivors remains poorly characterized, particularly in low- and middle-income settings. This study evaluated HRQoL using the SF-36 among survivors of COVID-19–associated ROCM who underwent orbital exenteration. In this cross-sectional study, adult survivors of orbital exenteration for COVID-19–associated ROCM treated at a tertiary center in South India completed the SF-36 questionnaire. SF-36 domain and component scores were compared with Indian normative values using Welch’s t-tests. Multivariable linear regression assessed associations between demographic and clinical factors and Physical (PCS) and Mental (MCS) Component Summary scores. A parallel narrative review of QoL studies in COVID-19–associated mucormycosis was conducted. Thirty-five survivors (mean age 47.0 ± 13.5 years; 60% female) were included. PCS scores were comparable to Indian norms (50.20 vs 47.87; <i>p</i> = 0.116), whereas MCS scores were significantly lower (36.30 vs 51.63; <i>p</i> &lt; 0.001). Social Functioning showed the greatest deficit (−38.28 points vs norms). Male sex was associated with higher PCS, and receipt of any COVID-19 vaccination was associated with higher MCS. Survivors of orbital exenteration for COVID-19–associated ROCM exhibit preserved physical health but substantial impairments in mental health and social functioning, highlighting the need for integrated psychosocial care and accessible rehabilitation in post-ROCM survivorship.",
+        "descriptionType": "Abstract"
+      }
+    ],
+    "geoLocations": [],
+    "fundingReferences": [],
+    "url": "https://tandf.figshare.com/articles/dataset/Health-related_quality_of_life_after_orbital_exenteration_for_COVID-19_associated_rhino-orbital-cerebral_mucormycosis_in_South_India_a_cross-sectional_SF-36_study_and_systematic_review/32312962/1",
+    "contentUrl": null,
+    "metadataVersion": 0,
+    "schemaVersion": "http://datacite.org/schema/kernel-4",
+    "source": "mds",
+    "isActive": true,
+    "state": "findable",
+    "reason": null,
+    "viewCount": 0,
+    "downloadCount": 0,
+    "referenceCount": 0,
+    "citationCount": 1,
+    "partCount": 0,
+    "partOfCount": 0,
+    "versionCount": 0,
+    "versionOfCount": 0,
+    "created": "2026-05-18T05:21:24Z",
+    "registered": "2026-05-18T05:21:25Z",
+    "published": null,
+    "updated": "2026-05-18T05:21:25Z"
+  },
+  "relationships": {
+    "client": {
+      "data": {
+        "id": "figshare.ars",
+        "type": "clients"
+      }
+    }
+  }
+}

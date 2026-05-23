@@ -1,0 +1,112 @@
+##############################################################################
+# RICo-DCAT Alignment Ontology
+# Bridges the Research Infrastructure Core Ontology (RICo) with DCAT v3/PROV-O
+#
+# RICo provides research-process semantics (activities, projects, equipment)
+# DCAT provides catalog/metadata semantics (datasets, distributions, services)
+# This alignment documents how the two layers connect.
+#
+# Version: 1.0.0
+##############################################################################
+
+@prefix owl:   <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos:  <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcat:  <http://www.w3.org/ns/dcat#> .
+@prefix dct:   <http://purl.org/dc/terms/> .
+@prefix foaf:  <http://xmlns.com/foaf/0.1/> .
+@prefix prov:  <http://www.w3.org/ns/prov#> .
+@prefix rico:  <https://w3id.org/riap/ontology/rico/> .
+@prefix align: <https://w3id.org/riap/alignment/> .
+
+align: a owl:Ontology ;
+    rdfs:label "RICo-DCAT Alignment"@en ;
+    rdfs:comment """Alignment axioms bridging the Research Infrastructure Core
+        Ontology (RICo) with DCAT v3 and PROV-O. RICo extends DCAT/PROV-O
+        directly (no DUL dependency) and adds CERIF-inspired classes for
+        Project, Equipment, and Facility."""@en ;
+    owl:versionInfo "1.0.0" .
+
+##############################################################################
+# Class Alignment Summary
+##############################################################################
+#
+# RICo Class               | Superclass        | Alignment
+# -------------------------|-------------------|---------------------------
+# rico:ResearchActivity    | prov:Activity     | Research process (abstract)
+# rico:Experiment          | rico:Research...  | Controlled experiment
+# rico:Observation         | rico:Research...  | Passive observation
+# rico:Simulation          | rico:Research...  | Computational simulation
+# rico:Project             | prov:Activity     | Research project (CERIF)
+# rico:Equipment           | prov:Entity       | Instrument/apparatus (CERIF)
+# rico:Facility            | prov:Entity       | Physical infrastructure (CERIF)
+# rico:ExperimentalDataset | dcat:Dataset      | Data from experiments
+# rico:ObservationalDataset| dcat:Dataset      | Data from observation
+# rico:SimulationDataset   | dcat:Dataset      | Data from simulation
+#
+# All RICo classes are defined in profiles/rico.ttl.
+# This file documents the alignment rationale and cross-vocabulary mappings.
+##############################################################################
+
+##############################################################################
+# SKOS Mappings (for vocabulary alignment documentation)
+##############################################################################
+
+# Activity alignment
+rico:ResearchActivity skos:broadMatch prov:Activity ;
+    rdfs:comment "RICo ResearchActivity specializes PROV Activity for research processes."@en .
+
+rico:Project skos:relatedMatch <http://purl.org/cerif/frapo/Project> ;
+    rdfs:comment "RICo Project corresponds to CERIF/FRAPO Project concept."@en .
+
+# Entity alignment
+rico:Equipment skos:relatedMatch <http://purl.org/cerif/frapo/Equipment> ;
+    rdfs:comment "RICo Equipment corresponds to CERIF Equipment entity."@en .
+
+rico:Facility skos:relatedMatch <http://purl.org/cerif/frapo/Facility> ;
+    rdfs:comment "RICo Facility corresponds to CERIF Facility entity."@en .
+
+# Dataset subclass alignment
+rico:ExperimentalDataset skos:exactMatch dcat:Dataset ;
+    rdfs:comment "A specialization of dcat:Dataset for experimental data."@en .
+
+rico:ObservationalDataset skos:exactMatch dcat:Dataset ;
+    rdfs:comment "A specialization of dcat:Dataset for observational data."@en .
+
+rico:SimulationDataset skos:exactMatch dcat:Dataset ;
+    rdfs:comment "A specialization of dcat:Dataset for simulation data."@en .
+
+# Property alignment
+rico:usesEquipment skos:relatedMatch prov:used ;
+    rdfs:comment "rico:usesEquipment specializes PROV used for equipment context."@en .
+
+rico:conductedAt skos:relatedMatch prov:atLocation ;
+    rdfs:comment "rico:conductedAt relates an activity to its facility, similar to PROV atLocation."@en .
+
+##############################################################################
+# Integration Pattern
+##############################################################################
+#
+# Usage in RI-AP tiers:
+#   Core tier:      DCAT v3 + DC Terms + FOAF (mandatory)
+#   Extended tier:  + PROV-O (provenance) + ADMS (identifiers)
+#   Community tier: + RICo (research-process semantics)
+#
+# Example: A dataset with full RICo+DCAT metadata:
+#
+#   ex:dataset-1 a dcat:Dataset, rico:ExperimentalDataset ;
+#       dct:title "Seismic Observations 2024" ;
+#       prov:wasGeneratedBy ex:experiment-1 ;
+#       dcat:distribution ex:dist-1 ;
+#       rico:dataLifecycleStage rico:Publishing .
+#
+#   ex:experiment-1 a rico:Experiment ;
+#       prov:wasAssociatedWith ex:researcher-1 ;
+#       rico:usesEquipment ex:seismometer-1 ;
+#       rico:conductedAt ex:station-athens .
+#
+#   ex:project-1 a rico:Project ;
+#       rdfs:label "EPOS Seismic Monitoring 2024" ;
+#       rico:hasFunding <https://doi.org/10.13039/501100000780> .
+#
+##############################################################################

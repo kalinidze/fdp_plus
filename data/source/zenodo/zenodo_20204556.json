@@ -1,0 +1,270 @@
+{
+  "created": "2026-05-18T11:41:57.074587+00:00",
+  "modified": "2026-05-18T11:43:49.504013+00:00",
+  "id": 20204556,
+  "conceptrecid": "20204555",
+  "doi": "10.5281/zenodo.20204556",
+  "conceptdoi": "10.5281/zenodo.20204555",
+  "doi_url": "https://doi.org/10.5281/zenodo.20204556",
+  "metadata": {
+    "title": "NATS-Bench-MCU",
+    "doi": "10.5281/zenodo.20204556",
+    "publication_date": "2026-05-15",
+    "description": "<p>&nbsp;</p>\n<p>NATS-Bench-MCU: Hardware Measurements for NATS-Bench TSS on Nordic nRF5340</p>\n<p>This dataset accompanies the paper \"NATS-Bench-MCU: A Tabular Hardware Benchmark for Neural Architecture Search on Microcontrollers\" (AutoML 2026). It provides direct, physically measured hardware metrics for all 15,625 architectures in the NATS-Bench topology search space (TSS), deployed on a Nordic Semiconductor nRF5340 microcontroller. No values are simulated or estimated. For each deployable architecture, the dataset reports flash and SRAM footprint, inference latency, mean current draw, mean power, and energy per inference, measured via a Nordic Power Profiler Kit II at 100 kHz sampling rate.</p>\n<p>Of the 15,625 architectures, 14,279 (91.4%) were successfully deployed and profiled; 1,346 (8.6%) failed a flash-feasibility precheck because their INT8 flatbuffer exceeded the 800 KB threshold.</p>\n<p><br>Hardware-aware neural architecture search depends on benchmarks that expose not only predictive performance, but also the deployment costs of candidate architectures on the target device. Existing tabular NAS benchmarks have enabled reproducible algorithm development at low computational cost, and hardware-aware extensions have added latency and energy measurements for several edge-class platforms. However, microcontroller-class devices remain largely absent from these resources, despite being among the most constrained and practically relevant deployment regimes for Edge AI.</p>\n<p>We present NATS-Bench-MCU, a tabular hardware benchmark that augments the NATS-Bench topology search space with end-to-end measurements on a Nordic nRF5340 microcontroller. For each deployable architecture, we report flash and SRAM footprint, inference latency, current draw, and energy per inference, measured directly on physical hardware using a Nordic Power Profiler Kit II. In contrast to simulation- or proxy-based hardware costs, all reported on-device metrics are obtained from real deployments through a reproducible firmware, quantization, and measurement pipeline.</p>\n<p>&nbsp;</p>\n<p><strong>Files</strong></p>\n<ul>\n<li>export/ &mdash; Publication CSVs (4.7 MB total)<br>The primary entry point for most users. Contains all data needed to reproduce the paper's figures and tables. No decompression or special tooling required &mdash; plain CSV files readable by any spreadsheet application or pandas.\n<ul>\n<li>hw_metrics.csv (4.0 MB, 14,279 rows) &mdash; Core hardware measurements for every successfully deployed architecture: architecture index, cell topology string, INT8 model size, total ROM and RAM usage, inference latency, mean current, mean power, energy per inference, board ID, tensor arena usage, operator count, and Zephyr memory-report breakdowns by category.</li>\n<li>accuracies.csv (666 KB, 14,279 rows) &mdash; NATS-Bench test accuracies (CIFAR-10, CIFAR-100, ImageNet-16-120) for each successfully deployed architecture, sourced from the NATS-Bench API under the 200-epoch training protocol.<br>failures.csv (51 KB, 1,346 rows) &mdash; One row per failed architecture: index, INT8 model size, and the size reported in the precheck error message.<br>coverage.csv (157 B, 5 rows) &mdash; Pipeline funnel: how many architectures reached each stage (converted &rarr; submitted &rarr; successful / failed).</li>\n<li>README.md &mdash; Column-by-column documentation for all four CSVs, including units, measurement method, and a figure-to-column mapping.<br><br></li>\n</ul>\n</li>\n<li>artifacts_XXXXX-YYYYY.tar.gz &mdash; Raw measurement archives (&asymp; 2.2 GB each, 35.1 GB total)<br>16 chunked tar.gz archives containing the raw per-architecture output directories for all 15,625 architectures (1,000 architectures per archive, except the last which contains 625). Each architecture directory holds: results.json (aggregated metrics), ppk2_summary.csv (per-inference power summary), ppk2_samples.parquet (raw PPK2 current trace at 100 kHz), uart.log (TFLite Micro runtime log with operator count and tensor arena usage), rom.json.gz / rm.json.gz (Zephyr memory reports), flash.log.gz (firmware build log), model.cpp.gz (generated C model array), and the INT8 .tflite flatbuffer. Failed architectures contain only meta.json, error.log, and the .tflite file.</li>\n</ul>\n<p>You do not need to download all 16 archives. Use index.json and dataset_example.py (downloadable from our GitHub Repo)&nbsp; to access a single architecture by downloading only its archive (&asymp; 2.2 GB).</p>\n<ul>\n<li>index.json (588 KB)<br>Maps every architecture index (0&ndash;15624) to the archive filename that contains it. Required by dataset_example.py for on-demand single-archive access.</li>\n<li>dataset_example.py<br>Minimal Python example script (Python 3.8+, stdlib only except optional pyarrow). Two commands:</li>\n</ul>\n<p>&nbsp;</p>\n<p><strong>To access the files conveniently, please have a look at the our corresponding github repository: <a title=\"GitHub: NATS-Bench-MCU\" href=\"https://github.com/ankilab/NATS-Bench-MCU\">GitHub: NATS-Bench-MCU</a></strong></p>\n<p>You will find a folder called \"dataset\" there, which contains exmaple scripts to access single evaluations from the dataset as well as in-depth explanations about the code</p>\n<p>&nbsp;</p>\n<p><strong>Reproduce all paper figures (export CSVs only, no archives needed):</strong></p>\n<p><code>git clone https://github.com/ankilab/NATS-Bench-MCU</code><br><code>pip install matplotlib numpy</code><br><code>python plot_from_export.py --data export/ --out figures/</code></p>\n<p><br>Access a single architecture's raw data (No need to decompress any files):</p>\n<p>(Download the daraset_example.py by cloning the HW-NATS-Bench GitHub Repo and place all the files from Zenodo in the dataset folder)</p>\n<p><br><code>python dataset_example.py print 42</code><br><code>python dataset_example.py export 42 --out ./evaluation_42/</code></p>\n<p><br>License: CC BY 4.0</p>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Zimmermann, Sebastian",
+        "affiliation": "Friedrich-Alexander-Universität Erlangen-Nürnberg"
+      },
+      {
+        "name": "Groh, René",
+        "affiliation": "Friedrich-Alexander-Universität Erlangen-Nürnberg"
+      },
+      {
+        "name": "Kist, Andreas M.",
+        "affiliation": "Friedrich-Alexander-Universität Erlangen-Nürnberg"
+      }
+    ],
+    "resource_type": {
+      "title": "Dataset",
+      "type": "dataset"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "20204555"
+          }
+        }
+      ]
+    }
+  },
+  "title": "NATS-Bench-MCU",
+  "links": {
+    "self": "https://zenodo.org/api/records/20204556",
+    "self_html": "https://zenodo.org/records/20204556",
+    "preview_html": "https://zenodo.org/records/20204556?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.20204556",
+    "self_doi": "https://doi.org/10.5281/zenodo.20204556",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.20204556",
+    "reserve_doi": "https://zenodo.org/api/records/20204556/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/20204555",
+    "parent_html": "https://zenodo.org/records/20204555",
+    "parent_doi": "https://doi.org/10.5281/zenodo.20204555",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.20204555",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:20204556/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:20204556/sequence/default",
+    "files": "https://zenodo.org/api/records/20204556/files",
+    "media_files": "https://zenodo.org/api/records/20204556/media-files",
+    "archive": "https://zenodo.org/api/records/20204556/files-archive",
+    "archive_media": "https://zenodo.org/api/records/20204556/media-files-archive",
+    "latest": "https://zenodo.org/api/records/20204556/versions/latest",
+    "latest_html": "https://zenodo.org/records/20204556/latest",
+    "versions": "https://zenodo.org/api/records/20204556/versions",
+    "draft": "https://zenodo.org/api/records/20204556/draft",
+    "access_links": "https://zenodo.org/api/records/20204556/access/links",
+    "access_grants": "https://zenodo.org/api/records/20204556/access/grants",
+    "access_users": "https://zenodo.org/api/records/20204556/access/users",
+    "access_request": "https://zenodo.org/api/records/20204556/access/request",
+    "access": "https://zenodo.org/api/records/20204556/access",
+    "communities": "https://zenodo.org/api/records/20204556/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/20204556/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/20204556/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/20204556/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/20204556/quota-increase",
+    "requests": "https://zenodo.org/api/records/20204556/requests"
+  },
+  "updated": "2026-05-18T11:43:49.504013+00:00",
+  "recid": "20204556",
+  "revision": 6,
+  "files": [
+    {
+      "id": "304a475f-e50f-498a-8525-5d2db4ac3871",
+      "key": "artifacts_09000-09999.tar.gz",
+      "size": 2331187890,
+      "checksum": "md5:2f9a0237ec30a3ae9d9f33730e52d949",
+      "links": {
+        "self": "https://zenodo.org/api/records/20204556/files/artifacts_09000-09999.tar.gz/content"
+      }
+    },
+    {
+      "id": "3d77e7e7-26a6-4e32-a1ed-16cabd61e4f0",
+      "key": "index.json",
+      "size": 598266,
+      "checksum": "md5:1ffbe9252266efb7cea56843a7b4e86d",
+      "links": {
+        "self": "https://zenodo.org/api/records/20204556/files/index.json/content"
+      }
+    },
+    {
+      "id": "8c3fecb6-486f-43e4-b8b5-d182e86844e2",
+      "key": "artifacts_00000-00999.tar.gz",
+      "size": 2308279214,
+      "checksum": "md5:f3c5eae8aae920529313d8ce1a53168c",
+      "links": {
+        "self": "https://zenodo.org/api/records/20204556/files/artifacts_00000-00999.tar.gz/content"
+      }
+    },
+    {
+      "id": "1ce54126-5420-4ca9-a3d7-f98a46cfe6fb",
+      "key": "artifacts_14000-14999.tar.gz",
+      "size": 2324370678,
+      "checksum": "md5:c5de7e22778b34ea43ad6056deca9219",
+      "links": {
+        "self": "https://zenodo.org/api/records/20204556/files/artifacts_14000-14999.tar.gz/content"
+      }
+    },
+    {
+      "id": "bdc5d015-5aa2-4c74-bb8a-0b7f8e5b4f52",
+      "key": "artifacts_01000-01999.tar.gz",
+      "size": 2335644031,
+      "checksum": "md5:4311807238b536e9eb6186bb4d52828d",
+      "links": {
+        "self": "https://zenodo.org/api/records/20204556/files/artifacts_01000-01999.tar.gz/content"
+      }
+    },
+    {
+      "id": "c62ede2a-7e93-4a78-b5b0-17a84a53a43e",
+      "key": "artifacts_03000-03999.tar.gz",
+      "size": 2283776008,
+      "checksum": "md5:3f21085ffdf5a9c0732488bf78ae6b78",
+      "links": {
+        "self": "https://zenodo.org/api/records/20204556/files/artifacts_03000-03999.tar.gz/content"
+      }
+    },
+    {
+      "id": "15846c15-f7ab-42fc-8eca-132d17fb0e9c",
+      "key": "artifacts_04000-04999.tar.gz",
+      "size": 2256008915,
+      "checksum": "md5:6724e5707eb595cd3fce5471acd9740e",
+      "links": {
+        "self": "https://zenodo.org/api/records/20204556/files/artifacts_04000-04999.tar.gz/content"
+      }
+    },
+    {
+      "id": "0a6a0599-e9e6-45f2-8c72-bf1bb08f5b31",
+      "key": "artifacts_05000-05999.tar.gz",
+      "size": 2336863843,
+      "checksum": "md5:cf98ca6d22439ba62463d83b12f22295",
+      "links": {
+        "self": "https://zenodo.org/api/records/20204556/files/artifacts_05000-05999.tar.gz/content"
+      }
+    },
+    {
+      "id": "af081d50-4387-46ef-bcc6-f2429f15c2e1",
+      "key": "artifacts_06000-06999.tar.gz",
+      "size": 2380398574,
+      "checksum": "md5:c66a85480abc75af73466c0c2ae9c970",
+      "links": {
+        "self": "https://zenodo.org/api/records/20204556/files/artifacts_06000-06999.tar.gz/content"
+      }
+    },
+    {
+      "id": "800b9149-040d-4f10-a321-fe3ede11cd3d",
+      "key": "artifacts_07000-07999.tar.gz",
+      "size": 2336495951,
+      "checksum": "md5:32d39c0d56e2498902711356e2123a92",
+      "links": {
+        "self": "https://zenodo.org/api/records/20204556/files/artifacts_07000-07999.tar.gz/content"
+      }
+    },
+    {
+      "id": "2c694780-dd7d-4898-bb4f-c77ac4b306fc",
+      "key": "artifacts_12000-12999.tar.gz",
+      "size": 2268057822,
+      "checksum": "md5:df988a9a0e257e21b502c97886d4ef55",
+      "links": {
+        "self": "https://zenodo.org/api/records/20204556/files/artifacts_12000-12999.tar.gz/content"
+      }
+    },
+    {
+      "id": "682d23c5-20b8-4dfa-baed-80417a7b55e0",
+      "key": "artifacts_08000-08999.tar.gz",
+      "size": 2333097383,
+      "checksum": "md5:909edd686a421863bff106b86b4398fd",
+      "links": {
+        "self": "https://zenodo.org/api/records/20204556/files/artifacts_08000-08999.tar.gz/content"
+      }
+    },
+    {
+      "id": "8e7acbb3-74c9-405e-9ee4-c5810ad587a0",
+      "key": "artifacts_02000-02999.tar.gz",
+      "size": 2273626240,
+      "checksum": "md5:40dd4bcca5096404b4d1366d4d9003b0",
+      "links": {
+        "self": "https://zenodo.org/api/records/20204556/files/artifacts_02000-02999.tar.gz/content"
+      }
+    },
+    {
+      "id": "cc04df0b-77d6-42fd-9158-361c0e5b2492",
+      "key": "artifacts_10000-10999.tar.gz",
+      "size": 2321571940,
+      "checksum": "md5:e46835856e81c34be3b38857828c8102",
+      "links": {
+        "self": "https://zenodo.org/api/records/20204556/files/artifacts_10000-10999.tar.gz/content"
+      }
+    },
+    {
+      "id": "8acea5d5-b908-4b8c-9202-0e017142e53a",
+      "key": "artifacts_11000-11999.tar.gz",
+      "size": 2321327276,
+      "checksum": "md5:b13714d396a1539a6b6fd444a00d5394",
+      "links": {
+        "self": "https://zenodo.org/api/records/20204556/files/artifacts_11000-11999.tar.gz/content"
+      }
+    },
+    {
+      "id": "db80e21f-77d0-4d89-a94c-26a6ecef1fd6",
+      "key": "artifacts_13000-13999.tar.gz",
+      "size": 2324470757,
+      "checksum": "md5:00f640d090fb02f45636f38faac6e544",
+      "links": {
+        "self": "https://zenodo.org/api/records/20204556/files/artifacts_13000-13999.tar.gz/content"
+      }
+    },
+    {
+      "id": "6973ef61-d130-452e-8319-fc1cb290f70a",
+      "key": "artifacts_15000-15624.tar.gz",
+      "size": 1497682121,
+      "checksum": "md5:bb6980839a09fba337c7ddfb69631e38",
+      "links": {
+        "self": "https://zenodo.org/api/records/20204556/files/artifacts_15000-15624.tar.gz/content"
+      }
+    },
+    {
+      "id": "53fca27f-a8ec-4a6c-85b9-6a0a022c3a4f",
+      "key": "export.tar.gz",
+      "size": 871212,
+      "checksum": "md5:520d2bca38c9a8c975841b3dd1a21da7",
+      "links": {
+        "self": "https://zenodo.org/api/records/20204556/files/export.tar.gz/content"
+      }
+    }
+  ],
+  "swh": null,
+  "owners": [
+    {
+      "id": "1649041"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 0,
+    "unique_downloads": 0,
+    "views": 0,
+    "unique_views": 0,
+    "version_downloads": 0,
+    "version_unique_downloads": 0,
+    "version_unique_views": 0,
+    "version_views": 0
+  },
+  "state": "done",
+  "submitted": true
+}

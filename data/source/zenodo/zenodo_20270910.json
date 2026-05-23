@@ -1,0 +1,460 @@
+{
+  "created": "2026-05-18T12:34:29.943363+00:00",
+  "modified": "2026-05-18T12:34:32.821297+00:00",
+  "id": 20270910,
+  "conceptrecid": "14163382",
+  "doi": "10.5281/zenodo.20270910",
+  "conceptdoi": "10.5281/zenodo.14163382",
+  "doi_url": "https://doi.org/10.5281/zenodo.20270910",
+  "metadata": {
+    "title": "Efficient globin production during terminal erythropoiesis depends on the cooperative action of TENT5C poly(A) polymerase and LARP4B",
+    "doi": "10.5281/zenodo.20270910",
+    "publication_date": "2026-05-18",
+    "description": "<h3><br><br>This repository contains supplementary data accompanying related publication.</h3>\n<p>&nbsp;Our preprint can be found here: https://doi.org/10.1101/2024.11.14.623596</p>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Mazur, Michał",
+        "affiliation": "International Institute of Molecular and Cell Biology",
+        "orcid": "0000-0001-5087-4409"
+      },
+      {
+        "name": "Gumińska, Natalia",
+        "affiliation": "International Institute of Molecular and Cell Biology",
+        "orcid": "0000-0002-4599-2897"
+      },
+      {
+        "name": "Brouze, Aleksandra",
+        "affiliation": "International Institute of Molecular and Cell Biology",
+        "orcid": "0000-0002-0531-8451"
+      },
+      {
+        "name": "Cysewski, Dominik",
+        "affiliation": "Clinical Research Center, Medical University of Białystok, Białystok, Poland",
+        "orcid": "0000-0001-6206-0672"
+      },
+      {
+        "name": "Mleczko-Sanecka, Katarzyna",
+        "affiliation": "Laboratory of Iron Homeostasis, International Institute of Molecular and Cell Biology, Warsaw, Poland",
+        "orcid": "0000-0001-9095-9597"
+      },
+      {
+        "name": "Niklewicz, Marta",
+        "affiliation": "Laboratory of Iron Homeostasis, International Institute of Molecular and Cell Biology, Warsaw, Poland"
+      },
+      {
+        "name": "Kusio-Kobiałka, Monika",
+        "affiliation": "Laboratory of RNA Biology – ERA Chairs Group, International Institute of Molecular and Cell Biology, Warsaw, Poland",
+        "orcid": "0000-0003-1995-2506"
+      },
+      {
+        "name": "Dziembowski, Andrzej",
+        "affiliation": "Laboratory of RNA Biology – ERA Chairs Group, International Institute of Molecular and Cell Biology, Warsaw, Poland",
+        "orcid": "0000-0001-8492-7572"
+      }
+    ],
+    "keywords": [
+      "Erythropoiesis; Cytoplasmic polyadenylation; Deadenylation; Hemoglobinization; TENT5C; LARP4; LARP5; CNOT4; CCR4-NOT"
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "10.1101/2024.11.14.623596",
+        "relation": "isSupplementTo",
+        "resource_type": "publication-preprint",
+        "scheme": "doi"
+      }
+    ],
+    "resource_type": {
+      "title": "Dataset",
+      "type": "dataset"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "relations": {
+      "version": [
+        {
+          "index": 2,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "14163382"
+          }
+        }
+      ]
+    }
+  },
+  "title": "Efficient globin production during terminal erythropoiesis depends on the cooperative action of TENT5C poly(A) polymerase and LARP4B",
+  "links": {
+    "self": "https://zenodo.org/api/records/20270910",
+    "self_html": "https://zenodo.org/records/20270910",
+    "preview_html": "https://zenodo.org/records/20270910?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.20270910",
+    "self_doi": "https://doi.org/10.5281/zenodo.20270910",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.20270910",
+    "reserve_doi": "https://zenodo.org/api/records/20270910/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/14163382",
+    "parent_html": "https://zenodo.org/records/14163382",
+    "parent_doi": "https://doi.org/10.5281/zenodo.14163382",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.14163382",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:20270910/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:20270910/sequence/default",
+    "files": "https://zenodo.org/api/records/20270910/files",
+    "media_files": "https://zenodo.org/api/records/20270910/media-files",
+    "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:20270910:Supplementary_Resource_5.pdf/full/%5E10,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:20270910:Supplementary_Resource_5.pdf/full/%5E50,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:20270910:Supplementary_Resource_5.pdf/full/%5E100,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:20270910:Supplementary_Resource_5.pdf/full/%5E250,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:20270910:Supplementary_Resource_5.pdf/full/%5E750,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:20270910:Supplementary_Resource_5.pdf/full/%5E1200,/0/default.jpg"
+    },
+    "archive": "https://zenodo.org/api/records/20270910/files-archive",
+    "archive_media": "https://zenodo.org/api/records/20270910/media-files-archive",
+    "latest": "https://zenodo.org/api/records/20270910/versions/latest",
+    "latest_html": "https://zenodo.org/records/20270910/latest",
+    "versions": "https://zenodo.org/api/records/20270910/versions",
+    "draft": "https://zenodo.org/api/records/20270910/draft",
+    "access_links": "https://zenodo.org/api/records/20270910/access/links",
+    "access_grants": "https://zenodo.org/api/records/20270910/access/grants",
+    "access_users": "https://zenodo.org/api/records/20270910/access/users",
+    "access_request": "https://zenodo.org/api/records/20270910/access/request",
+    "access": "https://zenodo.org/api/records/20270910/access",
+    "communities": "https://zenodo.org/api/records/20270910/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/20270910/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/20270910/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/20270910/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/20270910/quota-increase",
+    "requests": "https://zenodo.org/api/records/20270910/requests"
+  },
+  "updated": "2026-05-18T12:34:32.821297+00:00",
+  "recid": "20270910",
+  "revision": 4,
+  "files": [
+    {
+      "id": "9280e59e-94b2-4f63-bea4-b55afb4802e2",
+      "key": "Supplementary_table_7.xlsx",
+      "size": 109750,
+      "checksum": "md5:f721410d91758326cfff06742171da25",
+      "links": {
+        "self": "https://zenodo.org/api/records/20270910/files/Supplementary_table_7.xlsx/content"
+      }
+    },
+    {
+      "id": "c753fd0f-2d41-4453-a57f-c004fed38554",
+      "key": "Supplementary_Resource_5.pdf",
+      "size": 1620022,
+      "checksum": "md5:8e5d33481ff7fb2f51ad4adbc3cefceb",
+      "links": {
+        "self": "https://zenodo.org/api/records/20270910/files/Supplementary_Resource_5.pdf/content"
+      }
+    },
+    {
+      "id": "8fa40ea0-ad99-4b84-a12d-2d0c95ff0d8c",
+      "key": "Fig.3.pdf",
+      "size": 220205,
+      "checksum": "md5:8cfdecb7285827d51acca276f538235d",
+      "links": {
+        "self": "https://zenodo.org/api/records/20270910/files/Fig.3.pdf/content"
+      }
+    },
+    {
+      "id": "711086f2-8849-42d7-a18f-46ada2f44940",
+      "key": "Fig.2.pdf",
+      "size": 311381,
+      "checksum": "md5:e59ef9f017edab8ff563514b7d74aa1a",
+      "links": {
+        "self": "https://zenodo.org/api/records/20270910/files/Fig.2.pdf/content"
+      }
+    },
+    {
+      "id": "ccec17c3-6eb8-4cfb-a5f0-41a1f7793966",
+      "key": "Fig.4.pdf",
+      "size": 1629009,
+      "checksum": "md5:fd37147b123e65279bac66b5d4189925",
+      "links": {
+        "self": "https://zenodo.org/api/records/20270910/files/Fig.4.pdf/content"
+      }
+    },
+    {
+      "id": "2e2fea4b-0eae-4da7-8e1f-0a4e09e345fb",
+      "key": "Fig.S1.pdf",
+      "size": 657295,
+      "checksum": "md5:40a32caf6eedd298d62fe88a2981da48",
+      "links": {
+        "self": "https://zenodo.org/api/records/20270910/files/Fig.S1.pdf/content"
+      }
+    },
+    {
+      "id": "dc602107-83f9-4934-a238-8b5391f21f6a",
+      "key": "Fig.5.pdf",
+      "size": 341843,
+      "checksum": "md5:89d32abc9beab173fd390c3cb4e6ab19",
+      "links": {
+        "self": "https://zenodo.org/api/records/20270910/files/Fig.5.pdf/content"
+      }
+    },
+    {
+      "id": "f1ac760f-f9b5-47f8-b91b-7c78e578a49f",
+      "key": "Fig.S6.pdf",
+      "size": 196890,
+      "checksum": "md5:1f7012b588f0ff6b75e31b4fd3df538b",
+      "links": {
+        "self": "https://zenodo.org/api/records/20270910/files/Fig.S6.pdf/content"
+      }
+    },
+    {
+      "id": "178dd19d-88c7-4ea4-ae74-35293a196424",
+      "key": "Fig.7.pdf",
+      "size": 986432,
+      "checksum": "md5:2276e60c27901fbefaae230c5aa61582",
+      "links": {
+        "self": "https://zenodo.org/api/records/20270910/files/Fig.7.pdf/content"
+      }
+    },
+    {
+      "id": "2bfc10db-2af3-415c-900c-cac806f78291",
+      "key": "Fig.S8_gating ABC.pdf",
+      "size": 6134488,
+      "checksum": "md5:810bc705eff69d288140f42ad0c5f089",
+      "links": {
+        "self": "https://zenodo.org/api/records/20270910/files/Fig.S8_gating%20ABC.pdf/content"
+      }
+    },
+    {
+      "id": "3543c3f2-1b0d-4cba-819a-5e7022b03258",
+      "key": "Fig.S5.pdf",
+      "size": 831720,
+      "checksum": "md5:f001e0b08bfdf7cdf8d66e09efcd558e",
+      "links": {
+        "self": "https://zenodo.org/api/records/20270910/files/Fig.S5.pdf/content"
+      }
+    },
+    {
+      "id": "35be557b-9588-4e4f-94b0-7cdf3489538b",
+      "key": "Fig.S8_gating DE.pdf",
+      "size": 2694525,
+      "checksum": "md5:c73073e5ff19e6d2b2e5cd6bd321aa0c",
+      "links": {
+        "self": "https://zenodo.org/api/records/20270910/files/Fig.S8_gating%20DE.pdf/content"
+      }
+    },
+    {
+      "id": "c0f44403-d1fb-4a4f-9e59-f3365c1f1795",
+      "key": "Fig.S4.pdf",
+      "size": 281111,
+      "checksum": "md5:261472ec8650b34bc5c96149e406efff",
+      "links": {
+        "self": "https://zenodo.org/api/records/20270910/files/Fig.S4.pdf/content"
+      }
+    },
+    {
+      "id": "a20f8dcd-454e-4577-b90c-081e1acf1d43",
+      "key": "Fig.S2.pdf",
+      "size": 250627,
+      "checksum": "md5:f5ba0bafbf59b1df1168c7a334418724",
+      "links": {
+        "self": "https://zenodo.org/api/records/20270910/files/Fig.S2.pdf/content"
+      }
+    },
+    {
+      "id": "a95ad360-9a6a-4cab-b432-3bacc931b993",
+      "key": "Fig.S3.pdf",
+      "size": 47036,
+      "checksum": "md5:e616f8e32bb4334b4f680f98d4402e76",
+      "links": {
+        "self": "https://zenodo.org/api/records/20270910/files/Fig.S3.pdf/content"
+      }
+    },
+    {
+      "id": "9c884277-ddc2-4f80-9336-579ca9602627",
+      "key": "Fig.S7.pdf",
+      "size": 158799,
+      "checksum": "md5:b26b17906d3fe74baaee564f19bb97da",
+      "links": {
+        "self": "https://zenodo.org/api/records/20270910/files/Fig.S7.pdf/content"
+      }
+    },
+    {
+      "id": "625fa796-cf78-4b7c-8017-5b01a8e4628d",
+      "key": "WB.tar",
+      "size": 514968064,
+      "checksum": "md5:b2229b8bc21fba74ecae55ce27991e7d",
+      "links": {
+        "self": "https://zenodo.org/api/records/20270910/files/WB.tar/content"
+      }
+    },
+    {
+      "id": "e621706e-b420-49be-bf10-db8f918ffceb",
+      "key": "RT_qPCR.tar",
+      "size": 153600,
+      "checksum": "md5:e6078a745f4300ea7ecf190b0be86c07",
+      "links": {
+        "self": "https://zenodo.org/api/records/20270910/files/RT_qPCR.tar/content"
+      }
+    },
+    {
+      "id": "72bdd078-8155-4d63-9705-50542c514b2f",
+      "key": "ELISA.tar",
+      "size": 189440,
+      "checksum": "md5:7bf7188330441bb4680ad001c9da5958",
+      "links": {
+        "self": "https://zenodo.org/api/records/20270910/files/ELISA.tar/content"
+      }
+    },
+    {
+      "id": "994e0d00-9e80-49f8-b258-9e408a11f30e",
+      "key": "Cytometry_raw.tar",
+      "size": 3452321280,
+      "checksum": "md5:7cf3cb8aca46ca51bc45714c69ec2a5e",
+      "links": {
+        "self": "https://zenodo.org/api/records/20270910/files/Cytometry_raw.tar/content"
+      }
+    },
+    {
+      "id": "510a588b-7ae3-4636-8916-c3f146092674",
+      "key": "Procyte_Dx.tar",
+      "size": 40960,
+      "checksum": "md5:a0cbd0714faf44c2ccef8b37e2ee3dd6",
+      "links": {
+        "self": "https://zenodo.org/api/records/20270910/files/Procyte_Dx.tar/content"
+      }
+    },
+    {
+      "id": "d72d5cd8-2c74-4442-8f2f-6e3721b1c00c",
+      "key": "Supplementary_table_1_Differential_adenylation_E14.5.xlsx",
+      "size": 2205900,
+      "checksum": "md5:705b3e5b1413e1ae4714d237ca21ff2b",
+      "links": {
+        "self": "https://zenodo.org/api/records/20270910/files/Supplementary_table_1_Differential_adenylation_E14.5.xlsx/content"
+      }
+    },
+    {
+      "id": "f3969c9d-d024-436d-95ee-20686c3fac95",
+      "key": "Supplementary_table_4_Differential_adenylation_Tent5c_Larp4ab_silencing.xlsx",
+      "size": 2725520,
+      "checksum": "md5:650c93220c82a66466eb35adfdc117e1",
+      "links": {
+        "self": "https://zenodo.org/api/records/20270910/files/Supplementary_table_4_Differential_adenylation_Tent5c_Larp4ab_silencing.xlsx/content"
+      }
+    },
+    {
+      "id": "e0246b89-6b34-4efe-be50-264b40befd2f",
+      "key": "Fig.1.pdf",
+      "size": 291076,
+      "checksum": "md5:edebec4db957085d02bd5c671adbce0a",
+      "links": {
+        "self": "https://zenodo.org/api/records/20270910/files/Fig.1.pdf/content"
+      }
+    },
+    {
+      "id": "71352754-f94f-4451-8b33-1a255e2d29fc",
+      "key": "Supplementary_table_6_Key_resources.xlsx",
+      "size": 58277,
+      "checksum": "md5:3b4b909dc8f40de270f476e4655a692a",
+      "links": {
+        "self": "https://zenodo.org/api/records/20270910/files/Supplementary_table_6_Key_resources.xlsx/content"
+      }
+    },
+    {
+      "id": "6c87be05-565e-4f80-881f-1350af4ffac5",
+      "key": "Supplementary_table_2_Differential_adenylation_BasoE_OrthoE_PolyE_Retc.xlsx",
+      "size": 2200148,
+      "checksum": "md5:604200e67fde46e2a9cce247bda006f8",
+      "links": {
+        "self": "https://zenodo.org/api/records/20270910/files/Supplementary_table_2_Differential_adenylation_BasoE_OrthoE_PolyE_Retc.xlsx/content"
+      }
+    },
+    {
+      "id": "5fe38819-dcd8-4d58-8a61-33480b9ebc46",
+      "key": "Supplementary_table_5_Degronopedia_analysis.xlsx",
+      "size": 65625,
+      "checksum": "md5:79ab431d539c572635ca293d549f62d7",
+      "links": {
+        "self": "https://zenodo.org/api/records/20270910/files/Supplementary_table_5_Degronopedia_analysis.xlsx/content"
+      }
+    },
+    {
+      "id": "4d550af4-aa44-480f-a07e-542c4db0b90e",
+      "key": "Supplementary_Resource_4.tar.gz",
+      "size": 27249558,
+      "checksum": "md5:8311d3d8b44135be0c3498143c7ccd05",
+      "links": {
+        "self": "https://zenodo.org/api/records/20270910/files/Supplementary_Resource_4.tar.gz/content"
+      }
+    },
+    {
+      "id": "0622b85e-fa39-4c70-a06d-38405b302465",
+      "key": "Supplementary_table_3_TurboID_assay.xlsx",
+      "size": 1164817,
+      "checksum": "md5:8e95e957b2a9947475e82b1a16dd5bfc",
+      "links": {
+        "self": "https://zenodo.org/api/records/20270910/files/Supplementary_table_3_TurboID_assay.xlsx/content"
+      }
+    },
+    {
+      "id": "f76f6a20-f248-43ab-8da7-1254d26b073d",
+      "key": "Supplementary_Resource_3.tar.gz",
+      "size": 78448104,
+      "checksum": "md5:bd5a69fc84cc14df16cd59053357f2f4",
+      "links": {
+        "self": "https://zenodo.org/api/records/20270910/files/Supplementary_Resource_3.tar.gz/content"
+      }
+    },
+    {
+      "id": "2dae389d-77f6-4d36-a4ec-a0bcf9771cde",
+      "key": "Supplementary_Resource_2.tar.gz",
+      "size": 32379007,
+      "checksum": "md5:4eb90bbdb4d368a0229e9b4772aa76cb",
+      "links": {
+        "self": "https://zenodo.org/api/records/20270910/files/Supplementary_Resource_2.tar.gz/content"
+      }
+    },
+    {
+      "id": "f2a34829-aebe-40fa-bb9b-5ec8924bd991",
+      "key": "Graphical abstract.pdf",
+      "size": 7305111,
+      "checksum": "md5:4b70efeed803600a40a2fc7ba458c3c4",
+      "links": {
+        "self": "https://zenodo.org/api/records/20270910/files/Graphical%20abstract.pdf/content"
+      }
+    },
+    {
+      "id": "08bb1832-199f-4c37-be85-c8f45734c11f",
+      "key": "Supplementary_Resource_1.tar.gz",
+      "size": 1940160178,
+      "checksum": "md5:4d9d614b91c4e4cda539ca69886e1bfe",
+      "links": {
+        "self": "https://zenodo.org/api/records/20270910/files/Supplementary_Resource_1.tar.gz/content"
+      }
+    },
+    {
+      "id": "d18be05f-47aa-49ea-a459-124a5fdbf2f7",
+      "key": "Fig.6.pdf",
+      "size": 226907,
+      "checksum": "md5:6b7761cf8ed77c97d58350e4ee06e0a1",
+      "links": {
+        "self": "https://zenodo.org/api/records/20270910/files/Fig.6.pdf/content"
+      }
+    }
+  ],
+  "swh": null,
+  "owners": [
+    {
+      "id": "1120076"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 427,
+    "unique_downloads": 330,
+    "views": 147,
+    "unique_views": 141,
+    "version_downloads": 0,
+    "version_unique_downloads": 0,
+    "version_unique_views": 0,
+    "version_views": 0
+  },
+  "state": "done",
+  "submitted": true
+}

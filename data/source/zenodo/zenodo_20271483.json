@@ -1,0 +1,123 @@
+{
+  "created": "2026-05-18T13:30:28.868353+00:00",
+  "modified": "2026-05-18T13:30:29.004220+00:00",
+  "id": 20271483,
+  "conceptrecid": "20271482",
+  "doi": "10.5281/zenodo.20271483",
+  "conceptdoi": "10.5281/zenodo.20271482",
+  "doi_url": "https://doi.org/10.5281/zenodo.20271483",
+  "metadata": {
+    "title": "Dataset: Spring- and fall-flowering species show diverging phenological responses to climate in the Southeast USA",
+    "doi": "10.5281/zenodo.20271483",
+    "publication_date": "2026-05-18",
+    "description": "<p>This dataset is a simplified version of the one used in the following publication:</p>\n<p>Pearson, K.D. Spring- and fall-flowering species show diverging phenological responses to climate in the Southeast USA.&nbsp;<em>Int J Biometeorol</em>&nbsp;<strong>63</strong>, 481&ndash;492 (2019). <a href=\"https://doi.org/10.1007/s00484-019-01679-0\">https://doi.org/10.1007/s00484-019-01679-0</a></p>\n<p>It consists of data from 24,668 herbarium specimens of 81 species (11 genera) of Asteraceae collected in the Southeast Coastal Plain and scored for their phenological status, as described in the reference above. The data were downloaded from the iDigBio portal in 2017, but most specimen records are now available in <a href=\"https://www.gbif.org/\">GBIF</a> or in <a href=\"https://swbiodiversity.org/seinet/index.php\">SEINet</a>. The data have not been updated since initial download and thus may not represent the full extent of data (e.g., georeferences) available.</p>\n<p>The following columns are included in the dataset:</p>\n<ul>\n<li>Collection.Code: the acronym of the herbarium where the specimen is housed</li>\n<li>coreid: the occurrenceID of the specimen record</li>\n<li>ImageURL: the URL at which the primary image could be downloaded in 2017. Note that most of these links are now defunct. A large image migration was conducted in 2022</li>\n<li><a href=\"http://rs.tdwg.org/dwc/terms/catalogNumber\">dwc.catalogNumber</a></li>\n<li><a href=\"http://rs.tdwg.org/dwc/terms/county\">dwc.county</a></li>\n<li><a href=\"http://rs.tdwg.org/dwc/terms/recordNumber\">dwc.recordNumber</a></li>\n<li><a href=\"http://rs.tdwg.org/dwc/terms/recordedBy\">dwc.recordedBy</a></li>\n<li><a href=\"http://rs.tdwg.org/dwc/terms/stateProvince\">dwc.stateProvince</a></li>\n<li>FlowerPresent: a boolean value indicating whether an open flower was observed on the specimen sheet (or NA, if could not be determined)</li>\n<li>FruitPresent: a boolean value indicating whether a fruit was observed on the specimen sheet (or NA, if could not be determined)</li>\n<li>CollectionDate: <a href=\"http://rs.tdwg.org/dwc/terms/eventDate\">dwc:eventDate</a></li>\n<li>Latitude: <a href=\"http://rs.tdwg.org/dwc/terms/decimalLatitude\">dwc:decimalLatitude</a></li>\n<li>Longitude: <a href=\"http://rs.tdwg.org/dwc/terms/decimalLongitude\">dwc:decimalLongitude</a></li>\n<li>PercentBud: the quartile percentage (0, 25, 50, 75, 100) that most closely approximates the amount of buds on the specimens inflorescences relative to flowers and fruits</li>\n<li>PercentFlower: the quartile percentage (0, 25, 50, 75, 100) that most closely approximates the amount of open flowers on the specimens inflorescences relative to buds and fruits</li>\n<li>PercentFruit: the quartile percentage (0, 25, 50, 75, 100) that most closely approximates the amount of fruits on the specimens inflorescences relative to buds and flowers</li>\n<li>ScientificName: <a href=\"http://rs.tdwg.org/dwc/terms/scientificName\">dwc:scientificName</a> without authorships</li>\n</ul>\n<p>The author gratefully acknowledges the hard work of curation and digitization expended by the following herbaria, whose data are included in this dataset: ARCH, ASU, BHO, CCSU, CIC, CMC, CONN, CONV, DBG, DES, EIU, EKY, EMC, FLAS, FSU, GA, GSW, HCHM, HPSU, HUH, ID, IDS, ILL, ILLS, KESC, KIRI, LSU, MICH, MIN, MISS, MISSA, MO, MOR, MUHW, NCSC, NCU, NHMUK, NY, SEL, SRP, TROY, TTRS, UNCC, UNM, US, USCH, USCS, USF, USMS, USU, UWFP, UWL, UWM, VSC, WCUH, WCW, WIS.</p>\n<p>Please cite the above herbaria when re-using these data.</p>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Pearson, Katelin",
+        "affiliation": "Florida State University",
+        "orcid": "0000-0003-4947-7662"
+      }
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "10.1002/aps3.1224Digital Object Identifier (DOI)",
+        "relation": "isReferencedBy",
+        "resource_type": "publication-article",
+        "scheme": "doi"
+      }
+    ],
+    "resource_type": {
+      "title": "Dataset",
+      "type": "dataset"
+    },
+    "journal": {
+      "pages": "481-492",
+      "title": "International Journal of Biometeorology",
+      "volume": "63"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "20271482"
+          }
+        }
+      ]
+    }
+  },
+  "title": "Dataset: Spring- and fall-flowering species show diverging phenological responses to climate in the Southeast USA",
+  "links": {
+    "self": "https://zenodo.org/api/records/20271483",
+    "self_html": "https://zenodo.org/records/20271483",
+    "preview_html": "https://zenodo.org/records/20271483?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.20271483",
+    "self_doi": "https://doi.org/10.5281/zenodo.20271483",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.20271483",
+    "reserve_doi": "https://zenodo.org/api/records/20271483/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/20271482",
+    "parent_html": "https://zenodo.org/records/20271482",
+    "parent_doi": "https://doi.org/10.5281/zenodo.20271482",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.20271482",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:20271483/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:20271483/sequence/default",
+    "files": "https://zenodo.org/api/records/20271483/files",
+    "media_files": "https://zenodo.org/api/records/20271483/media-files",
+    "archive": "https://zenodo.org/api/records/20271483/files-archive",
+    "archive_media": "https://zenodo.org/api/records/20271483/media-files-archive",
+    "latest": "https://zenodo.org/api/records/20271483/versions/latest",
+    "latest_html": "https://zenodo.org/records/20271483/latest",
+    "versions": "https://zenodo.org/api/records/20271483/versions",
+    "draft": "https://zenodo.org/api/records/20271483/draft",
+    "access_links": "https://zenodo.org/api/records/20271483/access/links",
+    "access_grants": "https://zenodo.org/api/records/20271483/access/grants",
+    "access_users": "https://zenodo.org/api/records/20271483/access/users",
+    "access_request": "https://zenodo.org/api/records/20271483/access/request",
+    "access": "https://zenodo.org/api/records/20271483/access",
+    "communities": "https://zenodo.org/api/records/20271483/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/20271483/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/20271483/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/20271483/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/20271483/quota-increase",
+    "requests": "https://zenodo.org/api/records/20271483/requests"
+  },
+  "updated": "2026-05-18T13:30:29.004220+00:00",
+  "recid": "20271483",
+  "revision": 4,
+  "files": [
+    {
+      "id": "2b430837-6153-49f5-80e5-7f74d23d8e02",
+      "key": "AsteraceaePhenologyDataset_Pearson.csv",
+      "size": 5664833,
+      "checksum": "md5:d71de0e72104bcaf01edd28447aca37a",
+      "links": {
+        "self": "https://zenodo.org/api/records/20271483/files/AsteraceaePhenologyDataset_Pearson.csv/content"
+      }
+    }
+  ],
+  "swh": null,
+  "owners": [
+    {
+      "id": "164647"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 0,
+    "unique_downloads": 0,
+    "views": 0,
+    "unique_views": 0,
+    "version_downloads": 0,
+    "version_unique_downloads": 0,
+    "version_unique_views": 0,
+    "version_views": 0
+  },
+  "state": "done",
+  "submitted": true
+}

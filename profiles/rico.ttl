@@ -1,0 +1,151 @@
+@prefix rico:  <https://w3id.org/riap/ontology/rico/> .
+@prefix owl:   <http://www.w3.org/2002/07/owl#> .
+@prefix rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:   <http://www.w3.org/2001/XMLSchema#> .
+@prefix dcat:  <http://www.w3.org/ns/dcat#> .
+@prefix dct:   <http://purl.org/dc/terms/> .
+@prefix prov:  <http://www.w3.org/ns/prov#> .
+@prefix foaf:  <http://xmlns.com/foaf/0.1/> .
+@prefix skos:  <http://www.w3.org/2004/02/skos/core#> .
+
+# =============================================================================
+# Ontology Declaration
+# =============================================================================
+
+rico: a owl:Ontology ;
+    owl:versionInfo "1.0.0" ;
+    dct:title "Research Infrastructure Core Ontology (RICo)"@en ;
+    dct:description "A lightweight ontology for describing research activities, infrastructure, and dataset lifecycle stages. Extends DCAT v3, PROV-O, and FOAF without DUL/DOLCE dependencies."@en ;
+    dct:created "2026-05-18"^^xsd:date ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:creator [
+        a foaf:Person ;
+        foaf:name "Nikolai Kalinin"
+    ] , [
+        a foaf:Person ;
+        foaf:name "Nikolay Skvortsov"
+    ] ;
+    owl:imports <http://www.w3.org/ns/dcat#> ,
+                <http://www.w3.org/ns/prov#> ,
+                <http://xmlns.com/foaf/0.1/> .
+
+# =============================================================================
+# Core Classes — Research Activities (from RIO)
+# =============================================================================
+
+rico:ResearchActivity a owl:Class ;
+    rdfs:subClassOf prov:Activity ;
+    rdfs:label "Research Activity"@en ;
+    rdfs:comment "A research process such as an experiment, observation, or simulation."@en .
+
+rico:Experiment a owl:Class ;
+    rdfs:subClassOf rico:ResearchActivity ;
+    rdfs:label "Experiment"@en ;
+    rdfs:comment "A controlled experiment designed to test a hypothesis under specific conditions."@en .
+
+rico:Observation a owl:Class ;
+    rdfs:subClassOf rico:ResearchActivity ;
+    rdfs:label "Observation"@en ;
+    rdfs:comment "A passive observation or monitoring activity that records phenomena without intervention."@en .
+
+rico:Simulation a owl:Class ;
+    rdfs:subClassOf rico:ResearchActivity ;
+    rdfs:label "Simulation"@en ;
+    rdfs:comment "A computational simulation that models a system or process."@en .
+
+# =============================================================================
+# CERIF-Inspired Classes (filling DCAT gaps)
+# =============================================================================
+
+rico:Project a owl:Class ;
+    rdfs:subClassOf prov:Activity ;
+    rdfs:label "Project"@en ;
+    rdfs:comment "A research project with associated funding, timeline, and participants."@en .
+
+rico:Equipment a owl:Class ;
+    rdfs:subClassOf prov:Entity ;
+    rdfs:label "Equipment"@en ;
+    rdfs:comment "A research instrument or apparatus used in research activities."@en .
+
+rico:Facility a owl:Class ;
+    rdfs:subClassOf prov:Entity ;
+    rdfs:label "Facility"@en ;
+    rdfs:comment "A physical research infrastructure such as a laboratory, observatory, or data centre."@en .
+
+# =============================================================================
+# Dataset Subclasses — Community Tier Typing
+# =============================================================================
+
+rico:ExperimentalDataset a owl:Class ;
+    rdfs:subClassOf dcat:Dataset ;
+    rdfs:label "Experimental Dataset"@en ;
+    rdfs:comment "A dataset produced by a controlled experiment."@en .
+
+rico:ObservationalDataset a owl:Class ;
+    rdfs:subClassOf dcat:Dataset ;
+    rdfs:label "Observational Dataset"@en ;
+    rdfs:comment "A dataset produced by passive observation or monitoring."@en .
+
+rico:SimulationDataset a owl:Class ;
+    rdfs:subClassOf dcat:Dataset ;
+    rdfs:label "Simulation Dataset"@en ;
+    rdfs:comment "A dataset produced by a computational simulation."@en .
+
+# =============================================================================
+# OIL-E-Inspired Vocabulary — Data Lifecycle
+# =============================================================================
+
+rico:DataLifecycleStage a owl:Class ;
+    rdfs:label "Data Lifecycle Stage"@en ;
+    rdfs:comment "A stage in the lifecycle of a dataset (e.g., acquisition, curation, processing, publishing)."@en .
+
+rico:dataLifecycleStage a owl:ObjectProperty ;
+    rdfs:label "data lifecycle stage"@en ;
+    rdfs:comment "Links a dataset to its current stage in the data lifecycle."@en ;
+    rdfs:domain dcat:Dataset ;
+    rdfs:range rico:DataLifecycleStage .
+
+rico:Acquisition a rico:DataLifecycleStage ;
+    rdfs:label "Acquisition"@en ;
+    rdfs:comment "The stage at which data is initially collected or generated."@en .
+
+rico:Processing a rico:DataLifecycleStage ;
+    rdfs:label "Processing"@en ;
+    rdfs:comment "The stage at which raw data is transformed, cleaned, or analysed."@en .
+
+rico:Curation a rico:DataLifecycleStage ;
+    rdfs:label "Curation"@en ;
+    rdfs:comment "The stage at which data is reviewed, annotated, and prepared for long-term preservation."@en .
+
+rico:Publishing a rico:DataLifecycleStage ;
+    rdfs:label "Publishing"@en ;
+    rdfs:comment "The stage at which data is made publicly available."@en .
+
+# =============================================================================
+# Key Properties
+# =============================================================================
+
+rico:usesEquipment a owl:ObjectProperty ;
+    rdfs:label "uses equipment"@en ;
+    rdfs:comment "Relates a research activity to the equipment or instrument it uses."@en ;
+    rdfs:domain rico:ResearchActivity ;
+    rdfs:range rico:Equipment .
+
+rico:conductedAt a owl:ObjectProperty ;
+    rdfs:label "conducted at"@en ;
+    rdfs:comment "Relates a research activity to the facility where it is conducted."@en ;
+    rdfs:domain rico:ResearchActivity ;
+    rdfs:range rico:Facility .
+
+rico:hasFunding a owl:ObjectProperty ;
+    rdfs:label "has funding"@en ;
+    rdfs:comment "Relates a project to its funding source or grant record."@en ;
+    rdfs:domain rico:Project ;
+    rdfs:range rdfs:Resource .
+
+rico:hasEthicalApproval a owl:ObjectProperty ;
+    rdfs:label "has ethical approval"@en ;
+    rdfs:comment "Relates a dataset to a record of ethical or regulatory approval."@en ;
+    rdfs:domain dcat:Dataset ;
+    rdfs:range rdfs:Resource .

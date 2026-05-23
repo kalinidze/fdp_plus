@@ -1,0 +1,131 @@
+{
+  "created": "2026-05-18T10:14:00.641850+00:00",
+  "modified": "2026-05-18T10:14:01.061881+00:00",
+  "id": 20268842,
+  "conceptrecid": "20268841",
+  "doi": "10.5281/zenodo.20268842",
+  "conceptdoi": "10.5281/zenodo.20268841",
+  "doi_url": "https://doi.org/10.5281/zenodo.20268842",
+  "metadata": {
+    "title": "\"PATHOPHYSIOLOGICAL SYNDROMES AND CRITICAL COMPLICATIONS OF COEXISTING DIABETIC NEPHROPATHY AND ACUTE HEMORRHAGE\"",
+    "doi": "10.5281/zenodo.20268842",
+    "publication_date": "2026-05-18",
+    "description": "<h2>Diabetic nephropathy (DN), or diabetic kidney disease (DKD), remains the leading cause of end-stage renal disease (ESRD) globally, characterized by progressive glomerular and tubulointerstitial deterioration. When acute hemorrhage occurs on this compromised premorbid background, it triggers an abrupt, severe disruption of systemic and renal hemodynamics. This paper reviews the synergistic complications that arise when diabetic nephropathy and acute blood loss coexist. We analyze the failure of renal autoregulation, the acceleration of acute-on-chronic kidney injury (AKI-on-CKD), the exacerbation of the cardiorenal anemia syndrome (CRAS), and the profound bone marrow hematopoietic dysfunction driven by hypercatecholaminemia and hepcidin-mediated iron restriction. Furthermore, we outline clinical phenotypes (gastrointestinal, intracerebral, and retinal hemorrhages), evidence-based emergency resuscitation protocols, and critical medication stewardship guidelines to optimize survival outcomes in this high-risk patient population.</h2>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Kurbonov Khayitjon Shavkat o`g`li",
+        "affiliation": null
+      }
+    ],
+    "references": [
+      "1.Cleveland Clinic. Diabetes-Related Nephropathy: Staging, Pathophysiology and Clinical Manifestations. Cleveland Clinic Diseases & Conditions. Updated January 5, 2026.",
+      "2.StatPearls. Pathological Features of Diabetic Kidney Disease (DKD) and Early Tubulointerstitial Biomarkers (NGAL, KIM-1). StatPearls Publishing, 2025.",
+      "3.Praxis Medical Insights. Management of Severe Anemia in CKD: Minimizing Allosensitization in Potential Transplant Candidates. Praxis Medical Insights: Practical Summaries of Clinical Guidelines, 2025.",
+      "4.National Center for Biotechnology Information (NCBI). Acute Kidney Injury and Chronic Kidney Disease as an Interconnected Syndrome. PMC9720902, 2024.",
+      "5.Thakar S, et al. Acute Kidney Injury on Chronic Kidney Disease in Diabetic Patients: Prognostic Outcomes and Risks of ESRD. PMC9720902, 2024."
+    ],
+    "language": "eng",
+    "resource_type": {
+      "title": "Dataset",
+      "type": "dataset"
+    },
+    "journal": {
+      "issue": "05",
+      "pages": "615-619",
+      "title": "BG Pulse Journal USA",
+      "volume": "2"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "20268841"
+          }
+        }
+      ]
+    }
+  },
+  "title": "\"PATHOPHYSIOLOGICAL SYNDROMES AND CRITICAL COMPLICATIONS OF COEXISTING DIABETIC NEPHROPATHY AND ACUTE HEMORRHAGE\"",
+  "links": {
+    "self": "https://zenodo.org/api/records/20268842",
+    "self_html": "https://zenodo.org/records/20268842",
+    "preview_html": "https://zenodo.org/records/20268842?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.20268842",
+    "self_doi": "https://doi.org/10.5281/zenodo.20268842",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.20268842",
+    "reserve_doi": "https://zenodo.org/api/records/20268842/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/20268841",
+    "parent_html": "https://zenodo.org/records/20268841",
+    "parent_doi": "https://doi.org/10.5281/zenodo.20268841",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.20268841",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:20268842/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:20268842/sequence/default",
+    "files": "https://zenodo.org/api/records/20268842/files",
+    "media_files": "https://zenodo.org/api/records/20268842/media-files",
+    "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:20268842:615-619.pdf/full/%5E10,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:20268842:615-619.pdf/full/%5E50,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:20268842:615-619.pdf/full/%5E100,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:20268842:615-619.pdf/full/%5E250,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:20268842:615-619.pdf/full/%5E750,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:20268842:615-619.pdf/full/%5E1200,/0/default.jpg"
+    },
+    "archive": "https://zenodo.org/api/records/20268842/files-archive",
+    "archive_media": "https://zenodo.org/api/records/20268842/media-files-archive",
+    "latest": "https://zenodo.org/api/records/20268842/versions/latest",
+    "latest_html": "https://zenodo.org/records/20268842/latest",
+    "versions": "https://zenodo.org/api/records/20268842/versions",
+    "draft": "https://zenodo.org/api/records/20268842/draft",
+    "access_links": "https://zenodo.org/api/records/20268842/access/links",
+    "access_grants": "https://zenodo.org/api/records/20268842/access/grants",
+    "access_users": "https://zenodo.org/api/records/20268842/access/users",
+    "access_request": "https://zenodo.org/api/records/20268842/access/request",
+    "access": "https://zenodo.org/api/records/20268842/access",
+    "communities": "https://zenodo.org/api/records/20268842/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/20268842/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/20268842/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/20268842/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/20268842/quota-increase",
+    "requests": "https://zenodo.org/api/records/20268842/requests"
+  },
+  "updated": "2026-05-18T10:14:01.061881+00:00",
+  "recid": "20268842",
+  "revision": 4,
+  "files": [
+    {
+      "id": "644371cd-47c6-4744-af91-7ab2378c148e",
+      "key": "615-619.pdf",
+      "size": 272324,
+      "checksum": "md5:daca66cc26d8451f13fdbe7639c4fccb",
+      "links": {
+        "self": "https://zenodo.org/api/records/20268842/files/615-619.pdf/content"
+      }
+    }
+  ],
+  "swh": null,
+  "owners": [
+    {
+      "id": "488486"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 0,
+    "unique_downloads": 0,
+    "views": 0,
+    "unique_views": 0,
+    "version_downloads": 0,
+    "version_unique_downloads": 0,
+    "version_unique_views": 0,
+    "version_views": 0
+  },
+  "state": "done",
+  "submitted": true
+}

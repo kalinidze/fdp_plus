@@ -1,0 +1,114 @@
+##############################################################################
+# RI-AP Community Shapes: Earth & Environmental Science
+# Tier: Community (MAY pass, domain-specific constraints)
+# Severity: sh:Info
+# Extends: ri-ap-core + ri-ap-extended
+#
+# Demonstrates how domain communities can add constraints on top of RI-AP
+# without modifying the Core or Extended shapes.
+#
+# Relevant vocabularies:
+#   - ENVO (Environment Ontology): https://github.com/EnvironmentOntology/envo
+#   - SWEET (Semantic Web for Earth/Env. Technology): https://sweetontology.net
+#   - CF Conventions: http://cfconventions.org/
+#   - EPOS-DCAT-AP v3: https://epos-eu.github.io/EPOS-DCAT-AP/v3/
+##############################################################################
+
+@prefix sh:      <http://www.w3.org/ns/shacl#> .
+@prefix dcat:    <http://www.w3.org/ns/dcat#> .
+@prefix dct:     <http://purl.org/dc/terms/> .
+@prefix foaf:    <http://xmlns.com/foaf/0.1/> .
+@prefix prov:    <http://www.w3.org/ns/prov#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix locn:    <http://www.w3.org/ns/locn#> .
+@prefix ri-shce: <https://w3id.org/riap/shapes/community/earth/> .
+
+##############################################################################
+# Earth Science Dataset — requires spatial and temporal coverage
+##############################################################################
+
+ri-shce:EarthDatasetShape a sh:NodeShape ;
+    sh:targetClass dcat:Dataset ;
+    rdfs:label "RI-AP Community (Earth): Dataset"@en ;
+    rdfs:comment """Earth science datasets SHOULD have spatial and temporal
+        coverage, observation type, and instrument information."""@en ;
+
+    # Spatial coverage (required for earth science)
+    sh:property [
+        sh:path dct:spatial ;
+        sh:minCount 1 ;
+        sh:name "spatial"@en ;
+        sh:description "Geographic area covered by the dataset. Use GeoJSON, WKT, or a named place URI."@en ;
+        sh:severity sh:Info ;
+        sh:message "Earth science datasets should specify spatial coverage."@en ;
+    ] ;
+
+    # Temporal coverage (required for earth science)
+    sh:property [
+        sh:path dct:temporal ;
+        sh:minCount 1 ;
+        sh:name "temporal"@en ;
+        sh:description "Time period covered by the dataset."@en ;
+        sh:severity sh:Info ;
+        sh:message "Earth science datasets should specify temporal coverage."@en ;
+    ] ;
+
+    # Accrual periodicity (observation frequency)
+    sh:property [
+        sh:path dct:accrualPeriodicity ;
+        sh:maxCount 1 ;
+        sh:nodeKind sh:IRI ;
+        sh:name "accrualPeriodicity"@en ;
+        sh:description "Frequency of data collection (e.g., daily, hourly, continuous)."@en ;
+        sh:severity sh:Info ;
+    ] ;
+
+    # ConformsTo — data standard (e.g., CF Conventions, NetCDF, WCS)
+    sh:property [
+        sh:path dct:conformsTo ;
+        sh:minCount 1 ;
+        sh:nodeKind sh:IRI ;
+        sh:name "conformsTo"@en ;
+        sh:description "Data standard or convention (e.g., CF Conventions, ISO 19115)."@en ;
+        sh:severity sh:Info ;
+        sh:message "Earth science datasets should declare the data standard they conform to."@en ;
+    ] ;
+
+    # Provenance — which activity generated this
+    sh:property [
+        sh:path prov:wasGeneratedBy ;
+        sh:minCount 1 ;
+        sh:name "wasGeneratedBy"@en ;
+        sh:description "The observation campaign or experiment that produced this dataset."@en ;
+        sh:severity sh:Info ;
+        sh:message "Earth science datasets should link to the generating activity (observation, experiment)."@en ;
+    ] ;
+
+    # Spatial resolution (from GeoDCAT-AP)
+    sh:property [
+        sh:path dcat:spatialResolutionInMeters ;
+        sh:maxCount 1 ;
+        sh:datatype xsd:decimal ;
+        sh:name "spatialResolutionInMeters"@en ;
+        sh:description "Spatial resolution of the dataset in meters (from GeoDCAT-AP)."@en ;
+        sh:severity sh:Info ;
+    ] .
+
+##############################################################################
+# Earth Science Distribution — NetCDF, HDF5, GeoTIFF preferred
+##############################################################################
+
+ri-shce:EarthDistributionShape a sh:NodeShape ;
+    sh:targetClass dcat:Distribution ;
+    rdfs:label "RI-AP Community (Earth): Distribution"@en ;
+
+    # Media type should be specified
+    sh:property [
+        sh:path dcat:mediaType ;
+        sh:minCount 1 ;
+        sh:nodeKind sh:IRI ;
+        sh:name "mediaType"@en ;
+        sh:description "IANA media type. Prefer application/x-netcdf, application/x-hdf5, image/tiff for earth science."@en ;
+        sh:severity sh:Info ;
+    ] .

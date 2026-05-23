@@ -1,0 +1,118 @@
+{
+  "created": "2026-05-15T13:34:02.495832+00:00",
+  "modified": "2026-05-15T13:57:56.869124+00:00",
+  "id": 20206101,
+  "conceptrecid": "20206100",
+  "doi": "10.5281/zenodo.20206101",
+  "conceptdoi": "10.5281/zenodo.20206100",
+  "doi_url": "https://doi.org/10.5281/zenodo.20206101",
+  "metadata": {
+    "title": "Simulation results of seismic wave propagation in Chugoku-Shikoku region, southerstern Japan",
+    "doi": "10.5281/zenodo.20206101",
+    "publication_date": "2026-05-15",
+    "description": "<p>The simulation data for Takemura &amp; Emoto (2026)</p>\n<p>Descriptions of Events and Models are listed in Takemura &amp; Emoto (2026)</p>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Takemura, Shunsuke",
+        "affiliation": "Earthquake Research Institute, the University of Tokyo",
+        "orcid": "0000-0002-7511-3443"
+      }
+    ],
+    "contributors": [
+      {
+        "name": "Emoto, Kentaro",
+        "affiliation": "Institute of Seismology and Volcanology, Kyushu University",
+        "type": "ResearchGroup",
+        "orcid": "0000-0002-4934-6171"
+      }
+    ],
+    "resource_type": {
+      "title": "Dataset",
+      "type": "dataset"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "20206100"
+          }
+        }
+      ]
+    }
+  },
+  "title": "Simulation results of seismic wave propagation in Chugoku-Shikoku region, southerstern Japan",
+  "links": {
+    "self": "https://zenodo.org/api/records/20206101",
+    "self_html": "https://zenodo.org/records/20206101",
+    "preview_html": "https://zenodo.org/records/20206101?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.20206101",
+    "self_doi": "https://doi.org/10.5281/zenodo.20206101",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.20206101",
+    "reserve_doi": "https://zenodo.org/api/records/20206101/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/20206100",
+    "parent_html": "https://zenodo.org/records/20206100",
+    "parent_doi": "https://doi.org/10.5281/zenodo.20206100",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.20206100",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:20206101/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:20206101/sequence/default",
+    "files": "https://zenodo.org/api/records/20206101/files",
+    "media_files": "https://zenodo.org/api/records/20206101/media-files",
+    "archive": "https://zenodo.org/api/records/20206101/files-archive",
+    "archive_media": "https://zenodo.org/api/records/20206101/media-files-archive",
+    "latest": "https://zenodo.org/api/records/20206101/versions/latest",
+    "latest_html": "https://zenodo.org/records/20206101/latest",
+    "versions": "https://zenodo.org/api/records/20206101/versions",
+    "draft": "https://zenodo.org/api/records/20206101/draft",
+    "access_links": "https://zenodo.org/api/records/20206101/access/links",
+    "access_grants": "https://zenodo.org/api/records/20206101/access/grants",
+    "access_users": "https://zenodo.org/api/records/20206101/access/users",
+    "access_request": "https://zenodo.org/api/records/20206101/access/request",
+    "access": "https://zenodo.org/api/records/20206101/access",
+    "communities": "https://zenodo.org/api/records/20206101/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/20206101/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/20206101/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/20206101/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/20206101/quota-increase",
+    "requests": "https://zenodo.org/api/records/20206101/requests"
+  },
+  "updated": "2026-05-15T13:57:56.869124+00:00",
+  "recid": "20206101",
+  "revision": 6,
+  "files": [
+    {
+      "id": "cfb047aa-f68a-42fc-a43c-dedc6f958b2f",
+      "key": "Simudata.tar.gz",
+      "size": 822491927,
+      "checksum": "md5:de3a97150ed755e40376c2819e749158",
+      "links": {
+        "self": "https://zenodo.org/api/records/20206101/files/Simudata.tar.gz/content"
+      }
+    }
+  ],
+  "swh": null,
+  "owners": [
+    {
+      "id": "36942"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 0,
+    "unique_downloads": 0,
+    "views": 0,
+    "unique_views": 0,
+    "version_downloads": 0,
+    "version_unique_downloads": 0,
+    "version_unique_views": 0,
+    "version_views": 0
+  },
+  "state": "done",
+  "submitted": true
+}

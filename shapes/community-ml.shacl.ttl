@@ -1,0 +1,120 @@
+##############################################################################
+# RI-AP Community Shapes: Machine Learning
+# Tier: Community (MAY pass, domain-specific constraints)
+# Severity: sh:Info
+# Extends: ri-ap-core + ri-ap-extended
+#
+# Demonstrates domain-specific constraints for ML/AI datasets and models.
+# Inspired by MLDCAT-AP (SEMICeu, 2024) and ML Schema (mls:).
+#
+# Relevant vocabularies:
+#   - MLDCAT-AP: https://semiceu.github.io/MLDCAT-AP/
+#   - ML Schema: http://www.w3.org/ns/mls#
+#   - FAIR4ML: https://fair4ml.github.io/
+##############################################################################
+
+@prefix sh:      <http://www.w3.org/ns/shacl#> .
+@prefix dcat:    <http://www.w3.org/ns/dcat#> .
+@prefix dct:     <http://purl.org/dc/terms/> .
+@prefix prov:    <http://www.w3.org/ns/prov#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix ri-shcm: <https://w3id.org/riap/shapes/community/ml/> .
+
+##############################################################################
+# ML Dataset — requires task type, algorithm, and evaluation info
+##############################################################################
+
+ri-shcm:MLDatasetShape a sh:NodeShape ;
+    sh:targetClass dcat:Dataset ;
+    rdfs:label "RI-AP Community (ML): Dataset"@en ;
+    rdfs:comment """Machine learning datasets SHOULD declare the ML task type,
+        algorithm or model used, conformance to ML standards, and provenance
+        of training/evaluation. Aligned with MLDCAT-AP patterns."""@en ;
+
+    # ML task type (classification, regression, NLP, etc.)
+    sh:property [
+        sh:path dct:type ;
+        sh:minCount 1 ;
+        sh:nodeKind sh:IRI ;
+        sh:name "type"@en ;
+        sh:description "ML task type (e.g., classification, regression, generation). Use a controlled vocabulary or MLDCAT-AP task taxonomy."@en ;
+        sh:severity sh:Info ;
+        sh:message "ML datasets should declare the task type."@en ;
+    ] ;
+
+    # Conforms to — ML standard or benchmark
+    sh:property [
+        sh:path dct:conformsTo ;
+        sh:minCount 1 ;
+        sh:nodeKind sh:IRI ;
+        sh:name "conformsTo"@en ;
+        sh:description "ML standard, benchmark suite, or data format specification (e.g., HuggingFace Datasets, MLCommons Croissant)."@en ;
+        sh:severity sh:Info ;
+        sh:message "ML datasets should declare the standard or benchmark they conform to."@en ;
+    ] ;
+
+    # Provenance — training/evaluation pipeline
+    sh:property [
+        sh:path prov:wasGeneratedBy ;
+        sh:minCount 1 ;
+        sh:name "wasGeneratedBy"@en ;
+        sh:description "The ML training run, evaluation pipeline, or data curation process."@en ;
+        sh:severity sh:Info ;
+        sh:message "ML datasets should link to the generating pipeline or experiment."@en ;
+    ] ;
+
+    # Temporal coverage (data collection period)
+    sh:property [
+        sh:path dct:temporal ;
+        sh:name "temporal"@en ;
+        sh:description "Time period covered by the training/evaluation data."@en ;
+        sh:severity sh:Info ;
+    ] ;
+
+    # Access rights (important for model weights and training data)
+    sh:property [
+        sh:path dct:accessRights ;
+        sh:minCount 1 ;
+        sh:nodeKind sh:IRI ;
+        sh:name "accessRights"@en ;
+        sh:description "Access restrictions for training data and model weights."@en ;
+        sh:severity sh:Info ;
+        sh:message "ML datasets should declare access restrictions."@en ;
+    ] .
+
+##############################################################################
+# ML Distribution — format and size matter for reproducibility
+##############################################################################
+
+ri-shcm:MLDistributionShape a sh:NodeShape ;
+    sh:targetClass dcat:Distribution ;
+    rdfs:label "RI-AP Community (ML): Distribution"@en ;
+
+    # Media type should be specified (Parquet, CSV, SafeTensors, etc.)
+    sh:property [
+        sh:path dcat:mediaType ;
+        sh:minCount 1 ;
+        sh:nodeKind sh:IRI ;
+        sh:name "mediaType"@en ;
+        sh:description "IANA media type. ML datasets often use application/x-parquet, text/csv, application/x-safetensors."@en ;
+        sh:severity sh:Info ;
+    ] ;
+
+    # Byte size (important for ML — large datasets need size info)
+    sh:property [
+        sh:path dcat:byteSize ;
+        sh:minCount 1 ;
+        sh:datatype xsd:nonNegativeInteger ;
+        sh:name "byteSize"@en ;
+        sh:description "File size in bytes. Critical for ML datasets which can be very large."@en ;
+        sh:severity sh:Info ;
+    ] ;
+
+    # Checksum (reproducibility)
+    sh:property [
+        sh:path <http://spdx.org/rdf/terms#checksum> ;
+        sh:name "checksum"@en ;
+        sh:description "A checksum for integrity verification and reproducibility."@en ;
+        sh:severity sh:Info ;
+    ] .

@@ -1,0 +1,145 @@
+{
+  "id": "10.5281/zenodo.20261417",
+  "type": "dois",
+  "attributes": {
+    "doi": "10.5281/zenodo.20261417",
+    "identifiers": [
+      {
+        "identifier": "oai:zenodo.org:20261417",
+        "identifierType": "oai"
+      }
+    ],
+    "creators": [
+      {
+        "name": "Halifeoğlu, F. Meral",
+        "nameType": "Personal",
+        "givenName": "F. Meral",
+        "familyName": "Halifeoğlu",
+        "affiliation": [
+          "Dicle University, Department of Civil Engineering, Türkiye"
+        ],
+        "nameIdentifiers": []
+      },
+      {
+        "name": "Bayraktar, Alemdar",
+        "nameType": "Personal",
+        "givenName": "Alemdar",
+        "familyName": "Bayraktar",
+        "affiliation": [
+          "Karadeniz Technical University, Department of Civil Engineering, Türkiye"
+        ],
+        "nameIdentifiers": []
+      },
+      {
+        "name": "Hökelekli, Emin",
+        "nameType": "Personal",
+        "givenName": "Emin",
+        "familyName": "Hökelekli",
+        "affiliation": [
+          "Bartin University, Department of Civil Engineering, Türkiye"
+        ],
+        "nameIdentifiers": []
+      }
+    ],
+    "titles": [
+      {
+        "title": "Energy-based seismic damage assessment dataset for masonry arches supported by stone pillars in earthen-roofed churches under pulse-like ground motions"
+      }
+    ],
+    "publisher": "Zenodo",
+    "container": {},
+    "publicationYear": 2026,
+    "subjects": [
+      {
+        "subject": "Earthen-roofed masonry churches"
+      },
+      {
+        "subject": "masonry arches"
+      },
+      {
+        "subject": "stone pillars"
+      },
+      {
+        "subject": "energy-based seismic assessment"
+      },
+      {
+        "subject": "pulse-like ground motions"
+      },
+      {
+        "subject": "heritage structures"
+      }
+    ],
+    "contributors": [],
+    "dates": [
+      {
+        "date": "2026-05-17",
+        "dateType": "Issued"
+      }
+    ],
+    "language": "en",
+    "types": {
+      "ris": "DATA",
+      "bibtex": "misc",
+      "citeproc": "dataset",
+      "schemaOrg": "Dataset",
+      "resourceType": "",
+      "resourceTypeGeneral": "Dataset"
+    },
+    "relatedIdentifiers": [
+      {
+        "relationType": "IsVersionOf",
+        "relatedIdentifier": "10.5281/zenodo.20261416",
+        "relatedIdentifierType": "DOI"
+      }
+    ],
+    "relatedItems": [],
+    "sizes": [],
+    "formats": [],
+    "version": "1.0",
+    "rightsList": [
+      {
+        "rights": "Creative Commons Attribution 4.0 International",
+        "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+        "schemeUri": "https://spdx.org/licenses/",
+        "rightsIdentifier": "cc-by-4.0",
+        "rightsIdentifierScheme": "SPDX"
+      }
+    ],
+    "descriptions": [
+      {
+        "description": "This dataset presents numerical simulation data and finite element models developed for the energy-based seismic damage assessment of earthen-roofed masonry churches with masonry arches supported by slender stone pillars subjected to pulse-like near-fault ground motions. A three-dimensional finite element model of the Surp Sargis Church was developed using the Concrete Damage Plasticity (CDP) model implemented in Abaqus Version 14. Nonlinear time-history analyses were performed using selected velocity pulse-like ground motion records from the 2023 Kahramanmaraş earthquake sequence (M7.7). The dataset includes Abaqus input files (.inp), displacement, stress, strain, energy, and damage-related response parameters, together with supplementary figures and tables used for visualization and interpretation of the structural behavior. The results indicate that short-duration velocity pulses significantly amplify nonlinear response, energy dissipation, drift demands, and tensile damage evolution in historic masonry structural systems.",
+        "descriptionType": "Abstract"
+      }
+    ],
+    "geoLocations": [],
+    "fundingReferences": [],
+    "url": "https://zenodo.org/doi/10.5281/zenodo.20261417",
+    "contentUrl": null,
+    "metadataVersion": 0,
+    "schemaVersion": "http://datacite.org/schema/kernel-4",
+    "source": "api",
+    "isActive": true,
+    "state": "findable",
+    "reason": null,
+    "viewCount": 0,
+    "downloadCount": 0,
+    "referenceCount": 0,
+    "citationCount": 0,
+    "partCount": 0,
+    "partOfCount": 0,
+    "versionCount": 0,
+    "versionOfCount": 1,
+    "created": "2026-05-17T19:59:16Z",
+    "registered": "2026-05-17T19:59:16Z",
+    "published": null,
+    "updated": "2026-05-17T20:55:19Z"
+  },
+  "relationships": {
+    "client": {
+      "data": {
+        "id": "cern.zenodo",
+        "type": "clients"
+      }
+    }
+  }
+}
