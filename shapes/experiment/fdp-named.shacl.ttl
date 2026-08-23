@@ -1,0 +1,226 @@
+##############################################################################
+# RI-AP FDP Compatibility Layer — NAMED edition for the short-scope experiment
+# Version: 1.0.0-exp
+#
+# Semantics are equivalent to shapes/ri-ap-fdp.shacl.ttl v1.0.0 (all
+# constraints keep sh:Warning severity), with one structural change required
+# by the experiment RFC: every property shape has a stable IRI and a
+# ri-shv:constraintId; anonymous property shapes are forbidden. Validation
+# result pairs (sh:sourceShape, sh:sourceConstraintComponent) are therefore
+# addressable and stable across runs.
+##############################################################################
+
+@prefix sh:      <http://www.w3.org/ns/shacl#> .
+@prefix dcat:    <http://www.w3.org/ns/dcat#> .
+@prefix dct:     <http://purl.org/dc/terms/> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix fdp-o:   <https://w3id.org/fdp/fdp-o#> .
+@prefix ri-shf:  <https://w3id.org/riap/shapes/fdp/> .
+@prefix ri-shv:  <https://w3id.org/riap/shapes/vocab/> .
+
+##############################################################################
+# FDP Root Shape
+##############################################################################
+
+ri-shf:FDPShape a sh:NodeShape ;
+    sh:targetClass fdp-o:FAIRDataPoint ;
+    rdfs:label "RI-AP FDP: FAIR Data Point"@en ;
+    sh:property ri-shf:FDP-title ,
+                ri-shf:FDP-publisher ,
+                ri-shf:FDP-endpointURL ,
+                ri-shf:FDP-metadataCatalog ,
+                ri-shf:FDP-metadataIdentifier ,
+                ri-shf:FDP-metadataIssued ,
+                ri-shf:FDP-metadataModified .
+
+ri-shf:FDP-title a sh:PropertyShape ;
+    ri-shv:constraintId "fdp-root-title-v1" ;
+    sh:path dct:title ;
+    sh:minCount 1 ;
+    sh:nodeKind sh:Literal ;
+    sh:name "title"@en ;
+    sh:severity sh:Warning .
+
+ri-shf:FDP-publisher a sh:PropertyShape ;
+    ri-shv:constraintId "fdp-root-publisher-v1" ;
+    sh:path dct:publisher ;
+    sh:minCount 1 ;
+    sh:nodeKind sh:BlankNodeOrIRI ;
+    sh:name "publisher"@en ;
+    sh:severity sh:Warning .
+
+ri-shf:FDP-endpointURL a sh:PropertyShape ;
+    ri-shv:constraintId "fdp-root-endpointurl-v1" ;
+    sh:path dcat:endpointURL ;
+    sh:minCount 1 ;
+    sh:nodeKind sh:IRI ;
+    sh:name "endpoint URL"@en ;
+    sh:severity sh:Warning .
+
+ri-shf:FDP-metadataCatalog a sh:PropertyShape ;
+    ri-shv:constraintId "fdp-root-metadatacatalog-v1" ;
+    sh:path fdp-o:metadataCatalog ;
+    sh:minCount 1 ;
+    sh:nodeKind sh:IRI ;
+    sh:name "metadata catalog"@en ;
+    sh:severity sh:Warning .
+
+ri-shf:FDP-metadataIdentifier a sh:PropertyShape ;
+    ri-shv:constraintId "fdp-root-metadataidentifier-v1" ;
+    sh:path fdp-o:metadataIdentifier ;
+    sh:minCount 1 ;
+    sh:maxCount 1 ;
+    sh:nodeKind sh:IRI ;
+    sh:name "metadata identifier"@en ;
+    sh:severity sh:Warning .
+
+ri-shf:FDP-metadataIssued a sh:PropertyShape ;
+    ri-shv:constraintId "fdp-root-metadataissued-v1" ;
+    sh:path fdp-o:metadataIssued ;
+    sh:minCount 1 ;
+    sh:maxCount 1 ;
+    sh:datatype xsd:dateTime ;
+    sh:name "metadata issued"@en ;
+    sh:severity sh:Warning .
+
+ri-shf:FDP-metadataModified a sh:PropertyShape ;
+    ri-shv:constraintId "fdp-root-metadatamodified-v1" ;
+    sh:path fdp-o:metadataModified ;
+    sh:minCount 1 ;
+    sh:maxCount 1 ;
+    sh:datatype xsd:dateTime ;
+    sh:name "metadata modified"@en ;
+    sh:severity sh:Warning .
+
+##############################################################################
+# Catalog FDP Shape
+##############################################################################
+
+ri-shf:CatalogFDPShape a sh:NodeShape ;
+    sh:targetClass dcat:Catalog ;
+    rdfs:label "RI-AP FDP: Catalog"@en ;
+    sh:property ri-shf:Catalog-metadataIdentifier ,
+                ri-shf:Catalog-metadataIssued ,
+                ri-shf:Catalog-metadataModified ,
+                ri-shf:Catalog-isPartOf .
+
+ri-shf:Catalog-metadataIdentifier a sh:PropertyShape ;
+    ri-shv:constraintId "fdp-catalog-metadataidentifier-v1" ;
+    sh:path fdp-o:metadataIdentifier ;
+    sh:maxCount 1 ;
+    sh:nodeKind sh:IRI ;
+    sh:name "metadata identifier"@en ;
+    sh:severity sh:Warning .
+
+ri-shf:Catalog-metadataIssued a sh:PropertyShape ;
+    ri-shv:constraintId "fdp-catalog-metadataissued-v1" ;
+    sh:path fdp-o:metadataIssued ;
+    sh:maxCount 1 ;
+    sh:datatype xsd:dateTime ;
+    sh:name "metadata issued"@en ;
+    sh:severity sh:Warning .
+
+ri-shf:Catalog-metadataModified a sh:PropertyShape ;
+    ri-shv:constraintId "fdp-catalog-metadatamodified-v1" ;
+    sh:path fdp-o:metadataModified ;
+    sh:maxCount 1 ;
+    sh:datatype xsd:dateTime ;
+    sh:name "metadata modified"@en ;
+    sh:severity sh:Warning .
+
+ri-shf:Catalog-isPartOf a sh:PropertyShape ;
+    ri-shv:constraintId "fdp-catalog-ispartof-v1" ;
+    sh:path dct:isPartOf ;
+    sh:minCount 1 ;
+    sh:nodeKind sh:IRI ;
+    sh:name "is part of"@en ;
+    sh:severity sh:Warning .
+
+##############################################################################
+# Dataset FDP Shape
+##############################################################################
+
+ri-shf:DatasetFDPShape a sh:NodeShape ;
+    sh:targetClass dcat:Dataset ;
+    rdfs:label "RI-AP FDP: Dataset"@en ;
+    sh:property ri-shf:Dataset-metadataIdentifier ,
+                ri-shf:Dataset-metadataIssued ,
+                ri-shf:Dataset-metadataModified ,
+                ri-shf:Dataset-isPartOf .
+
+ri-shf:Dataset-metadataIdentifier a sh:PropertyShape ;
+    ri-shv:constraintId "fdp-dataset-metadataidentifier-v1" ;
+    sh:path fdp-o:metadataIdentifier ;
+    sh:maxCount 1 ;
+    sh:nodeKind sh:IRI ;
+    sh:name "metadata identifier"@en ;
+    sh:severity sh:Warning .
+
+ri-shf:Dataset-metadataIssued a sh:PropertyShape ;
+    ri-shv:constraintId "fdp-dataset-metadataissued-v1" ;
+    sh:path fdp-o:metadataIssued ;
+    sh:maxCount 1 ;
+    sh:datatype xsd:dateTime ;
+    sh:name "metadata issued"@en ;
+    sh:severity sh:Warning .
+
+ri-shf:Dataset-metadataModified a sh:PropertyShape ;
+    ri-shv:constraintId "fdp-dataset-metadatamodified-v1" ;
+    sh:path fdp-o:metadataModified ;
+    sh:maxCount 1 ;
+    sh:datatype xsd:dateTime ;
+    sh:name "metadata modified"@en ;
+    sh:severity sh:Warning .
+
+ri-shf:Dataset-isPartOf a sh:PropertyShape ;
+    ri-shv:constraintId "fdp-dataset-ispartof-v1" ;
+    sh:path dct:isPartOf ;
+    sh:minCount 1 ;
+    sh:nodeKind sh:IRI ;
+    sh:name "is part of"@en ;
+    sh:severity sh:Warning .
+
+##############################################################################
+# Distribution FDP Shape
+##############################################################################
+
+ri-shf:DistributionFDPShape a sh:NodeShape ;
+    sh:targetClass dcat:Distribution ;
+    rdfs:label "RI-AP FDP: Distribution"@en ;
+    sh:property ri-shf:Distribution-metadataIdentifier ,
+                ri-shf:Distribution-metadataIssued ,
+                ri-shf:Distribution-metadataModified ,
+                ri-shf:Distribution-isPartOf .
+
+ri-shf:Distribution-metadataIdentifier a sh:PropertyShape ;
+    ri-shv:constraintId "fdp-distribution-metadataidentifier-v1" ;
+    sh:path fdp-o:metadataIdentifier ;
+    sh:maxCount 1 ;
+    sh:nodeKind sh:IRI ;
+    sh:name "metadata identifier"@en ;
+    sh:severity sh:Warning .
+
+ri-shf:Distribution-metadataIssued a sh:PropertyShape ;
+    ri-shv:constraintId "fdp-distribution-metadataissued-v1" ;
+    sh:path fdp-o:metadataIssued ;
+    sh:maxCount 1 ;
+    sh:datatype xsd:dateTime ;
+    sh:name "metadata issued"@en ;
+    sh:severity sh:Warning .
+
+ri-shf:Distribution-metadataModified a sh:PropertyShape ;
+    ri-shv:constraintId "fdp-distribution-metadatamodified-v1" ;
+    sh:path fdp-o:metadataModified ;
+    sh:maxCount 1 ;
+    sh:datatype xsd:dateTime ;
+    sh:name "metadata modified"@en ;
+    sh:severity sh:Warning .
+
+ri-shf:Distribution-isPartOf a sh:PropertyShape ;
+    ri-shv:constraintId "fdp-distribution-ispartof-v1" ;
+    sh:path dct:isPartOf ;
+    sh:minCount 1 ;
+    sh:nodeKind sh:IRI ;
+    sh:name "is part of"@en ;
+    sh:severity sh:Warning .

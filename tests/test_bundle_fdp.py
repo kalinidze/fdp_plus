@@ -58,7 +58,7 @@ def test_bundle_build_verify_and_tamper(tmp_path):
     for required in ("passports.json", "requirements.txt", "corpus.json",
                      "profiles/ri-ap.ttl", "profiles/rico.ttl",
                      "shapes/experiment/core-named.shacl.ttl",
-                     "shapes/ri-ap-fdp.shacl.ttl"):
+                     "shapes/experiment/fdp-named.shacl.ttl"):
         assert required in keys
 
     # verify passes on the untouched bundle

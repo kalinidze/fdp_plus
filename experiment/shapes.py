@@ -25,11 +25,14 @@ RI_SHV = Namespace("https://w3id.org/riap/shapes/vocab/")
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 CORE_NAMED_PATH = PROJECT_ROOT / "shapes" / "experiment" / "core-named.shacl.ttl"
-FDP_SHAPES_PATH = PROJECT_ROOT / "shapes" / "ri-ap-fdp.shacl.ttl"
+FDP_NAMED_PATH = PROJECT_ROOT / "shapes" / "experiment" / "fdp-named.shacl.ttl"
+FDP_SHAPES_PATH = PROJECT_ROOT / "shapes" / "ri-ap-fdp.shacl.ttl"  # legacy, unused in the frozen set
 
 # Frozen common forms set for B/F comparison (DCAT core + FDP envelope forms).
+# Both files contain only named property shapes with constraintIds, so every
+# validation result pair is addressable and stable across runs.
 # RI-AP/RICo forms run only as the diagnostic branch of `full`.
-COMMON_FORMS = (CORE_NAMED_PATH, FDP_SHAPES_PATH)
+COMMON_FORMS = (CORE_NAMED_PATH, FDP_NAMED_PATH)
 DIAGNOSTIC_FORMS = (
     PROJECT_ROOT / "shapes" / "ri-ap-extended.shacl.ttl",
     PROJECT_ROOT / "shapes" / "community-earth.shacl.ttl",
@@ -77,6 +80,7 @@ class ViolationPair:
     source_constraint_component: str
     focus_node: str
     severity: str
+    result_path: str = ""
 
 
 @dataclass
@@ -106,12 +110,16 @@ def validate(data: Graph, shapes: Graph) -> ValidationOutcome:
         component = report_graph.value(res, SH.sourceConstraintComponent)
         focus = report_graph.value(res, SH.focusNode)
         severity = report_graph.value(res, SH.resultSeverity)
+        path = report_graph.value(res, SH.resultPath)
+        # A complex path serializes as a blank node; keep only stable IRIs.
+        path_s = str(path) if isinstance(path, URIRef) else ""
         results.append(
             ViolationPair(
                 source_shape=str(src_shape),
                 source_constraint_component=str(component),
                 focus_node=str(focus),
                 severity=str(severity),
+                result_path=path_s,
             )
         )
     conforms_core = not any(

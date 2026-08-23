@@ -92,3 +92,18 @@ def test_mutation_fixture_receipt(core_shapes):
 def test_common_forms_parse():
     g = load_shapes(COMMON_FORMS)
     assert len(g) > 0
+
+
+def test_fdp_named_forms_fully_named_and_registered():
+    from experiment.shapes import (
+        COMMON_FORMS, FDP_NAMED_PATH, assert_no_anonymous_property_shapes,
+        constraint_registry, load_shapes,
+    )
+    fdp = load_shapes([FDP_NAMED_PATH])
+    assert_no_anonymous_property_shapes(fdp)
+    # the whole frozen common set is named and ids are globally unique
+    common = load_shapes(COMMON_FORMS)
+    assert_no_anonymous_property_shapes(common)
+    reg = constraint_registry(common)
+    assert len(reg) >= 20 + 19
+    assert all(cid.startswith(("core-", "fdp-")) for cid in reg)

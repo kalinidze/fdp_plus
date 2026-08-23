@@ -73,7 +73,7 @@ def build_bundle(corpus: dict, bundle_dir: Path = DEFAULT_BUNDLE_DIR,
     # freeze profiles and forms into the digest
     for rel in ("profiles/ri-ap.ttl", "profiles/rico.ttl",
                 "shapes/experiment/core-named.shacl.ttl",
-                "shapes/ri-ap-fdp.shacl.ttl"):
+                "shapes/experiment/fdp-named.shacl.ttl"):
         named[rel] = file_sha256(root / rel)
 
     lockfile = root / "requirements.txt"
