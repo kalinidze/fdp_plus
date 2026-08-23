@@ -33,12 +33,18 @@ from .canon import jcs_bytes, json_sha256
 from .ledger import compute_metrics, freeze_universe, load_universe, \
     read_ledger, universe_entry
 from .logging_allow import scan_export_artifact
+from .fixtures import MUTATION_OBJECT_IDS
 from .replay import network_ban
 from .runner import run
 from .transforms import TRANSFORMS
 
 REPEATS = 2
 WARMED = 3
+
+# The frozen assertion-universe records (4 Zenodo + 4 DataCite), fixed by the
+# researcher before the measured run. Metrics are scoped to these records;
+# the remaining corpus IDs stay in the operational denominator only.
+UNIVERSE_OBJECT_IDS = MUTATION_OBJECT_IDS
 
 
 def freeze_universe_from_full(bundle_dir: Path, manifest: dict,
@@ -48,6 +54,8 @@ def freeze_universe_from_full(bundle_dir: Path, manifest: dict,
     entries: List[dict] = []
     with network_ban():
         for obj in corpus["objects"]:
+            if obj["object_id"] not in UNIVERSE_OBJECT_IDS:
+                continue
             raw = read_raw(bundle_dir, obj["object_id"],
                            manifest["artifact_sha256"][
                                f"raw/{obj['object_id']}.json"])
@@ -81,6 +89,7 @@ def measure(out_dir: Path, bundle_dir: Optional[Path] = None,
         "repo_commit": manifest["repo_commit"],
         "universe_sha256": universe_sha,
         "universe_size": len(universe["entries"]),
+        "universe_object_ids": sorted(UNIVERSE_OBJECT_IDS),
         "corpus_size": len(corpus["objects"]),
         "configs": {},
     }

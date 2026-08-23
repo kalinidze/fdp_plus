@@ -66,7 +66,7 @@ def test_all_corpus_records_transform_both_configs():
     allowed_failing = {
         "https://w3id.org/riap/shapes/core/Distribution-format",
         "https://w3id.org/riap/shapes/core/Dataset-description",
-        "https://w3id.org/riap/shapes/core/Dataset-license",
+        "https://w3id.org/riap/shapes/core#DatasetLicensePS",
     }
     for src, files in (("zenodo", ZENODO), ("datacite", DATACITE)):
         for i, p in enumerate(files):

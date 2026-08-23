@@ -30,7 +30,7 @@ def test_measurement_pipeline_end_to_end(tmp_path):
         assert m["overall"]["precision"] == 1.0
         assert set(m["strata"]) == {"source", "role", "provenance"}
         assert set(m["strata"]["source"]) == {"datacite", "zenodo"}
-        assert len(m["macro"]["objects"]) == 20
+        assert len(m["macro"]["objects"]) == 8
 
     b = report["configs"]["baseline"]["metrics"]["overall"]
     f = report["configs"]["full"]["metrics"]["overall"]

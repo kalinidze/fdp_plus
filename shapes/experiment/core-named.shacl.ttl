@@ -16,6 +16,7 @@
 @prefix xsd:    <http://www.w3.org/2001/XMLSchema#> .
 @prefix rdfs:   <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix ri-sh:  <https://w3id.org/riap/shapes/core/> .
+@prefix ri-shc: <https://w3id.org/riap/shapes/core#> .
 @prefix ri-shv: <https://w3id.org/riap/shapes/vocab/> .
 
 ri-shv:constraintId a rdfs:Datatype ;
@@ -118,15 +119,19 @@ ri-sh:CatalogRecord-modified a sh:PropertyShape ;
 ri-sh:DatasetShape a sh:NodeShape ;
     sh:targetClass dcat:Dataset ;
     rdfs:label "RI-AP Core: Dataset"@en ;
-    sh:property ri-sh:Dataset-title ,
+    sh:property ri-shc:DatasetTitlePS ,
                 ri-sh:Dataset-description ,
-                ri-sh:Dataset-identifier ,
+                ri-shc:DatasetIdentifierPS ,
                 ri-sh:Dataset-creator ,
                 ri-sh:Dataset-issued ,
-                ri-sh:Dataset-license ,
+                ri-shc:DatasetLicensePS ,
                 ri-sh:Dataset-distribution .
 
-ri-sh:Dataset-title a sh:PropertyShape ;
+# Acceptance-set shape IRIs are fixed by the experiment plan (frozen):
+#   https://w3id.org/riap/shapes/core#DatasetIdentifierPS
+#   https://w3id.org/riap/shapes/core#DatasetTitlePS
+#   https://w3id.org/riap/shapes/core#DatasetLicensePS
+ri-shc:DatasetTitlePS a sh:PropertyShape ;
     ri-shv:constraintId "core-dataset-title-v2" ;
     sh:path dct:title ;
     sh:minCount 1 ;
@@ -142,7 +147,7 @@ ri-sh:Dataset-description a sh:PropertyShape ;
     sh:name "description"@en ;
     sh:severity sh:Violation .
 
-ri-sh:Dataset-identifier a sh:PropertyShape ;
+ri-shc:DatasetIdentifierPS a sh:PropertyShape ;
     ri-shv:constraintId "core-dataset-identifier-v2" ;
     sh:path dct:identifier ;
     sh:minCount 1 ;
@@ -170,7 +175,7 @@ ri-sh:Dataset-issued a sh:PropertyShape ;
     sh:name "issued"@en ;
     sh:severity sh:Violation .
 
-ri-sh:Dataset-license a sh:PropertyShape ;
+ri-shc:DatasetLicensePS a sh:PropertyShape ;
     ri-shv:constraintId "core-dataset-license-v2" ;
     sh:path dct:license ;
     sh:minCount 1 ;
@@ -204,14 +209,17 @@ ri-sh:Distribution-accessURL a sh:PropertyShape ;
     sh:name "accessURL"@en ;
     sh:severity sh:Violation .
 
+# Demoted to sh:Warning before the T1 freeze (researcher decision, 2026-08-23):
+# DCAT does not make dct:format mandatory, and the legacy repository snapshots
+# genuinely lack file-format information for DataCite records.
 ri-sh:Distribution-format a sh:PropertyShape ;
-    ri-shv:constraintId "core-distribution-format-v2" ;
+    ri-shv:constraintId "core-distribution-format-v3" ;
     sh:path dct:format ;
     sh:minCount 1 ;
     sh:maxCount 1 ;
     sh:nodeKind sh:IRI ;
     sh:name "format"@en ;
-    sh:severity sh:Violation .
+    sh:severity sh:Warning .
 
 ##############################################################################
 # DataService

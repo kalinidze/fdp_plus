@@ -16,20 +16,21 @@ from experiment.shapes import ShapeFreezeError
 
 def test_eight_fixtures_built_and_preconformant():
     fixtures = build_core_fixtures()
-    assert len(fixtures) == 8
-    assert len({f.fixture_id for f in fixtures}) == 8
-    # spec sanity: only source-supported zenodo records with PID/title/license
-    assert {s[1] for s in FIXTURE_SPECS} <= {"obj-z02", "obj-z04",
-                                             "obj-z05", "obj-z06", "obj-z10"}
+    assert len(fixtures) == 24
+    assert len({f.fixture_id for f in fixtures}) == 24
+    # spec sanity: only the eight frozen source-supported universe records
+    assert {s[1] for s in FIXTURE_SPECS} == {
+        "obj-z02", "obj-z04", "obj-z05", "obj-z06",
+        "obj-d01", "obj-d02", "obj-d03", "obj-d04"}
 
 
 def test_all_fixtures_trigger_exact_registered_pair():
     receipts = run_all_fixtures()
-    assert len(receipts) == 8
+    assert len(receipts) == 24
     for r in receipts:
         assert r.pre_mutation_conformant, r.fixture_id
         assert r.expected_pair_matched, r.fixture_id
-        assert r.source_shape.startswith("https://w3id.org/riap/shapes/core/")
+        assert r.source_shape.startswith("https://w3id.org/riap/shapes/core#")
         assert r.source_constraint_component.endswith(
             "MinCountConstraintComponent")
         assert r.constraint_id and r.constraint_id.startswith("core-")
@@ -54,7 +55,7 @@ def test_feasibility_gate_green(tmp_path):
     assert checks["offline_bf"]["baseline_exit"] == 0
     assert checks["offline_bf"]["full_exit"] == 0
     assert checks["core_pair"]["pair"][0] == \
-        "https://w3id.org/riap/shapes/core/Dataset-license"
+        "https://w3id.org/riap/shapes/core#DatasetLicensePS"
     assert all(checks["core_pair"]["all_fixtures"].values())
     assert checks["logger_scan"]["problems"] == []
     # report is exported canonically

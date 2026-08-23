@@ -76,9 +76,19 @@ def universe_entry(assertion: Assertion, source: str) -> dict:
 def freeze_universe(entries: List[dict], path: Path) -> str:
     """Write the frozen universe as canonical JSON; returns its sha256."""
     from .canon import json_sha256
-    entries_sorted = sorted(entries, key=lambda e: (e["object_id"],
-                                                    e["role"],
-                                                    e["assertion_key"]))
+    # Deduplicate identical expected assertions (a source record may carry
+    # repeated values, e.g. duplicate keywords, which canonicalise to the
+    # same assertion key); the universe is a set of expected assertions.
+    seen: set = set()
+    unique: List[dict] = []
+    for e in entries:
+        if e["assertion_key"] in seen:
+            continue
+        seen.add(e["assertion_key"])
+        unique.append(e)
+    entries_sorted = sorted(unique, key=lambda e: (e["object_id"],
+                                                   e["role"],
+                                                   e["assertion_key"]))
     doc = {"universe_version": "u1", "entries": entries_sorted}
     path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -95,8 +105,11 @@ def load_universe(path: Path) -> dict:
 def _rates(tp: int, fp: int, fn: int) -> dict:
     precision = tp / (tp + fp) if (tp + fp) else None
     recall = tp / (tp + fn) if (tp + fn) else None
+    f1 = None
+    if precision is not None and recall is not None and (precision + recall):
+        f1 = 2 * precision * recall / (precision + recall)
     return {"tp": tp, "fp": fp, "fn": fn,
-            "precision": precision, "recall": recall}
+            "precision": precision, "recall": recall, "f1": f1}
 
 
 def compute_metrics(ledger_entries: List[dict], universe: dict,
@@ -105,6 +118,10 @@ def compute_metrics(ledger_entries: List[dict], universe: dict,
     """Score one configuration's ledger against the frozen universe."""
     errors = transform_error_objects or set()
     uni = {e["assertion_key"]: e for e in universe["entries"]}
+    # Metrics are scoped to the universe records only: ledger entries for
+    # objects outside the frozen universe stay in the operational denominator
+    # of the run but are excluded from TP/FP/FN by design (plan section 4).
+    scope_ids = {e["object_id"] for e in universe["entries"]}
 
     emitted_keys: Set[str] = set()
     tp_keys: Set[str] = set()
@@ -113,6 +130,8 @@ def compute_metrics(ledger_entries: List[dict], universe: dict,
     for e in ledger_entries:
         if e["role"] not in DECLARED_ROLES:
             continue  # not a checkable declared-role assertion
+        if e["object_id"] not in scope_ids:
+            continue  # outside the frozen universe scope
         if e["object_id"] in errors:
             # intention-to-process: an errored object emits nothing valid
             continue
@@ -136,7 +155,8 @@ def compute_metrics(ledger_entries: List[dict], universe: dict,
               "provenance": defaultdict(bucket)}
 
     for e in ledger_entries:
-        if e["role"] not in DECLARED_ROLES or e["object_id"] in errors:
+        if e["role"] not in DECLARED_ROLES or e["object_id"] in errors \
+                or e["object_id"] not in scope_ids:
             continue
         kind = "tp" if e["assertion_key"] in uni else "fp"
         strata["source"][object_sources.get(e["object_id"], "?")][kind] += 1
@@ -155,8 +175,11 @@ def compute_metrics(ledger_entries: List[dict], universe: dict,
 
     # macro aggregation over objects
     per_object = defaultdict(bucket)
+    for oid in scope_ids:
+        per_object[oid]  # zero case: universe object with no emissions
     for e in ledger_entries:
-        if e["role"] not in DECLARED_ROLES or e["object_id"] in errors:
+        if e["role"] not in DECLARED_ROLES or e["object_id"] in errors \
+                or e["object_id"] not in scope_ids:
             continue
         per_object[e["object_id"]]["tp" if e["assertion_key"] in uni
                                    else "fp"] += 1
@@ -173,9 +196,11 @@ def compute_metrics(ledger_entries: List[dict], universe: dict,
         if r["recall"] is not None:
             recalls.append(r["recall"])
 
+    f1s = [v["f1"] for v in per_object_rates.values() if v["f1"] is not None]
     macro = {
         "precision": sum(precisions) / len(precisions) if precisions else None,
         "recall": sum(recalls) / len(recalls) if recalls else None,
+        "f1": sum(f1s) / len(f1s) if f1s else None,
         "objects": per_object_rates,
     }
 

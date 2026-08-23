@@ -34,7 +34,7 @@ from .logging_allow import scan_export_tree, scan_log_text
 from .runner import STAGES, run
 
 GATE_IDS = ("obj-z01", "obj-z02", "obj-d01")
-GATE_FIXTURE_ID = "fx-core-dataset-license-01"
+GATE_FIXTURE_ID = "fx-core-license-obj-z05"
 
 
 def _check_clean_build(manifest: dict, root: Path) -> Dict:

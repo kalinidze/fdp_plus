@@ -69,7 +69,7 @@ def test_missing_license_yields_exact_pair(core_shapes):
     g.remove((DS, DCTERMS.license, None))
     out = validate(g, core_shapes)
     assert not out.conforms_core
-    assert ("https://w3id.org/riap/shapes/core/Dataset-license",
+    assert ("https://w3id.org/riap/shapes/core#DatasetLicensePS",
             str(SH.MinCountConstraintComponent)) in out.pairs()
 
 
@@ -80,7 +80,7 @@ def test_mutation_fixture_receipt(core_shapes):
         base_graph=conformant_dataset(),
         remove_predicate=DCTERMS.license,
         target_subject=DS,
-        expected_shape="https://w3id.org/riap/shapes/core/Dataset-license",
+        expected_shape="https://w3id.org/riap/shapes/core#DatasetLicensePS",
         expected_component=str(SH.MinCountConstraintComponent),
     )
     receipt = run_mutation_fixture(fx, core_shapes, reg)

@@ -1,6 +1,6 @@
 {
-  "corpus_version": "c1-DRAFT",
-  "status": "DRAFT: object list must be frozen by the researcher before measurement (RFC open question)",
+  "corpus_version": "c1",
+  "status": "FROZEN by researcher decision on 2026-08-23 for the T1 run; any change requires a new T1 run",
   "objects": [
     {
       "object_id": "obj-z01",

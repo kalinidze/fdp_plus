@@ -41,7 +41,7 @@ def test_corpus_is_20_objects_two_sources():
     assert len(by_src["zenodo"]) == 10 and len(by_src["datacite"]) == 10
     ids = [o["object_id"] for o in corpus["objects"]]
     assert len(set(ids)) == 20
-    assert "DRAFT" in corpus["corpus_version"]  # frozen only by researcher
+    assert corpus["corpus_version"] == "c1"  # frozen by researcher 2026-08-23
 
 
 # ---------------------------------------------------------------- bundle
