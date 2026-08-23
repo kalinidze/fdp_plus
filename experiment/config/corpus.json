@@ -1,0 +1,106 @@
+{
+  "corpus_version": "c1-DRAFT",
+  "status": "DRAFT: object list must be frozen by the researcher before measurement (RFC open question)",
+  "objects": [
+    {
+      "object_id": "obj-z01",
+      "source": "zenodo",
+      "path": "data/source/zenodo/zenodo_17930534.json"
+    },
+    {
+      "object_id": "obj-z02",
+      "source": "zenodo",
+      "path": "data/source/zenodo/zenodo_19922303.json"
+    },
+    {
+      "object_id": "obj-z03",
+      "source": "zenodo",
+      "path": "data/source/zenodo/zenodo_20041205.json"
+    },
+    {
+      "object_id": "obj-z04",
+      "source": "zenodo",
+      "path": "data/source/zenodo/zenodo_20155572.json"
+    },
+    {
+      "object_id": "obj-z05",
+      "source": "zenodo",
+      "path": "data/source/zenodo/zenodo_20204556.json"
+    },
+    {
+      "object_id": "obj-z06",
+      "source": "zenodo",
+      "path": "data/source/zenodo/zenodo_20206101.json"
+    },
+    {
+      "object_id": "obj-z07",
+      "source": "zenodo",
+      "path": "data/source/zenodo/zenodo_20233929.json"
+    },
+    {
+      "object_id": "obj-z08",
+      "source": "zenodo",
+      "path": "data/source/zenodo/zenodo_20268394.json"
+    },
+    {
+      "object_id": "obj-z09",
+      "source": "zenodo",
+      "path": "data/source/zenodo/zenodo_20268738.json"
+    },
+    {
+      "object_id": "obj-z10",
+      "source": "zenodo",
+      "path": "data/source/zenodo/zenodo_20268842.json"
+    },
+    {
+      "object_id": "obj-d01",
+      "source": "datacite",
+      "path": "data/source/datacite/datacite_10.17632_t32mzg7bn6.1.json"
+    },
+    {
+      "object_id": "obj-d02",
+      "source": "datacite",
+      "path": "data/source/datacite/datacite_10.17632_t32mzg7bn6.json"
+    },
+    {
+      "object_id": "obj-d03",
+      "source": "datacite",
+      "path": "data/source/datacite/datacite_10.21227_g8c7-2y58.json"
+    },
+    {
+      "object_id": "obj-d04",
+      "source": "datacite",
+      "path": "data/source/datacite/datacite_10.5061_dryad.prr4xgz2g.json"
+    },
+    {
+      "object_id": "obj-d05",
+      "source": "datacite",
+      "path": "data/source/datacite/datacite_10.5281_zenodo.20191677.json"
+    },
+    {
+      "object_id": "obj-d06",
+      "source": "datacite",
+      "path": "data/source/datacite/datacite_10.5281_zenodo.20191678.json"
+    },
+    {
+      "object_id": "obj-d07",
+      "source": "datacite",
+      "path": "data/source/datacite/datacite_10.5281_zenodo.20235410.json"
+    },
+    {
+      "object_id": "obj-d08",
+      "source": "datacite",
+      "path": "data/source/datacite/datacite_10.5281_zenodo.20235411.json"
+    },
+    {
+      "object_id": "obj-d09",
+      "source": "datacite",
+      "path": "data/source/datacite/datacite_10.5281_zenodo.20256655.json"
+    },
+    {
+      "object_id": "obj-d10",
+      "source": "datacite",
+      "path": "data/source/datacite/datacite_10.5281_zenodo.20256656.json"
+    }
+  ]
+}
